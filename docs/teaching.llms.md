@@ -17,7 +17,7 @@ Annotations are **public by default**. Your questions and comments are visible t
 
 ## Graduate
 
-![](./teaching/data-description/financial-analysis/image.jpg)
+![](./teaching/financial-analysis/image.jpg)
 
 ##### Analyse Financière et Stratégique de l’Entreprise
 

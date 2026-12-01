@@ -1,0 +1,197 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# _brand.yml — Guillaume Gilles brand definition
+# ─────────────────────────────────────────────────────────────────────────────
+# Source of truth for colors, typography, and logos across ALL output formats
+# (HTML website, RevealJS slides, PDF/Typst, docx, …).
+#
+# Light values come from assets/custom.scss (the website theme).
+# Dark  values come from assets/dark-slides.scss (the RevealJS deck theme).
+#
+# Quarto reads this file when `project.brand: _brand.yml` is set in _quarto.yml.
+# It generates format-appropriate output:
+#   • HTML      → SCSS variables injected into the Bootstrap build
+#   • Typst/PDF → Typst color and font definitions
+#   • RevealJS  → RevealJS SCSS variables
+#
+# Reference: https://quarto.org/docs/authoring/brand.html
+# ─────────────────────────────────────────────────────────────────────────────
+
+meta:
+  name:
+    full: "Guillaume Gilles"
+    short: "ggilles"
+  link:
+    home: "https://ggilles.dev"
+    github: "https://github.com/guillaumegilles"
+    linkedin: "https://www.linkedin.com/in/guillaumegilles"
+
+# ─── Logos ───────────────────────────────────────────────────────────────────
+# Paths are relative to this _brand.yml file.
+
+logo:
+  small:  assets/favicon.png          # navbar icon / favicon
+  medium: assets/mark.png             # navbar logo
+  images:
+    mark:    assets/mark.png
+    favicon: assets/favicon.png
+
+# ─── Colors ───────────────────────────────────────────────────────────────────
+# Standard brand slots map to Quarto/Bootstrap semantic roles.
+# The custom `palette` keeps the full surface/border/ink scale so that
+# SCSS themes and Giscus can reference named tokens (e.g. `surface-subtle`).
+
+color:
+  palette:
+    # Surface scale (light)
+    surface:         "#FAF9F5"
+    surface-subtle:  "#F2F0E9"
+    surface-raised:  "#EAE7DD"
+    border:          "#E0DDD2"
+    border-strong:   "#CBC7B9"
+    # Ink scale (light)
+    ink:             "#2B2B30"
+    ink-strong:      "#121214"
+    ink-dim:         "#6B6B74"
+    # Accents (shared light/dark)
+    accent:          "#2F5D8A"
+    amber:           "#B7791F"
+    cyan:            "#1F7A99"
+    green:           "#2E7D4F"
+    red:             "#B83B3B"
+    code:            "#8A3B5C"
+    # Dark slide palette
+    slide-bg:        "#1a1e2e"
+    slide-ink:       "#d4cfc6"
+    slide-heading:   "#eae6dc"
+    slide-link:      "#5bdb6d"
+
+  # Semantic roles — light mode is the website, dark mode is the slide decks
+  background:
+    light: "#FAF9F5"   # $surface
+    dark:  "#1a1e2e"   # $backgroundColor (dark-slides.scss)
+  foreground:
+    light: "#2B2B30"   # $ink
+    dark:  "#d4cfc6"   # $mainColor
+  primary:
+    light: "#2F5D8A"   # $accent
+    dark:  "#5bdb6d"   # $linkColor
+  secondary:
+    light: "#6B6B74"   # $ink-dim
+    dark:  "#8b8f9c"   # $muted (finance-slides.scss)
+  tertiary:
+    light: "#EAE7DD"   # $surface-raised
+    dark:  "#2a3040"   # slightly lighter than slide bg
+  success:
+    light: "#2E7D4F"   # $green
+    dark:  "#5bdb6d"
+  info:
+    light: "#1F7A99"   # $cyan
+    dark:  "#5b9bdb"   # $accent-blue (finance-slides.scss)
+  warning:
+    light: "#B7791F"   # $amber
+    dark:  "#f0a500"   # $accent-orange
+  danger:
+    light: "#B83B3B"   # $red
+    dark:  "#db5b5b"   # $accent-red
+  light:
+    light: "#FAF9F5"
+    dark:  "#eae6dc"   # $headingColor
+  dark:
+    light: "#121214"   # $ink-strong
+    dark:  "#1a1e2e"
+  link:
+    light: "#2F5D8A"   # $accent
+    dark:  "#5bdb6d"   # $linkColor
+
+# ─── Typography ───────────────────────────────────────────────────────────────
+# Fonts are self-hosted in assets/fonts/ via `source: file` so that both HTML
+# (@font-face rules) and Typst/PDF (direct file reads) resolve identically —
+# no CDN dependency, fully reproducible. Weights/styles match the @import
+# that used to live in assets/custom.scss.
+
+typography:
+  fonts:
+    - family: "IBM Plex Sans"
+      source: file
+      files:
+        - { path: assets/fonts/IBMPlexSans-Light.ttf,       weight: 300, style: normal }
+        - { path: assets/fonts/IBMPlexSans-Regular.ttf,     weight: 400, style: normal }
+        - { path: assets/fonts/IBMPlexSans-Medium.ttf,      weight: 500, style: normal }
+        - { path: assets/fonts/IBMPlexSans-SemiBold.ttf,    weight: 600, style: normal }
+        - { path: assets/fonts/IBMPlexSans-LightItalic.ttf, weight: 300, style: italic }
+        - { path: assets/fonts/IBMPlexSans-Italic.ttf,      weight: 400, style: italic }
+        - { path: assets/fonts/IBMPlexSans-MediumItalic.ttf, weight: 500, style: italic }
+    - family: "IBM Plex Mono"
+      source: file
+      files:
+        - { path: assets/fonts/IBMPlexMono-Light.ttf,   weight: 300, style: normal }
+        - { path: assets/fonts/IBMPlexMono-Regular.ttf, weight: 400, style: normal }
+        - { path: assets/fonts/IBMPlexMono-Medium.ttf,  weight: 500, style: normal }
+        - { path: assets/fonts/IBMPlexMono-Italic.ttf,  weight: 400, style: italic }
+
+  base:
+    family: "IBM Plex Sans"
+    weight: 400
+    line-height: 1.6
+
+  headings:
+    family: "IBM Plex Sans"
+    weight: 600
+    line-height: 1.4
+    color:
+      light: "#121214"   # $ink-strong
+      dark:  "#eae6dc"   # $headingColor
+
+  monospace:
+    family: "IBM Plex Mono"
+    weight: 400
+
+  monospace-inline:
+    family: "IBM Plex Mono"
+    size: "0.875em"
+    color:
+      light: "#8A3B5C"        # $code-color (muted plum)
+      dark:  "#a8d8a0"        # code color on dark slides
+    background-color:
+      light: "#EAE7DD"        # $surface-raised
+      dark:  "#0d1610"        # code bg on dark slides
+
+  monospace-block:
+    family: "IBM Plex Mono"
+    size: "0.875rem"
+    weight: 400
+    line-height: 1.65
+    color:
+      light: "#2B2B30"        # $ink
+      dark:  "#a8d8a0"
+    background-color:
+      light: "#F2F0E9"        # $surface-subtle
+      dark:  "#0d1610"
+
+  link:
+    weight: 400
+    color:
+      light: primary
+      dark:  primary
+    decoration: underline
+
+# ─── Defaults ─────────────────────────────────────────────────────────────────
+# Bootstrap SCSS defaults injected when brand is active on HTML output.
+# These mirror the variable mappings in assets/custom.scss so that documents
+# rendered without the custom theme still pick up the brand palette.
+
+defaults:
+  bootstrap:
+    defaults:
+      body-bg:    "#FAF9F5"
+      body-color: "#2B2B30"
+      primary:    "#2F5D8A"
+      secondary:  "#6B6B74"
+      success:    "#2E7D4F"
+      info:       "#1F7A99"
+      warning:    "#B7791F"
+      danger:     "#B83B3B"
+      light:      "#FAF9F5"
+      dark:       "#121214"
+      link-color: "#2F5D8A"
+      code-color: "#8A3B5C"

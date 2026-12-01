@@ -42,7 +42,7 @@ On the other hand **Inferential statistics** uses probability to determine how c
 >
 > Check your answer
 >
-> 1.  Average revenue: $(400 + 440 + 480 + 440 + 440)/5 = 2{,}200/5 = 440$. So €440 only summarises the five days; it is a **descriptive** statistics.
+> 1.  Average revenue: \\(400 + 440 + 480 + 440 + 440)/5 = 2{,}200/5 = 440\\. So €440 only summarises the five days; it is a **descriptive** statistics.
 > 2.  The claim about all 120 days is **inferential statistics** because the five days are used to say something about days we did not look at.
 > 3.  “Day 3 was the best of these five” is **descriptive statistics**.
 >
@@ -72,9 +72,9 @@ In plain words the population is everything you want to talk about and an indivi
 
 > **CAUTION:**
 >
-> In statistics, a population is usually written as an uppercase $N$ for the population **size** (number of individuals) : e.g., $N = 250{,}000$. And for contrast, a sample uses lowercase $n$ for size, for example $n = 5$ for the example above.
+> In statistics, a population is usually written as an uppercase \\N\\ for the population **size** (number of individuals) : e.g., \\N = 250{,}000\\. And for contrast, a sample uses lowercase \\n\\ for size, for example \\n = 5\\ for the example above.
 >
-> In case we would like to talk about the third individual of the dataset we would write, $N_3$ for population and $n_3$ for sample.
+> In case we would like to talk about the third individual of the dataset we would write, \\N_3\\ for population and \\n_3\\ for sample.
 
 Because it takes a lot of time and money to examine an entire population, sampling is a very practical technique. If you wished to compute the overall grade point average at your school, it would make sense to select a sample of students who attend the school.
 
@@ -96,19 +96,19 @@ A variable is a characteristic or measurement that can be determined for each me
 
 #### Numerical
 
-Numerical variables take on values with equal units such as weight in kg and time in hours. If we let $X$ equal the number of points earned by one math student at the end of a term, then $X$ is a numerical variable.
+Numerical variables take on values with equal units such as weight in kg and time in hours. If we let \\X\\ equal the number of points earned by one math student at the end of a term, then \\X\\ is a numerical variable.
 
-We could do some math with values of $X$ like calculate the average number of points earned, for example.
+We could do some math with values of \\X\\ like calculate the average number of points earned, for example.
 
 #### Categorial
 
-Categorical variables place the person or thing into a category. If we let $Y$ be a person’s party affiliation, then some examples of $Y$ include Republican, Democrat, and Independent. $Y$ is a categorical variable.
+Categorical variables place the person or thing into a category. If we let \\Y\\ be a person’s party affiliation, then some examples of \\Y\\ include Republican, Democrat, and Independent. \\Y\\ is a categorical variable.
 
-It makes no sense to do math with values of $Y$, calculating an average party affiliation makes no sense.
+It makes no sense to do math with values of \\Y\\, calculating an average party affiliation makes no sense.
 
 > **CAUTION:**
 >
-> Lowercase $x$ for the variable measured, with subscripts for individuals (or $Y$, $X$ when we talk about the \[\[Random Variable\]\]). A **variable** is a characteristic observed on each individual (e.g., `weather`, `daily_revenue_eur`).
+> Lowercase \\x\\ for the variable measured, with subscripts for individuals (or \\Y\\, \\X\\ when we talk about the \[\[Random Variable\]\]). A **variable** is a characteristic observed on each individual (e.g., `weather`, `daily_revenue_eur`).
 
 > **TIP:**
 >
@@ -122,7 +122,7 @@ It makes no sense to do math with values of $Y$, calculating an average party af
 > - The **sample** could be all students enrolled in one section of a beginning statistics course at ABC College (although this sample may not represent the entire population).
 > - The **parameter** is the average (mean) amount of money spent (excluding books) by first year college students at ABC College this term: the population mean.
 > - The **statistic** is the average (mean) amount of money spent (excluding books) by first year college students in the sample.
-> - The **variable** could be the amount of money spent (excluding books) by one first year student. Let $X$ = the amount of money spent (excluding books) by one first year student attending ABC College.
+> - The **variable** could be the amount of money spent (excluding books) by one first year student. Let \\X\\ = the amount of money spent (excluding books) by one first year student attending ABC College.
 
 ### 2.5 Data
 
@@ -144,11 +144,11 @@ All data that are the result of counting are called **quantitative discrete data
 
 ##### Quantitative Continuous Data
 
-Data that are not only made up of counting numbers, but that may include fractions, decimals, or irrational numbers, are called **quantitative continuous data**. Continuous data are often the results of measurements like lengths, weights, or times. A list of the lengths in minutes for all the phone calls that you make in a week, with numbers like $2.4$, $7.5$, or $11.0$, would be quantitative continuous data.
+Data that are not only made up of counting numbers, but that may include fractions, decimals, or irrational numbers, are called **quantitative continuous data**. Continuous data are often the results of measurements like lengths, weights, or times. A list of the lengths in minutes for all the phone calls that you make in a week, with numbers like \\2.4\\, \\7.5\\, or \\11.0\\, would be quantitative continuous data.
 
 > **CAUTION:**
 >
-> Lowercase $x$ are used to represent data values, with subscripts for individuals. Therefore $x_i$ is the value of a variable for the $i$-th individual. For example, the revenue for the first and third individuals are $x_1 = 400€$ and $x_3 = 480€$.
+> Lowercase \\x\\ are used to represent data values, with subscripts for individuals. Therefore \\x_i\\ is the value of a variable for the \\i\\-th individual. For example, the revenue for the first and third individuals are \\x_1 = 400€\\ and \\x_3 = 480€\\.
 
 Researchers often prefer to use **quantitative data** over qualitative (categorical) data because it lends itself more easily to mathematical analysis. For example, it does not make sense to find an average hair color or blood type.
 
@@ -256,9 +256,9 @@ Check your answer
 |----|----|----|
 | Most frequent `weather` | yes (count, mode) | Sunny (3 of 5 days) |
 | Median of `satisfaction_rating` | yes (order exists) | sorted 2, 3, 3, 3, 4 → 3 |
-| Average `temperature_c` | yes (differences are meaningful) | $100/5 = 20$ °C |
-| Revenue day 3 ÷ day 1 | yes (true zero) | $480/400 = 1.2$ |
-| “1.5 times as warm” | **no** | $24/16 = 1.5$ is computed, but 0 °C is not “no temperature” |
+| Average `temperature_c` | yes (differences are meaningful) | \\100/5 = 20\\ °C |
+| Revenue day 3 ÷ day 1 | yes (true zero) | \\480/400 = 1.2\\ |
+| “1.5 times as warm” | **no** | \\24/16 = 1.5\\ is computed, but 0 °C is not “no temperature” |
 
 Each question needed a little more from the data than the one before: counting, then order, then differences, then a true zero.
 
@@ -290,8 +290,8 @@ In plain words: each level of measurement adds one thing you may do with the val
 |----|----|----|
 | `=`, `≠` | “equals”, “is different from” | Day 1 and day 4 are both Sunny; Sunny ≠ Rainy |
 | `<`, `>` | “is less than”, “is greater than” | rating on day 3 (2) \< rating on day 1 (4) |
-| $x_i - x_j$ | “x sub i minus x sub j” | temperature: $22 - 18 = 4$ °C warmer |
-| $x_i / x_j$ | “x sub i divided by x sub j” | revenue: $480/400 = 1.2$ times as much |
+| \\x_i - x_j\\ | “x sub i minus x sub j” | temperature: \\22 - 18 = 4\\ °C warmer |
+| \\x_i / x_j\\ | “x sub i divided by x sub j” | revenue: \\480/400 = 1.2\\ times as much |
 | Nominal, ordinal, interval, ratio | the four levels | `weather`, `satisfaction_rating`, `temperature_c`, `daily_revenue_eur` |
 
 **Whole table as a sentence:** “a nominal variable can only be counted and compared with equals; an ordinal one can also be ordered with less than and greater than; an interval one can also be subtracted; a ratio one can also be divided.”
@@ -320,11 +320,7 @@ We use the **Harbour 30-day subset** (sheet `harbour_30d`) to illustrate the con
 
 > **CAUTION:**
 >
-> Let a qualitative variable have $k$ categories with absolute frequencies $n_1, \dots, n_k$ and total $n = \sum_{i=1}^{k} n_i$. The relative frequency of category $i$ is $f_i = n_i / n$. Summing over all categories: $$\sum_{i=1}^{k} f_i
-> = \sum_{i=1}^{k} \frac{n_i}{n}
-> = \frac{1}{n}\sum_{i=1}^{k} n_i
-> = \frac{n}{n}
-> = 1.$$ In percentages, $\sum f_i \times 100\% = 100\%$. This is exactly the same property we saw for percentage distributions in the Excel warm-up (Module 1’s derivation), now applied to categories instead of line items. If your frequency table’s percentages do not sum to (very close to) 100%, a category was missed or a count was wrong.
+> Let a qualitative variable have \\k\\ categories with absolute frequencies \\n_1, \dots, n_k\\ and total \\n = \sum\_{i=1}^{k} n_i\\. The relative frequency of category \\i\\ is \\f_i = n_i / n\\. Summing over all categories: \\ \sum\_{i=1}^{k} f_i = \sum\_{i=1}^{k} \frac{n_i}{n} = \frac{1}{n}\sum\_{i=1}^{k} n_i = \frac{n}{n} = 1. \\ In percentages, \\\sum f_i \times 100\\ = 100\\\\. This is exactly the same property we saw for percentage distributions in the Excel warm-up (Module 1’s derivation), now applied to categories instead of line items. If your frequency table’s percentages do not sum to (very close to) 100%, a category was missed or a count was wrong.
 
 ## 5 Visual intuition
 
@@ -365,19 +361,18 @@ Solution
 
 The 62% from the 500 surveyed is descriptive (it summarises the sample). Using it to estimate the 10,000 is inferential (it draws a conclusion about the population).
 
-**Exercise 5 (Formula to words)** In the five-day extract, let $x_i$ be the revenue, $t_i$ the temperature and $n_i$ the number of days in a category. Read each expression aloud as one sentence and say which level of measurement it needs. (a) $x_3 / x_1 = 1.2$. (b) $t_2 - t_1 = 4$. (c) $f_{\text{Sunny}} =
-n_{\text{Sunny}} / n = 3/5$.
+**Exercise 5 (Formula to words)** In the five-day extract, let \\x_i\\ be the revenue, \\t_i\\ the temperature and \\n_i\\ the number of days in a category. Read each expression aloud as one sentence and say which level of measurement it needs. (a) \\x_3 / x_1 = 1.2\\. (b) \\t_2 - t_1 = 4\\. (c) \\f\_{\text{Sunny}} = n\_{\text{Sunny}} / n = 3/5\\.
 
 Solution
 
 1.  “Revenue on day 3 is 1.2 times revenue on day 1” — a ratio, so the ratio level. (b) “Day 2 was 4 °C warmer than day 1” — a difference, so at least the interval level. (c) “The relative frequency of Sunny is the number of Sunny days divided by the total number of days, which is 3 out of 5” — counting only, so any level, even nominal.
 
-**Exercise 6 (Words to formula)** Write in symbols: (a) “revenue on day 3 is 1.2 times revenue on day 1”; (b) “the relative frequency of category $i$ is its count divided by the total”; (c) “the $k$ relative frequencies add up to 1”.
+**Exercise 6 (Words to formula)** Write in symbols: (a) “revenue on day 3 is 1.2 times revenue on day 1”; (b) “the relative frequency of category \\i\\ is its count divided by the total”; (c) “the \\k\\ relative frequencies add up to 1”.
 
 Solution
 
-1.  $x_3 = 1.2\,x_1$ (with $x_1 = 400$ and $x_3 = 480$).
-2.  $f_i = n_i / n$. (c) $\sum_{i=1}^{k} f_i = 1$.
+1.  \\x_3 = 1.2\\x_1\\ (with \\x_1 = 400\\ and \\x_3 = 480\\).
+2.  \\f_i = n_i / n\\. (c) \\\sum\_{i=1}^{k} f_i = 1\\.
 
 ## 8 Common mistakes
 
@@ -394,7 +389,7 @@ Five minutes, no calculator needed.
 
 1.  In one sentence, what is the difference between descriptive and inferential statistics?
 2.  A shop lists the 200 sales of last Saturday with the amount of each sale. What are the population, the individual and the variable?
-3.  Read $x_3 / x_1 = 1.2$ aloud as a sentence, where $x_i$ is the revenue on day $i$. Which level of measurement does it need?
+3.  Read \\x_3 / x_1 = 1.2\\ aloud as a sentence, where \\x_i\\ is the revenue on day \\i\\. Which level of measurement does it need?
 4.  The ratings of five days are 4, 3, 2, 3, 3. Compute the median, and say why the mean is less safe.
 5.  Why is temperature in °C an interval variable and not a ratio variable?
 
