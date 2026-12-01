@@ -1,89 +1,97 @@
-[Download the PDF version](cv.pdf)
+I am an economist, statistician and Adjunct professor at the intersection of **economics, finance, mathematics and machine learning**. I apply **econometrics and machine learning** to complex financial and economic systems. building robust, interpretable models and communicating them clearly.
 
-> **NOTE:**
->
-> **Bordeaux, France** <guillaumegilles@me.com> · [ggilles.dev](https://ggilles.dev/) · [GitHub](https://github.com/guillaumegilles) · [LinkedIn](https://www.linkedin.com/in/guillaumegilles/)
+[LinkedIn](https://www.linkedin.com/in/guillaumegilles) [GitHub](https://github.com/guillaumegilles) [ggilles.dev](https://ggilles.dev/) [Email](mailto:hello@ggilles.dev)
 
-## Profile
+## Skills
 
-I am an economist, statistician and Python developer working at the intersection of **economics, finance, mathematics and machine learning**. My experience spans regional economic analysis, financial-risk assessment, statistical modelling, time-series analysis and higher-education teaching.
+### Economics, Finance & strategy
 
-I am particularly interested in using **econometrics, machine learning and deep learning** to study complex economic and financial systems. My approach combines economic reasoning, rigorous quantitative methods and clear communication, with an emphasis on models that are robust, interpretable and useful for decision-making.
+- Economic and financial analysis
+- Monetary and financial economics
+- Business model and risk analysis
 
-## Areas of expertise
+### Data Science & Quantitative Modelling
 
-| Quantitative analysis | Economics and finance | Technology and communication |
-|----|----|----|
-| Statistical modelling | Business-cycle analysis | Python and R |
-| Time-series analysis | Financial analysis | Data preparation and reporting |
-| Machine learning | Corporate risk assessment | Reproducible workflows |
-| Model evaluation | IAS/IFRS and French standards | Technical documentation |
-| Econometrics | Financial strategy | Teaching and knowledge transfer |
+- Statistics, econometrics, and time-series analysis
+- Machine learning and deep learning
+- Predictive modeling and quantitative methods
+- Data preparation and feature engineering
+- Python programming and software testing
+
+### Project leadership, Communication & Decision Support
+
+- Analytical thinking, synthesis and strategic recommendations
+- Reporting and data visualization
+- Management of data and analytics projects
+- Presentation, teaching and knowledge sharing
+- Technology, economic and financial intelligence
 
 ## Professional experience
 
-### Statistician and Economist \| Banque de France
+### Statistician and Economist
 
-*2020-present*
+##### Banque de France
 
-- Lead the collection and quality assurance of regional economic data used for business-cycle analysis.
-- Model and analyse statistical series to identify trends, structural breaks and decision-relevant signals.
-- Produce monthly economic reports and communicate quantitative findings to non-specialist audiences.
+###### 2020-Present
 
-### Adjunct Lecturer \| INSEEC, ESSCA and ECE
+- Lead collection and quality assurance of regional economic data for business-cycle analysis.
+- Model statistical series and produce monthly economic reports for non-specialist audiences.
 
-*2019-present, alongside my main position*
+### Adjunct Professor
 
-- Teach financial analysis, mathematics and statistics from first-year undergraduate to Master’s level.
-- Supervise approximately ten final dissertations, covering research design, quantitative analysis and presentation.
-- Translate technical concepts into practical frameworks for students from varied academic backgrounds.
+##### INSEEC, ESSCA and ECE
 
-### Senior Financial Analyst \| Banque de France
+###### 2019-Present
 
-*2011-2020*
+- Teach financial analysis, mathematics and statistics, first-year to Master’s level.
+- Supervise ten final dissertations per year.
 
-- Assessed the financial risk of major French companies using statutory and consolidated accounts.
-- Produced and presented structured, evidence-based analyses for professional decision-makers.
-- Applied IAS/IFRS frameworks and French accounting standards to the interpretation of consolidated financial statements.
+### Senior Financial Analyst
 
-## Education and certifications
+##### Banque de France
 
-- **Data Scientist Certification**, ENSAE-ENSAI, CEPE, 2023
-- **Master’s Degree in MIAGE**, University of Bordeaux, 2022
-- **Master’s Degree in Finance**, IAE Bordeaux, 2019
-- **Financial Analyst Certification**, ESSEC Business School, 2016
-- **Bachelor’s Degree in Management Sciences**, IAE Amiens, 2009
+###### 2011-2020
 
-## Research and technical interests
+- Assessed the financial risk of major French companies from statutory and consolidated accounts.
+- Applied IAS/IFRS frameworks and French standards to consolidated financial statements.
 
-My current interests include:
+### Accountant
 
-- financial econometrics and macro-financial forecasting;
-- nonlinear dynamics and complexity in economic systems;
-- machine learning and deep learning for time-series data;
-- model interpretability, robustness and validation;
-- the interaction between economic expertise and data-driven methods.
+##### KPMG
 
-I am especially motivated by interdisciplinary projects that connect methodological depth with concrete economic or financial questions.
+###### 2009
 
-## Selected projects
+- Booked supplier invoices, handled client billing and tracked payments.
+- Contributed to monthly and year-end closings.
+
+## Selected research and projects
 
 I design and publish independent projects to deepen my technical practice and create reproducible, usable tools.
 
-- **Personal website and technical portfolio:** development and publication of articles, analyses and technical projects on [ggilles.dev](https://ggilles.dev/).
-- **Meal-booking web application:** functional design, project architecture and source-code publication.
-- **Specification-driven development environment:** a dedicated workflow for developing software from explicit, testable specifications.
+### Economic forecasting with machine learning
 
-See my current work on [GitHub](https://github.com/guillaumegilles).
+Comparison of econometric and machine-learning approaches for forecasting.
 
-## What I bring
+[View project →](#)
 
-- More than a decade of experience connecting financial information with professional judgement.
-- Hands-on responsibility for regional economic data, statistical analysis and recurring publications.
-- A dual academic background in finance and business information systems.
-- The ability to move from data preparation and modelling to interpretation, reporting and teaching.
-- Professional fluency in French and English, with English at C1 level.
+### Nonlinear economic dynamics
 
-> **TIP:**
->
-> **Open to conversations about** quantitative economics, financial data science, applied research, teaching and interdisciplinary projects involving statistics, econometrics or machine learning.
+Modeling feedback, adaptation and nonlinear interactions in economic systems.
+
+[View project →](#)
+
+### Spec-Driven Development
+
+A dedicated workflow for developing software from explicit, testable specifications
+
+[View project →](#)
+
+## Education and certifications
+
+- **Data Scientist Certification**, ENSAE-ENSAI/CEPE 2023
+- **Master’s in MIAGE**, University of Bordeaux 2022
+- **Master’s in Finance**, IAE Bordeaux 2019
+- **Financial Analyst Certification**, ESSEC 2016
+- **Bachelor in Management Sciences**, IAE Amiens 2009
+
+[Download the PDF version](cv.pdf)

@@ -111,19 +111,19 @@ Ordre de grandeur suffisant
 
 | Question | Réponse |
 |----|----|
-| 10 000 € placés 3 ans à 4 % valent… | $10\,000 \times 1{,}04^3 \approx 11\,249$ € |
-| Valeur actuelle de 12 000 € reçus dans 2 ans à 6 % ? | $12\,000 / 1{,}06^2 \approx 10\,680$ € |
-| Taux mensuel équivalent à 6 % annuel ? | $1{,}06^{1/12} - 1 \approx 0{,}487\,\%$ (≈ 0,5 %) |
-| Perpétuité de 500 €/an au taux de 5 % ? | $500 / 0{,}05 = 10\,000$ € |
+| 10 000 € placés 3 ans à 4 % valent… | \\10\\000 \times 1{,}04^3 \approx 11\\249\\ € |
+| Valeur actuelle de 12 000 € reçus dans 2 ans à 6 % ? | \\12\\000 / 1{,}06^2 \approx 10\\680\\ € |
+| Taux mensuel équivalent à 6 % annuel ? | \\1{,}06^{1/12} - 1 \approx 0{,}487\\\\\\ (≈ 0,5 %) |
+| Perpétuité de 500 €/an au taux de 5 % ? | \\500 / 0{,}05 = 10\\000\\ € |
 
 Capitaliser, actualiser, convertir un taux, valoriser une rente : **toute la journée s’appuie sur ces quatre gestes.**
 
 ## 1.2 Erreurs à corriger avant de continuer
 
-1.  **Capitalisation ≠ actualisation** — capitaliser va vers le futur ($C_n = C_0(1+i)^n$), actualiser revient au présent ($V_0 = V_n/(1+i)^n$).
+1.  **Capitalisation ≠ actualisation** — capitaliser va vers le futur (\\C_n = C_0(1+i)^n\\), actualiser revient au présent (\\V_0 = V_n/(1+i)^n\\).
 2.  **Convertir le taux** — échéances trimestrielles + taux annuel → taux trimestriel *équivalent*.
 3.  **Décalage d’une période** — premier versement en début ou en fin de période ?
-4.  **Pourcentage non converti** — $i = 5\,\%$ → $0{,}05$, *pas* $5$.
+4.  **Pourcentage non converti** — \\i = 5\\\\\\ → \\0{,}05\\, *pas* \\5\\.
 
 2 Séquence 2\
 Emprunt à annuités constantes
@@ -198,30 +198,29 @@ t = 2
 
 t = 3
 
-$$60\,000 = \frac{A}{1{,}05} + \frac{A}{1{,}05^2} + \frac{A}{1{,}05^3}
-= A \cdot \frac{1 - 1{,}05^{-3}}{0{,}05}$$
+\\60\\000 = \frac{A}{1{,}05} + \frac{A}{1{,}05^2} + \frac{A}{1{,}05^3} = A \cdot \frac{1 - 1{,}05^{-3}}{0{,}05}\\
 
-$$A = 60\,000 \times \frac{0{,}05}{1 - 1{,}05^{-3}} \approx 22\,032{,}51\ €$$
+\\A = 60\\000 \times \frac{0{,}05}{1 - 1{,}05^{-3}} \approx 22\\032{,}51\\ €\\
 
 ## 2.5 La formule de l’annuité constante
 
-$$A = C_0 \cdot \frac{i}{1-(1+i)^{-n}}$$
+\\A = C_0 \cdot \frac{i}{1-(1+i)^{-n}}\\
 
-$C_0$ montant emprunté · $i$ taux **par période** · $n$ nombre d’échéances · $A$ échéance constante de **fin** de période
+\\C_0\\ montant emprunté · \\i\\ taux **par période** · \\n\\ nombre d’échéances · \\A\\ échéance constante de **fin** de période
 
-C’est l’**inversion** de la valeur actuelle d’une suite d’annuités (Module 1) : $C_0 = A \cdot \dfrac{1-(1+i)^{-n}}{i}$.
+C’est l’**inversion** de la valeur actuelle d’une suite d’annuités (Module 1) : \\C_0 = A \cdot \dfrac{1-(1+i)^{-n}}{i}\\.
 
-Si $n$ augmente → $A$ baisse… mais le total des intérêts **augmente**.
+Si \\n\\ augmente → \\A\\ baisse… mais le total des intérêts **augmente**.
 
 ## 2.6 Structure d’une échéance
 
-À la période $t$, avec $CRD_0 = C_0$ et $CRD_n = 0$ :
+À la période \\t\\, avec \\CRD_0 = C_0\\ et \\CRD_n = 0\\ :
 
-| Composante                 | Formule              |
-|----------------------------|----------------------|
-| Intérêts $I_t$             | $CRD_{t-1} \times i$ |
-| Amortissement $Am_t$       | $A - I_t$            |
-| Capital restant dû $CRD_t$ | $CRD_{t-1} - Am_t$   |
+| Composante                   | Formule                 |
+|------------------------------|-------------------------|
+| Intérêts \\I_t\\             | \\CRD\_{t-1} \times i\\ |
+| Amortissement \\Am_t\\       | \\A - I_t\\             |
+| Capital restant dû \\CRD_t\\ | \\CRD\_{t-1} - Am_t\\   |
 
 Annuité **fixe**, composition **qui bascule** des intérêts vers le capital.
 
@@ -229,7 +228,7 @@ Annuité **fixe**, composition **qui bascule** des intérêts vers le capital.
 
 > **100 000 €** sur **5 ans** à **4 %**, annuités constantes.
 
-$$A = 100\,000 \times \frac{0{,}04}{1-1{,}04^{-5}} = 100\,000 \times \frac{0{,}04}{0{,}17807} \approx 22\,463\ €$$
+\\A = 100\\000 \times \frac{0{,}04}{1-1{,}04^{-5}} = 100\\000 \times \frac{0{,}04}{0{,}17807} \approx 22\\463\\ €\\
 
 | Période | CRD début | Intérêts | Amortissement | Annuité | CRD fin |
 |--------:|----------:|---------:|--------------:|--------:|--------:|
@@ -241,7 +240,7 @@ $$A = 100\,000 \times \frac{0{,}04}{1-1{,}04^{-5}} = 100\,000 \times \frac{0{,}0
 
 \*Écart de 2 € dû à l’arrondi de l’annuité : on ajuste la dernière échéance.
 
-Coût total des intérêts : $22\,463 \times 5 - 100\,000 =$ **12 315 €**
+Coût total des intérêts : \\22\\463 \times 5 - 100\\000 =\\ **12 315 €**
 
 ## 2.8 Lire le tableau
 
@@ -266,7 +265,7 @@ L’annuité est fixe, sa composition bascule.
 
 > **10 000 €** sur **2 ans** à **6 %**, annuités constantes. Annuité ? Intérêts et amortissement de chaque année ?
 
-$A = 10\,000 \times \dfrac{0{,}06}{1 - 1{,}06^{-2}} \approx$ **5 454,37 €**
+\\A = 10\\000 \times \dfrac{0{,}06}{1 - 1{,}06^{-2}} \approx\\ **5 454,37 €**
 
 | Année | Intérêts | Amortissement |  CRD fin |
 |------:|---------:|--------------:|---------:|
@@ -307,7 +306,7 @@ Votre choix
 
 Actualisons chaque colonne à 5 % :
 
-$$\frac{3\,000}{1{,}05} + \frac{3\,000}{1{,}05^2} + \frac{63\,000}{1{,}05^3} = 60\,000\ €$$
+\\\frac{3\\000}{1{,}05} + \frac{3\\000}{1{,}05^2} + \frac{63\\000}{1{,}05^3} = 60\\000\\ €\\
 
 Les trois colonnes valent **exactement 60 000 €** : même coût actuariel.
 
@@ -353,17 +352,17 @@ Faire tester : allonger la durée (3 → 10 ans). L’écart d’intérêts en e
 
 ### 3.4.1 Amortissement constant
 
-$$Am = \frac{C_0}{n}$$
+\\Am = \frac{C_0}{n}\\
 
-$A_t = \dfrac{C_0}{n} + CRD_{t-1} \times i$
+\\A_t = \dfrac{C_0}{n} + CRD\_{t-1} \times i\\
 
 Échéances **décroissantes**
 
 ### 3.4.2 In fine
 
-$$I_t = C_0 \times i$$
+\\I_t = C_0 \times i\\
 
-Dernière échéance : $C_0 \times i + C_0 = C_0(1+i)$
+Dernière échéance : \\C_0 \times i + C_0 = C_0(1+i)\\
 
 **Falaise** finale
 
@@ -371,13 +370,13 @@ Dernière échéance : $C_0 \times i + C_0 = C_0(1+i)$
 
 **Partiel** : on paie les intérêts, on n’amortit pas.
 
-**Total** : aucun flux ; le capital devient $C_0(1+i)^d$.
+**Total** : aucun flux ; le capital devient \\C_0(1+i)^d\\.
 
-Dans tous les cas : échéance = $Am_t + CRD_{t-1} \times i$, avec $\sum Am_t = C_0$. Seul change le **rythme** de remboursement du capital.
+Dans tous les cas : échéance = \\Am_t + CRD\_{t-1} \times i\\, avec \\\sum Am_t = C_0\\. Seul change le **rythme** de remboursement du capital.
 
 ## 3.5 Exemple résolu — 90 000 € sur 3 ans à 4 %
 
-**Amortissement constant** : $Am = 90\,000 / 3 = 30\,000$ €
+**Amortissement constant** : \\Am = 90\\000 / 3 = 30\\000\\ €
 
 | Période | CRD début | Intérêts | Amort. | Échéance |
 |--------:|----------:|---------:|-------:|---------:|
@@ -389,14 +388,14 @@ Intérêts : **7 200 €**
 
 **In fine**
 
-- Années 1 et 2 : $90\,000 \times 0{,}04 = 3\,600$ €
-- Année 3 : $90\,000 \times 1{,}04 = 93\,600$ €
+- Années 1 et 2 : \\90\\000 \times 0{,}04 = 3\\600\\ €
+- Année 3 : \\90\\000 \times 1{,}04 = 93\\600\\ €
 
 Intérêts : **10 800 €**
 
 **Annuités constantes** (pour comparer)
 
-$A \approx 32\,431$ € · intérêts ≈ **7 294 €**
+\\A \approx 32\\431\\ € · intérêts ≈ **7 294 €**
 
 ## 3.6 Avantages et risques
 
@@ -421,9 +420,9 @@ Plus d’intérêts ≠ plus cher. Peut-être juste plus longtemps emprunté.
 
 > **120 000 €** in fine sur **4 ans** à **5 %**. Flux des années 1 à 3 ? Flux de l’année 4 ? Intérêts totaux ?
 
-- Années 1 à 3 : $120\,000 \times 0{,}05 =$ **6 000 €**
-- Année 4 : $6\,000 + 120\,000 =$ **126 000 €**
-- Intérêts totaux : $4 \times 6\,000 =$ **24 000 €**
+- Années 1 à 3 : \\120\\000 \times 0{,}05 =\\ **6 000 €**
+- Année 4 : \\6\\000 + 120\\000 =\\ **126 000 €**
+- Intérêts totaux : \\4 \times 6\\000 =\\ **24 000 €**
 
 Quelle question poser à l’emprunteur avant de signer ? → « D’où viendront les 120 000 € en année 4 ? »
 
@@ -462,7 +461,7 @@ Offre B (4,5 %) · 4 ans
 
 **Offre B** : on reçoit 50 000 € et les 4 échéances actualisées à 4,5 % valent exactement 50 000 € → coût réel **4,5 %**.
 
-**Offre A** : la ligne du temps change à $t = 0$ !
+**Offre A** : la ligne du temps change à \\t = 0\\ !
 
 \+ 48 500\
 reçu net
@@ -483,13 +482,13 @@ t = 4
 
 ## 4.3 Étape 2 — Tester l’offre A à 4,5 %
 
-|     Année | Échéance A | Facteur $1/1{,}045^t$ | Valeur actuelle |
-|----------:|-----------:|----------------------:|----------------:|
-|         1 |  13 774,50 |                0,9569 |       13 181,34 |
-|         2 |  13 774,50 |                0,9157 |       12 613,72 |
-|         3 |  13 774,50 |                0,8763 |       12 070,55 |
-|         4 |  13 774,50 |                0,8386 |       11 550,77 |
-| **Total** |            |                       |   **49 416,38** |
+|     Année | Échéance A | Facteur \\1/1{,}045^t\\ | Valeur actuelle |
+|----------:|-----------:|------------------------:|----------------:|
+|         1 |  13 774,50 |                  0,9569 |       13 181,34 |
+|         2 |  13 774,50 |                  0,9157 |       12 613,72 |
+|         3 |  13 774,50 |                  0,8763 |       12 070,55 |
+|         4 |  13 774,50 |                  0,8386 |       11 550,77 |
+| **Total** |            |                         |   **49 416,38** |
 
 À 4,5 %, ce que l’entreprise rend vaut **49 416 €** \> **48 500 €** reçus.
 
@@ -512,13 +511,13 @@ Malgré son taux affiché plus bas, **A est la plus chère**. Revenez sur votre 
 
 ## 4.5 Le taux actuariel (TAEG)
 
-$$\text{Montant net reçu} = \sum_{t=1}^{n} \frac{Flux_t}{(1+r)^t}$$
+\\\text{Montant net reçu} = \sum\_{t=1}^{n} \frac{Flux_t}{(1+r)^t}\\
 
-Le taux $r$ qui égalise ce que je **reçois vraiment** aujourd’hui et la valeur actuelle de **tout ce que je rendrai** (échéances, frais, assurance).
+Le taux \\r\\ qui égalise ce que je **reçois vraiment** aujourd’hui et la valeur actuelle de **tout ce que je rendrai** (échéances, frais, assurance).
 
-- Sans frais : $r$ = taux affiché.
-- Frais ↑ → montant net reçu ↓, échéances inchangées → $r$ ↑.
-- Durée courte → des frais fixes pèsent **plus lourd** dans $r$.
+- Sans frais : \\r\\ = taux affiché.
+- Frais ↑ → montant net reçu ↓, échéances inchangées → \\r\\ ↑.
+- Durée courte → des frais fixes pèsent **plus lourd** dans \\r\\.
 
 ## 4.6 Calcul pratique — Excel
 
@@ -528,8 +527,8 @@ Le taux $r$ qui égalise ce que je **reçois vraiment** aujourd’hui et la vale
 | Valeur future | `VC(taux;npm;vpm)` | Idem |
 | Annuité | `VPM(taux;npm;va)` | `va` = montant emprunté |
 | Taux actuariel | `TAUX(npm;vpm;va)` | `va` = montant **net** reçu |
-| VAN générale | `VAN(taux;flux1:fluxn)` + flux initial | Exclure le flux à $t=0$ |
-| TRI | `TRI(flux0:fluxn)` | Inclure le flux à $t=0$ |
+| VAN générale | `VAN(taux;flux1:fluxn)` + flux initial | Exclure le flux à \\t=0\\ |
+| TRI | `TRI(flux0:fluxn)` | Inclure le flux à \\t=0\\ |
 
 **Signes** : entrées (montant reçu) **positives**, sorties (remboursements) **négatives**. Une seule convention dans tout le modèle.
 
@@ -539,10 +538,10 @@ Offre A : `=TAUX(4;-13774,50;48500)` → **5,30 %**
 
 > **100 000 €**, taux facial **4 %**, **5 ans**, frais de dossier **2 000 €** à l’origine.
 
-- Montant net reçu : $100\,000 - 2\,000 = 98\,000$ €
-- Annuité inchangée (calculée sur 100 000 €) : $A \approx 22\,463$ €
+- Montant net reçu : \\100\\000 - 2\\000 = 98\\000\\ €
+- Annuité inchangée (calculée sur 100 000 €) : \\A \approx 22\\463\\ €
 
-$$98\,000 = 22\,463 \cdot \frac{1-(1+r)^{-5}}{r}$$
+\\98\\000 = 22\\463 \cdot \frac{1-(1+r)^{-5}}{r}\\
 
 `=TAUX(5;-22463;98000)` →
 
@@ -594,13 +593,13 @@ Votre pronostic   ① 1 060 €   ② 1 000 €   ③ ≈ 973 €   ④ ≈ 
 
 | Terme | Définition |
 |----|----|
-| Valeur nominale $N$ | Capital de référence sur lequel sont calculés les coupons |
-| Coupon $C$ | Intérêt versé chaque période : $C = N \times$ taux facial |
+| Valeur nominale \\N\\ | Capital de référence sur lequel sont calculés les coupons |
+| Coupon \\C\\ | Intérêt versé chaque période : \\C = N \times\\ taux facial |
 | Taux facial | Taux d’intérêt nominal de l’obligation (fixe) |
-| Maturité $n$ | Durée restant jusqu’au remboursement |
-| Prix d’émission / de remboursement | Prix payé à l’émission / montant rendu à l’échéance (souvent $N$) |
-| Rendement actuariel $r$ | Taux qui égalise le prix et la valeur actuelle des flux |
-| Prime / Décote | Prix $> N$ : prime (surcote) · Prix $< N$ : décote |
+| Maturité \\n\\ | Durée restant jusqu’au remboursement |
+| Prix d’émission / de remboursement | Prix payé à l’émission / montant rendu à l’échéance (souvent \\N\\) |
+| Rendement actuariel \\r\\ | Taux qui égalise le prix et la valeur actuelle des flux |
+| Prime / Décote | Prix \\\> N\\ : prime (surcote) · Prix \\\< N\\ : décote |
 
 ## 6.3 Ce que vaut le titre à 6 %
 
@@ -627,12 +626,12 @@ t = 2
 
 t = 3
 
-|     Année |  Flux | $1/1{,}06^t$ |         VA |
-|----------:|------:|-------------:|-----------:|
-|         1 |    50 |       0,9434 |      47,17 |
-|         2 |    50 |       0,8900 |      44,50 |
-|         3 | 1 050 |       0,8396 |     881,60 |
-| **Total** |       |              | **973,27** |
+|     Année |  Flux | \\1/1{,}06^t\\ |         VA |
+|----------:|------:|---------------:|-----------:|
+|         1 |    50 |         0,9434 |      47,17 |
+|         2 |    50 |         0,8900 |      44,50 |
+|         3 | 1 050 |         0,8396 |     881,60 |
+| **Total** |       |                | **973,27** |
 
 ≈ 973 €
 
@@ -642,33 +641,33 @@ Contrôle : à 5 %, la même somme donne **1 000 €**, le prix d’origine.
 
 ## 6.4 Le prix d’une obligation à taux fixe
 
-$$P_0 = \underbrace{C \cdot \frac{1-(1+r)^{-n}}{r}}_{\text{rente de coupons}} + \underbrace{\frac{N}{(1+r)^n}}_{\text{nominal}}$$
+\\P_0 = \underbrace{C \cdot \frac{1-(1+r)^{-n}}{r}}\_{\text{rente de coupons}} + \underbrace{\frac{N}{(1+r)^n}}\_{\text{nominal}}\\
 
-$C$ coupon · $N$ nominal · $n$ maturité · $r$ **taux de marché** (rendement exigé)
+\\C\\ coupon · \\N\\ nominal · \\n\\ maturité · \\r\\ **taux de marché** (rendement exigé)
 
 Les flux sont **figés** ; c’est le **prix** qui s’ajuste pour que le rendement colle au marché.
 
-**Zéro-coupon** : aucun coupon, seul $N$ est versé à maturité → $P_0 = \dfrac{N}{(1+r)^n}$
+**Zéro-coupon** : aucun coupon, seul \\N\\ est versé à maturité → \\P_0 = \dfrac{N}{(1+r)^n}\\
 
 ## 6.5 Exemple résolu — Obligation avec prime
 
 > Nominal **1 000 €**, coupon **4 %** (40 €/an), maturité **4 ans**, taux de marché **3 %**.
 
-$$P_0 = 40 \times \frac{1-1{,}03^{-4}}{0{,}03} + \frac{1\,000}{1{,}03^4}$$
+\\P_0 = 40 \times \frac{1-1{,}03^{-4}}{0{,}03} + \frac{1\\000}{1{,}03^4}\\
 
-$$\approx 148{,}68 + 888{,}49 = 1\,037{,}17\ €$$
+\\\approx 148{,}68 + 888{,}49 = 1\\037{,}17\\ €\\
 
 Taux de marché (3 %) \< taux facial (4 %) → l’obligation cote **au-dessus du pair** : prime d’environ **37 €**.
 
 ## 6.6 Taux en haut, prix en bas
 
-| Situation                       | Effet sur le prix       |
-|---------------------------------|-------------------------|
-| Taux de marché $r$ **augmente** | Prix $P_0$ **diminue**  |
-| Taux de marché $r$ **diminue**  | Prix $P_0$ **augmente** |
-| $r$ = taux facial               | $P_0 = N$ (au pair)     |
-| $r$ \< taux facial              | $P_0 > N$ (prime)       |
-| $r$ \> taux facial              | $P_0 < N$ (décote)      |
+| Situation                         | Effet sur le prix         |
+|-----------------------------------|---------------------------|
+| Taux de marché \\r\\ **augmente** | Prix \\P_0\\ **diminue**  |
+| Taux de marché \\r\\ **diminue**  | Prix \\P_0\\ **augmente** |
+| \\r\\ = taux facial               | \\P_0 = N\\ (au pair)     |
+| \\r\\ \< taux facial              | \\P_0 \> N\\ (prime)      |
+| \\r\\ \> taux facial              | \\P_0 \< N\\ (décote)     |
 
 La relation est **convexe** : −1 point de taux fait monter le prix *plus* que +1 point ne le fait baisser.
 
@@ -721,7 +720,7 @@ Taux en haut, prix en bas : c’est une balançoire.
 
 > Zéro-coupon de nominal **1 000 €**, maturité **10 ans**, taux de marché **4 %**. Prix ?
 
-$P_0 = 1\,000 / 1{,}04^{10} \approx$ **675,56 €**
+\\P_0 = 1\\000 / 1{,}04^{10} \approx\\ **675,56 €**
 
 7 Séquence 6\
 Sensibilité obligataire
@@ -746,20 +745,20 @@ Votre pronostic   ① Z   ② K   ③ autant l’une que l’autre
 
 ## 7.2 La date moyenne de récupération
 
-| Année $t$ |  Flux |     VA à 5 % | Poids dans le prix | $t$ × poids |
-|----------:|------:|-------------:|-------------------:|------------:|
-|         1 |    80 |        76,19 |             6,74 % |       0,067 |
-|         2 |    80 |        72,56 |             6,42 % |       0,128 |
-|         3 |    80 |        69,11 |             6,12 % |       0,184 |
-|         4 |    80 |        65,82 |             5,83 % |       0,233 |
-|         5 | 1 080 |       846,21 |            74,89 % |       3,745 |
-| **Total** |       | **1 129,88** |          **100 %** |    **4,36** |
+| Année \\t\\ |  Flux |     VA à 5 % | Poids dans le prix | \\t\\ × poids |
+|------------:|------:|-------------:|-------------------:|--------------:|
+|           1 |    80 |        76,19 |             6,74 % |         0,067 |
+|           2 |    80 |        72,56 |             6,42 % |         0,128 |
+|           3 |    80 |        69,11 |             6,12 % |         0,184 |
+|           4 |    80 |        65,82 |             5,83 % |         0,233 |
+|           5 | 1 080 |       846,21 |            74,89 % |         3,745 |
+|   **Total** |       | **1 129,88** |          **100 %** |      **4,36** |
 
 K : 4,36 ans
 
 Z : 5 ans
 
-un seul flux, prix $1\,000/1{,}05^5 = 783{,}53$ €
+un seul flux, prix \\1\\000/1{,}05^5 = 783{,}53\\ €
 
 Pour +1 point de taux : Z perd **4,63 %**, K perd **4,04 %** → Z est la plus exposée (réponse ①).
 
@@ -798,13 +797,13 @@ Coupon 80 € = obligation K (4,36 ans). Coupon 0 = Z (5 ans exactement). Faire 
 
 ## 7.4 Duration de Macaulay
 
-$$D_M = \frac{\displaystyle\sum_{t=1}^{n} t \cdot \frac{CF_t}{(1+r)^t}}{P_0}$$
+\\D_M = \frac{\displaystyle\sum\_{t=1}^{n} t \cdot \frac{CF_t}{(1+r)^t}}{P_0}\\
 
-Moyenne des dates $t$, pondérée par la part de chaque flux actualisé dans le prix $P_0$.
+Moyenne des dates \\t\\, pondérée par la part de chaque flux actualisé dans le prix \\P_0\\.
 
 - Exprimée en **années**.
-- Zéro-coupon : $D_M = n$. Avec coupons : $D_M < n$.
-- Coupons ↑ → argent récupéré plus tôt → $D_M$ ↓.
+- Zéro-coupon : \\D_M = n\\. Avec coupons : \\D_M \< n\\.
+- Coupons ↑ → argent récupéré plus tôt → \\D_M\\ ↓.
 
 ## 7.5 Quand le choc de taux grossit
 
@@ -822,17 +821,17 @@ La perte est-elle proportionnelle au choc ?
 
 ## 7.6 Duration modifiée
 
-$$D^* = \frac{D_M}{1 + r} \qquad\qquad \frac{\Delta P}{P} \approx -D^* \cdot \Delta r$$
+\\D^\* = \frac{D_M}{1 + r} \qquad\qquad \frac{\Delta P}{P} \approx -D^\* \cdot \Delta r\\
 
-$\Delta r$ en décimal : 1 point = 0,01
+\\\Delta r\\ en décimal : 1 point = 0,01
 
-Pour K : $D^* = 4{,}36 / 1{,}05 \approx 4{,}15$ → +1 point ≈ **−4,15 %**.
+Pour K : \\D^\* = 4{,}36 / 1{,}05 \approx 4{,}15\\ → +1 point ≈ **−4,15 %**.
 
-**Pourquoi ?** $P(r) = \sum CF_t(1+r)^{-t}$, donc
+**Pourquoi ?** \\P(r) = \sum CF_t(1+r)^{-t}\\, donc
 
-$$\frac{dP}{dr} = -\frac{1}{1+r}\sum_{t=1}^{n} t \cdot \frac{CF_t}{(1+r)^t} = -\frac{D_M}{1+r}\,P = -D^* \cdot P$$
+\\\frac{dP}{dr} = -\frac{1}{1+r}\sum\_{t=1}^{n} t \cdot \frac{CF_t}{(1+r)^t} = -\frac{D_M}{1+r}\\P = -D^\* \cdot P\\
 
-$D^*$ est la **pente relative** de la courbe prix-taux : une tangente.
+\\D^\*\\ est la **pente relative** de la courbe prix-taux : une tangente.
 
 ## 7.7 Tangente et convexité 🎛️
 
@@ -878,20 +877,20 @@ La courbe exacte est toujours au-dessus de la tangente : l’écart, toujours fa
 
 > Nominal **1 000 €**, coupon **6 %** (60 €), **3 ans**, taux de marché **6 %** (prix 1 000 €).
 
-|       $t$ | $CF_t$ | $CF_t/1{,}06^t$ | $t \cdot CF_t/1{,}06^t$ |
-|----------:|-------:|----------------:|------------------------:|
-|         1 |     60 |           56,60 |                   56,60 |
-|         2 |     60 |           53,40 |                  106,80 |
-|         3 |  1 060 |          890,00 |                2 669,99 |
-| **Total** |        |    **1 000,00** |            **2 833,39** |
+|     \\t\\ | \\CF_t\\ | \\CF_t/1{,}06^t\\ | \\t \cdot CF_t/1{,}06^t\\ |
+|----------:|---------:|------------------:|--------------------------:|
+|         1 |       60 |             56,60 |                     56,60 |
+|         2 |       60 |             53,40 |                    106,80 |
+|         3 |    1 060 |            890,00 |                  2 669,99 |
+| **Total** |          |      **1 000,00** |              **2 833,39** |
 
-$D_M = 2\,833{,}39 / 1\,000 \approx$ **2,83 ans**
+\\D_M = 2\\833{,}39 / 1\\000 \approx\\ **2,83 ans**
 
-$D^* = 2{,}83 / 1{,}06 \approx$ **2,67**
+\\D^\* = 2{,}83 / 1{,}06 \approx\\ **2,67**
 
 Hausse de **0,5 point** :
 
-$\Delta P/P \approx -2{,}67 \times 0{,}005 \approx$ **−1,34 %**
+\\\Delta P/P \approx -2{,}67 \times 0{,}005 \approx\\ **−1,34 %**
 
 Recalcul exact à 6,5 % : **986,76 €**, soit **−1,32 %**.
 
@@ -909,7 +908,7 @@ Duration = centre de gravité des flux. Grand choc → pensez convexité.
 
 > Un portefeuille a une duration modifiée de **6**. Les taux montent de **0,5 point**.
 
-$\Delta P / P \approx -6 \times 0{,}005 =$ **−3 %**
+\\\Delta P / P \approx -6 \times 0{,}005 =\\ **−3 %**
 
 > Le trésorier anticipe une **hausse des taux**. Allonge-t-il ou raccourcit-il la duration de son portefeuille ?
 
@@ -948,7 +947,7 @@ Pour chaque financement :
 
 | Étape | Questions | Outil | Durée |
 |----|----|----|---:|
-| 1 | 1 et 2 | Annuité (S2), $C_0/n$ + intérêts sur CRD (S3), $C_0 \times i$ (S3) | 15 min |
+| 1 | 1 et 2 | Annuité (S2), \\C_0/n\\ + intérêts sur CRD (S3), \\C_0 \times i\\ (S3) | 15 min |
 | 2 | 3 | Taux actuariel sur 594 000 € nets (S4) | 10 min |
 | 3 | 4 à 6 | Comparer année 1 / année 7, risques, profil de trésorerie | 10 min |
 
@@ -963,11 +962,11 @@ Pour chaque financement :
 | Intérêts totaux  | 94 597 € |  84 000 € | 134 400 € + 6 000 € frais |
 | Taux actuariel   |    3,8 % |     3,5 % |                **3,36 %** |
 
-**A** : $A = 600\,000 \times \dfrac{0{,}038}{1 - 1{,}038^{-7}} = 600\,000 \times \dfrac{0{,}038}{0{,}229773} \approx 99\,228$ €
+**A** : \\A = 600\\000 \times \dfrac{0{,}038}{1 - 1{,}038^{-7}} = 600\\000 \times \dfrac{0{,}038}{0{,}229773} \approx 99\\228\\ €
 
-**B** : $Am = 600\,000/7 \approx 85\,714$ € · $A_1 = 85\,714 + 21\,000$ · $A_7 = 85\,714 \times 1{,}035$ · $\sum I_t = 0{,}035 \times 600\,000 \times \frac{7+1}{2}$
+**B** : \\Am = 600\\000/7 \approx 85\\714\\ € · \\A_1 = 85\\714 + 21\\000\\ · \\A_7 = 85\\714 \times 1{,}035\\ · \\\sum I_t = 0{,}035 \times 600\\000 \times \frac{7+1}{2}\\
 
-**C** : $594\,000 = 19\,200 \cdot \dfrac{1-(1+r)^{-7}}{r} + \dfrac{600\,000}{(1+r)^7}$ → $r \approx 3{,}36\,\%$
+**C** : \\594\\000 = 19\\200 \cdot \dfrac{1-(1+r)^{-7}}{r} + \dfrac{600\\000}{(1+r)^7}\\ → \\r \approx 3{,}36\\\\\\
 
 ## 8.4 Correction — Étape 3
 
@@ -995,37 +994,37 @@ Ce qu’il faut retenir, et le mettre en pratique.
 
 #### Σ Annuités constantes
 
-$A = C_0 \dfrac{i}{1-(1+i)^{-n}}$
+\\A = C_0 \dfrac{i}{1-(1+i)^{-n}}\\
 
-$I_t = CRD_{t-1} \times i$ · $Am_t = A - I_t$
+\\I_t = CRD\_{t-1} \times i\\ · \\Am_t = A - I_t\\
 
 #### ⇅ Modalités
 
-Amort. constant : $Am = C_0/n$
+Amort. constant : \\Am = C_0/n\\
 
-In fine : $I_t = C_0\,i$, puis $C_0(1+i)$
+In fine : \\I_t = C_0\\i\\, puis \\C_0(1+i)\\
 
 #### % Taux actuariel
 
-Net reçu $= \sum \dfrac{Flux_t}{(1+r)^t}$
+Net reçu \\= \sum \dfrac{Flux_t}{(1+r)^t}\\
 
-Frais ↑ → $r$ ↑ · Excel `TAUX`
+Frais ↑ → \\r\\ ↑ · Excel `TAUX`
 
 #### ⚖ Obligations
 
-$P_0 = C\,\dfrac{1-(1+r)^{-n}}{r} + \dfrac{N}{(1+r)^n}$
+\\P_0 = C\\\dfrac{1-(1+r)^{-n}}{r} + \dfrac{N}{(1+r)^n}\\
 
-$\dfrac{\Delta P}{P} \approx -\dfrac{D_M}{1+r}\,\Delta r$
+\\\dfrac{\Delta P}{P} \approx -\dfrac{D_M}{1+r}\\\Delta r\\
 
 ## 9.2 Niveau 1 — Application directe
 
 **1.1** — Annuité d’un emprunt de **50 000 €** sur **4 ans** à **5 %** ?
 
-$A = 50\,000 \times \dfrac{0{,}05}{1 - 1{,}05^{-4}} = 50\,000 \times \dfrac{0{,}05}{0{,}17730} \approx$ **14 101 €**
+\\A = 50\\000 \times \dfrac{0{,}05}{1 - 1{,}05^{-4}} = 50\\000 \times \dfrac{0{,}05}{0{,}17730} \approx\\ **14 101 €**
 
 **1.2** — Obligation de nominal **1 000 €**, coupon **40 €**, **3 ans**, taux de marché **6 %**. Prix ? Prime ou décote ?
 
-$P_0 = 40 \times 2{,}6730 + 1\,000 / 1{,}06^3 = 106{,}92 + 839{,}62 =$ **946,54 €**
+\\P_0 = 40 \times 2{,}6730 + 1\\000 / 1{,}06^3 = 106{,}92 + 839{,}62 =\\ **946,54 €**
 
 946,54 \< 1 000 → **décote** (taux de marché 6 % \> taux facial 4 %).
 
@@ -1037,11 +1036,11 @@ $P_0 = 40 \times 2{,}6730 + 1\,000 / 1{,}06^3 = 106{,}92 + 839{,}62 =$ **946,54 
 2.  Mensualité ?
 3.  Taux actuariel mensuel, puis annuel ?
 
-1.  $i_m = 1{,}024^{1/12} - 1 \approx$ **0,1980 %**
+1.  \\i_m = 1{,}024^{1/12} - 1 \approx\\ **0,1980 %**
 
-2.  $A = 200\,000 \times \dfrac{0{,}001980}{1 - 1{,}001980^{-240}} \approx 200\,000 \times 0{,}005238 \approx$ **1 047,57 €/mois**
+2.  \\A = 200\\000 \times \dfrac{0{,}001980}{1 - 1{,}001980^{-240}} \approx 200\\000 \times 0{,}005238 \approx\\ **1 047,57 €/mois**
 
-3.  $198\,500 = 1\,047{,}57 \times \dfrac{1-(1+r_m)^{-240}}{r_m}$ → $r_m \approx 0{,}2046\,\%$ → $r_a = 1{,}002046^{12} - 1 \approx$ **2,48 %**
+3.  \\198\\500 = 1\\047{,}57 \times \dfrac{1-(1+r_m)^{-240}}{r_m}\\ → \\r_m \approx 0{,}2046\\\\\\ → \\r_a = 1{,}002046^{12} - 1 \approx\\ **2,48 %**
 
 Excel : =VPM(1,024^(1/12)-1;240;-200000) → 1 047,57 ; =TAUX(240;-1047,57;198500) → 0,2046 %.
 
@@ -1050,7 +1049,7 @@ Excel : =VPM(1,024^(1/12)-1;240;-200000) → 1 047,57 ; =TAUX(240;-1047,57;19850
 Obligation de nominal **5 000 €**, taux facial **3 %**, **8 ans**, achetée au pair. Les taux montent brusquement de **+150 points de base** (à 4,5 %).
 
 1.  Nouveau prix de l’obligation ?
-2.  Duration de Macaulay ? *(au pair :* $D_M = \frac{1+i}{i}\left(1-(1+i)^{-n}\right)$)
+2.  Duration de Macaulay ? *(au pair : \\D_M = \frac{1+i}{i}\left(1-(1+i)^{-n}\right)\\)*
 3.  Variation estimée par la duration modifiée, comparée à la variation réelle ?
 4.  Que concluez-vous sur la convexité ?
 

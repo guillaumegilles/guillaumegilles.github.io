@@ -49,7 +49,11 @@ I continuously develop my knowledge of quantitative methods, machine learning, d
 
 Ultimately, my goal is to contribute to meaningful projects that combine **analytical rigour, technological innovation, and positive real-world impact**.
 
-For more information about my experience, education and research interests, see my [full professional profile](cv.llms.md)
+For more information, see my [full professional profile](cv.llms.md)
+
+> **TIP:**
+>
+> **Open to conversations about** quantitative economics, financial data science, applied research, teaching and interdisciplinary projects involving statistics, econometrics or machine learning.
 
 ## Colophon
 

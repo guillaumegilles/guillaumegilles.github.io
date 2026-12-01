@@ -37,7 +37,7 @@ Vote à main levée (2 min). Noter au tableau la répartition A/B/C. Demander 2-
 - 📈 **Inflation** — 11 000 € dans un an achèteront peut-être moins.
 - 🎲 **Risque** — une somme future est incertaine, une somme présente est certaine.
 
-4 raisons → **1 seul paramètre** : le taux d’actualisation $i$
+4 raisons → **1 seul paramètre** : le taux d’actualisation \\i\\
 
 ## 0.3 Objectifs de la journée
 
@@ -79,10 +79,10 @@ futur
 
 | Question | Réponse |
 |----|----|
-| $1{,}05^{10}$ ≈ ? | ≈ 1,629 |
-| $1{,}03^{-5}$ ≈ ? | ≈ 0,863 (soit $1/1{,}03^5$) |
-| Résoudre $x(1+i)^n = C$ | $x = C/(1+i)^n = C(1+i)^{-n}$ |
-| Combien vaut 1 000 € dans 3 ans à 4 % ? | $1\,000 \times 1{,}04^3 ≈ 1\,124{,}86$ € |
+| \\1{,}05^{10}\\ ≈ ? | ≈ 1,629 |
+| \\1{,}03^{-5}\\ ≈ ? | ≈ 0,863 (soit \\1/1{,}03^5\\) |
+| Résoudre \\x(1+i)^n = C\\ | \\x = C/(1+i)^n = C(1+i)^{-n}\\ |
+| Combien vaut 1 000 € dans 3 ans à 4 % ? | \\1\\000 \times 1{,}04^3 ≈ 1\\124{,}86\\ € |
 
 Ces quatre gestes — puissances, puissances négatives, inversion, intuition — suffisent pour toute la journée.
 
@@ -191,35 +191,35 @@ Faire tester : doubler la durée (10 → 20 ans), puis doubler le taux (3 % → 
 
 ### 1.5.1 Intérêts simples
 
-$$C_n = C_0\,(1 + n\,i)$$
+\\C_n = C_0\\(1 + n\\i)\\
 
-Intérêts : $I = C_0\,n\,i$
+Intérêts : \\I = C_0\\n\\i\\
 
-Base de calcul : **capital initial** $C_0$
+Base de calcul : **capital initial** \\C_0\\
 
 Croissance **linéaire**
 
 ### 1.5.2 Intérêts composés
 
-$$C_n = C_0\,(1 + i)^n$$
+\\C_n = C_0\\(1 + i)^n\\
 
-Intérêts : $I = C_0\left[(1+i)^n - 1\right]$
+Intérêts : \\I = C_0\left\[(1+i)^n - 1\right\]\\
 
-Base de calcul : **capital courant** $C_{t-1}$
+Base de calcul : **capital courant** \\C\_{t-1}\\
 
 Croissance **exponentielle**
 
-$C_0$ capital placé · $i$ taux **par période** (en décimal) · $n$ nombre de **périodes**
+\\C_0\\ capital placé · \\i\\ taux **par période** (en décimal) · \\n\\ nombre de **périodes**
 
-## 1.6 Pourquoi $(1+i)^n$ ?
+## 1.6 Pourquoi \\(1+i)^n\\ ?
 
-$$C_1 = C_0 + C_0\,i = C_0(1+i)$$
+\\C_1 = C_0 + C_0\\i = C_0(1+i)\\
 
-$$C_2 = C_1(1+i) = C_0(1+i)^2$$
+\\C_2 = C_1(1+i) = C_0(1+i)^2\\
 
-$$C_3 = C_2(1+i) = C_0(1+i)^3$$
+\\C_3 = C_2(1+i) = C_0(1+i)^3\\
 
-$$\vdots \qquad\qquad \boxed{C_n = C_0(1+i)^n}$$
+\\\vdots \qquad\qquad \boxed{C_n = C_0(1+i)^n}\\
 
 C₀
 
@@ -245,21 +245,21 @@ t = n
 
 **Simples**
 
-$$20\,000 \times (1 + 5 \times 0{,}04)$$ $$= 20\,000 \times 1{,}20$$ $$= \mathbf{24\,000\ €}$$
+\\20\\000 \times (1 + 5 \times 0{,}04)\\ \\= 20\\000 \times 1{,}20\\ \\= \mathbf{24\\000\\ €}\\
 
 **Composés**
 
-$$20\,000 \times 1{,}04^5$$ $$= 20\,000 \times 1{,}21665$$ $$\approx \mathbf{24\,333\ €}$$
+\\20\\000 \times 1{,}04^5\\ \\= 20\\000 \times 1{,}21665\\ \\\approx \mathbf{24\\333\\ €}\\
 
 L’écart de **333 €** = les intérêts produits par les intérêts capitalisés.
 
-Nuance : pour $n < 1$ (fraction d’année), les intérêts simples donnent *plus* ; pour $n > 1$, les composés l’emportent toujours.
+Nuance : pour \\n \< 1\\ (fraction d’année), les intérêts simples donnent *plus* ; pour \\n \> 1\\, les composés l’emportent toujours.
 
 ## 1.8 🪤 Le piège
 
 « 3 % par an pendant 10 ans, cela fait **30 %** de gain, quel que soit le placement. »
 
-En composé, on multiplie 10 fois par 1,03 : $1{,}03^{10} \approx 1{,}344$, soit **+ 34,4 %**, et non 30 %.
+En composé, on multiplie 10 fois par 1,03 : \\1{,}03^{10} \approx 1{,}344\\, soit **+ 34,4 %**, et non 30 %.
 
 En composé, on **multiplie**, on n’additionne pas.
 
@@ -267,8 +267,8 @@ En composé, on **multiplie**, on n’additionne pas.
 
 Avant d’appliquer une formule, vérifiez :
 
-1.  Le **taux** est en décimal : $0{,}04$ et non $4$.
-2.  La **durée** $n$ est un nombre de *périodes*, pas forcément d’années.
+1.  Le **taux** est en décimal : \\0{,}04\\ et non \\4\\.
+2.  La **durée** \\n\\ est un nombre de *périodes*, pas forcément d’années.
 3.  La **périodicité** du taux (mensuelle, trimestrielle, annuelle…).
 4.  La **fréquence de capitalisation** des intérêts.
 
@@ -276,8 +276,8 @@ Avant d’appliquer une formule, vérifiez :
 
 > 1 000 € placés **2 ans** à **10 %**. Valeur acquise en simple ? En composé ? D’où vient l’écart ?
 
-- Simple : $1\,000 \times 1{,}20 = 1\,200$ €
-- Composé : $1\,000 \times 1{,}1^2 = 1\,210$ €
+- Simple : \\1\\000 \times 1{,}20 = 1\\200\\ €
+- Composé : \\1\\000 \times 1{,}1^2 = 1\\210\\ €
 
 L’écart de **10 €** = 10 % des 100 € d’intérêts de la 1^(re) année : **l’intérêt de l’intérêt**.
 
@@ -339,17 +339,17 @@ t = 1
 
 On recule **deux fois** :
 
-$$1\,100 \div 1{,}05 \div 1{,}05 = \frac{1\,100}{1{,}05^2} \approx 997{,}73\ €$$
+\\1\\100 \div 1{,}05 \div 1{,}05 = \frac{1\\100}{1{,}05^2} \approx 997{,}73\\ €\\
 
 997,73 € \< 1 000 €
 
 Les mêmes 1 100 € deviennent **moins intéressants** que 1 000 € immédiats.
 
-Diviser par $(1+i)^n$, c’est **remonter le temps**.
+Diviser par \\(1+i)^n\\, c’est **remonter le temps**.
 
 ## 2.4 La formule d’actualisation
 
-$$V_0 = \frac{V_n}{(1+i)^n} = V_n\,(1+i)^{-n}$$
+\\V_0 = \frac{V_n}{(1+i)^n} = V_n\\(1+i)^{-n}\\
 
 V₀\
 valeur actuelle
@@ -367,18 +367,18 @@ valeur future
 
 t = n
 
-- Facteur d’actualisation $(1+i)^{-n}$ **toujours \< 1** : une somme future vaut moins aujourd’hui.
-- Si $i$ ↑ ou $n$ ↑ → $V_0$ ↓ : l’attente coûte plus cher.
+- Facteur d’actualisation \\(1+i)^{-n}\\ **toujours \< 1** : une somme future vaut moins aujourd’hui.
+- Si \\i\\ ↑ ou \\n\\ ↑ → \\V_0\\ ↓ : l’attente coûte plus cher.
 
 ## 2.5 Capitaliser ⇄ actualiser : un miroir
 
 **Capitaliser** →
 
-$$C_n = C_0 \times (1+i)^n$$
+\\C_n = C_0 \times (1+i)^n\\
 
 ← **Actualiser**
 
-$$V_0 = V_n \div (1+i)^n$$
+\\V_0 = V_n \div (1+i)^n\\
 
 Même calcul, **sens opposé**.
 
@@ -388,7 +388,7 @@ Même calcul, **sens opposé**.
 
 > Payer **48 000 €** immédiatement, ou **52 000 €** dans 2 ans ? Taux : **5 %**.
 
-$$VA = \frac{52\,000}{1{,}05^2} = \frac{52\,000}{1{,}1025} \approx 47\,166\ €$$
+\\VA = \frac{52\\000}{1{,}05^2} = \frac{52\\000}{1{,}1025} \approx 47\\166\\ €\\
 
 COMPTANT
 
@@ -448,7 +448,7 @@ On ne compare et on n’additionne que des **euros de même date**.
 
 > Combien valent aujourd’hui **2 000 €** reçus dans **3 ans**, au taux de **4 %** ?
 
-$$V_0 = \frac{2\,000}{1{,}04^3} \approx 1\,777{,}99\ €$$
+\\V_0 = \frac{2\\000}{1{,}04^3} \approx 1\\777{,}99\\ €\\
 
 Boucler avec le vote d’ouverture : comparer avec la répartition notée au tableau. Souligner que la réponse dépend du taux : à 15 %, A redevient la meilleure (B ≈ 9 565 €, C ≈ 9 452 €).
 
@@ -495,17 +495,17 @@ B coûte environ **38 € de plus** que A.
 
 ### 3.3.1 Proportionnel
 
-$$i_m = \frac{i_a}{12}$$
+\\i_m = \frac{i_a}{12}\\
 
-$9\,\% / 12 = 0{,}75\,\%$
+\\9\\\\ / 12 = 0{,}75\\\\\\
 
 ❌ Ignore les intérêts sur intérêts.
 
 ### 3.3.2 Équivalent
 
-$$(1 + i_m)^{12} = 1 + i_a$$
+\\(1 + i_m)^{12} = 1 + i_a\\
 
-$1{,}09^{1/12} - 1 \approx 0{,}721\,\%$
+\\1{,}09^{1/12} - 1 \approx 0{,}721\\\\\\
 
 ✅ Donne *exactement* 9 % sur un an.
 
@@ -513,19 +513,19 @@ $1{,}09^{1/12} - 1 \approx 0{,}721\,\%$
 
 ## 3.4 Formules générales
 
-Pour $m$ sous-périodes par an :
+Pour \\m\\ sous-périodes par an :
 
 **Annuel → sous-période**
 
-$$i_p = (1 + i_a)^{1/m} - 1$$
+\\i_p = (1 + i_a)^{1/m} - 1\\
 
 **Sous-période → annuel (taux effectif, TAEG)**
 
-$$i_a = (1 + i_p)^{m} - 1$$
+\\i_a = (1 + i_p)^{m} - 1\\
 
 **Exemple** — un taux mensuel de **0,5 %** :
 
-$$i_a = 1{,}005^{12} - 1 \approx \mathbf{6{,}17\,\%} \quad \text{(et non } 6\,\% \text{)}$$
+\\i_a = 1{,}005^{12} - 1 \approx \mathbf{6{,}17\\\\} \quad \text{(et non } 6\\\\ \text{)}\\
 
 Les 0,17 point = l’effet de la capitalisation mensuelle.
 
@@ -554,16 +554,16 @@ Plot.plot({
 })
 ```
 
-Taux proportionnel $i_a/m$ capitalisé $m$ fois par an. Pointillés : taux affiché.
+Taux proportionnel \\i_a/m\\ capitalisé \\m\\ fois par an. Pointillés : taux affiché.
 
 Plus la capitalisation est fréquente, plus le coût réel s’élève à taux affiché identique — et l’écart grandit avec le niveau du taux (tester 3 % puis 18 %). C’est précisément pourquoi la loi impose l’affichage du TAEG pour les crédits.
 
 ## 3.6 Proportionnel ≠ équivalent
 
-| Conversion    | Formule                   | Capitalisation prise en compte ? |
-|---------------|---------------------------|:--------------------------------:|
-| Proportionnel | $i_p = i_a / m$           |                ❌                |
-| Équivalent    | $i_p = (1+i_a)^{1/m} - 1$ |                ✅                |
+| Conversion    | Formule                     | Capitalisation prise en compte ? |
+|---------------|-----------------------------|:--------------------------------:|
+| Proportionnel | \\i_p = i_a / m\\           |                ❌                |
+| Équivalent    | \\i_p = (1+i_a)^{1/m} - 1\\ |                ✅                |
 
 - En **finance exacte** (prêts immobiliers, obligations) : taux **équivalents**.
 - Le proportionnel : conventions simplifiées ou durées \< 1 an.
@@ -573,9 +573,9 @@ Plus la capitalisation est fréquente, plus le coût réel s’élève à taux a
 
 > Quel est le taux **trimestriel équivalent** à **8 % par an** ?
 
-$$i_t = 1{,}08^{1/4} - 1 \approx 1{,}943\,\%$$
+\\i_t = 1{,}08^{1/4} - 1 \approx 1{,}943\\\\\\
 
-…et non $8\,\% / 4 = 2\,\%$, qui est le taux proportionnel. Capitalisé 4 fois, 2 % par trimestre donnerait 8,24 % sur l’année.
+…et non \\8\\\\ / 4 = 2\\\\\\, qui est le taux proportionnel. Capitalisé 4 fois, 2 % par trimestre donnerait 8,24 % sur l’année.
 
 4 Séquence 5\
 Annuités constantes
@@ -597,7 +597,7 @@ Votre pronostic   Oui, largement · Oui, de justesse · Non
 
 | Question | Pour Thomas |
 |----|----|
-| 1\. Quelle **date d’évaluation** ? | $t = 5$, le jour de l’achat |
+| 1\. Quelle **date d’évaluation** ? | \\t = 5\\, le jour de l’achat |
 | 2\. Flux en **début** ou en **fin** de période ? | Fin d’année |
 | 3\. Y a-t-il un **différé** ? | Non |
 | 4\. Taux et flux sur la **même périodicité** ? | Oui, annuels |
@@ -662,21 +662,21 @@ Total
 
 26 545,68 €
 
-Barre = durée de placement : 4 ans, 3 ans, 2 ans, 1 an, 0 an. Valeur = $5\,000 \times 1{,}03^{\text{durée}}$.
+Barre = durée de placement : 4 ans, 3 ans, 2 ans, 1 an, 0 an. Valeur = \\5\\000 \times 1{,}03^{\text{durée}}\\.
 
-❌ **Objectif manqué de 3 454 €.** Les intérêts (1 545,68 €) ne comblent qu’une partie de l’écart. Il faudrait verser $30\,000 / 26\,545{,}68 \times 5\,000 \approx$ **5 650,64 € par an**.
+❌ **Objectif manqué de 3 454 €.** Les intérêts (1 545,68 €) ne comblent qu’une partie de l’écart. Il faudrait verser \\30\\000 / 26\\545{,}68 \times 5\\000 \approx\\ **5 650,64 € par an**.
 
 ## 4.4 D’une somme géométrique… à une formule
 
-$$5\,000 \times \left(1 + 1{,}03 + 1{,}03^2 + 1{,}03^3 + 1{,}03^4\right)$$
+\\5\\000 \times \left(1 + 1{,}03 + 1{,}03^2 + 1{,}03^3 + 1{,}03^4\right)\\
 
-Une somme géométrique de raison $1{,}03$ et de 5 termes vaut :
+Une somme géométrique de raison \\1{,}03\\ et de 5 termes vaut :
 
-$$\frac{1{,}03^5 - 1}{0{,}03} \approx 5{,}30914 \quad\Rightarrow\quad 5\,000 \times 5{,}30914 \approx 26\,545{,}68\ €$$
+\\\frac{1{,}03^5 - 1}{0{,}03} \approx 5{,}30914 \quad\Rightarrow\quad 5\\000 \times 5{,}30914 \approx 26\\545{,}68\\ €\\
 
-On remplace $5\,000 \to A$, $3\,\% \to i$, $5 \to n$ :
+On remplace \\5\\000 \to A\\, \\3\\\\ \to i\\, \\5 \to n\\ :
 
-$$V_n = A \cdot \frac{(1+i)^n - 1}{i}$$
+\\V_n = A \cdot \frac{(1+i)^n - 1}{i}\\
 
 ## 4.5 Annuités de fin de période (terme échu)
 
@@ -703,32 +703,31 @@ Vₙ
 
 t = n
 
-**Valeur acquise** (à $t = n$)
+**Valeur acquise** (à \\t = n\\)
 
-$$V_n = A \cdot \frac{(1+i)^n - 1}{i}$$
+\\V_n = A \cdot \frac{(1+i)^n - 1}{i}\\
 
 Thomas : **26 545,68 €**
 
-**Valeur actuelle** (à $t = 0$)
+**Valeur actuelle** (à \\t = 0\\)
 
-$$V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i}$$
+\\V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i}\\
 
 Thomas : **22 898,54 €**
 
-Si $i$ ↑ : $V_n$ ↑ mais $V_0$ ↓.
+Si \\i\\ ↑ : \\V_n\\ ↑ mais \\V_0\\ ↓.
 
-## 4.6 Pourquoi cette formule pour $V_0$ ?
+## 4.6 Pourquoi cette formule pour \\V_0\\ ?
 
 On actualise chaque versement, puis on additionne :
 
-$$V_0 = \frac{A}{(1+i)} + \frac{A}{(1+i)^2} + \cdots + \frac{A}{(1+i)^n}$$
+\\V_0 = \frac{A}{(1+i)} + \frac{A}{(1+i)^2} + \cdots + \frac{A}{(1+i)^n}\\
 
-Suite géométrique : 1^(er) terme $\dfrac{A}{1+i}$, raison $\dfrac{1}{1+i}$, $n$ termes.
+Suite géométrique : 1^(er) terme \\\dfrac{A}{1+i}\\, raison \\\dfrac{1}{1+i}\\, \\n\\ termes.
 
-$$V_0 = \frac{A}{1+i} \cdot \frac{1 - (1+i)^{-n}}{1 - \frac{1}{1+i}}
-= \boxed{A \cdot \frac{1 - (1+i)^{-n}}{i}}$$
+\\V_0 = \frac{A}{1+i} \cdot \frac{1 - (1+i)^{-n}}{1 - \frac{1}{1+i}} = \boxed{A \cdot \frac{1 - (1+i)^{-n}}{i}}\\
 
-✔️ Contrôle : $V_n = V_0 \times (1+i)^n$ — **mêmes flux, vus à deux dates**.
+✔️ Contrôle : \\V_n = V_0 \times (1+i)^n\\ — **mêmes flux, vus à deux dates**.
 
 ## 4.7 Exemple résolu — L’engagement d’une PME
 
@@ -736,13 +735,13 @@ $$V_0 = \frac{A}{1+i} \cdot \frac{1 - (1+i)^{-n}}{1 - \frac{1}{1+i}}
 
 **Valeur actuelle**
 
-$$2\,000 \times \frac{1 - 1{,}05^{-4}}{0{,}05}$$ $$= 2\,000 \times 3{,}54595 \approx \mathbf{7\,091{,}90\ €}$$
+\\2\\000 \times \frac{1 - 1{,}05^{-4}}{0{,}05}\\ \\= 2\\000 \times 3{,}54595 \approx \mathbf{7\\091{,}90\\ €}\\
 
 **Valeur acquise**
 
-$$2\,000 \times \frac{1{,}05^{4} - 1}{0{,}05}$$ $$= 2\,000 \times 4{,}31013 \approx \mathbf{8\,620{,}25\ €}$$
+\\2\\000 \times \frac{1{,}05^{4} - 1}{0{,}05}\\ \\= 2\\000 \times 4{,}31013 \approx \mathbf{8\\620{,}25\\ €}\\
 
-Vérification : $7\,091{,}90 \times 1{,}05^4 \approx 8\,620{,}25$ € ✔️
+Vérification : \\7\\091{,}90 \times 1{,}05^4 \approx 8\\620{,}25\\ € ✔️
 
 ## 4.8 Qui fait le capital : l’épargne ou les intérêts ? 🎛️
 
@@ -808,15 +807,15 @@ t = n
 
 Chaque versement est **avancé d’une période** → il travaille une période de plus.
 
-$$V_n^{\text{début}} = V_n^{\text{fin}} \times (1+i) \qquad V_0^{\text{début}} = V_0^{\text{fin}} \times (1+i)$$
+\\V_n^{\text{début}} = V_n^{\text{fin}} \times (1+i) \qquad V_0^{\text{début}} = V_0^{\text{fin}} \times (1+i)\\
 
-Thomas, s’il versait en **début** d’année : $26\,545{,}68 \times 1{,}03 \approx$ **27 342 €**
+Thomas, s’il versait en **début** d’année : \\26\\545{,}68 \times 1{,}03 \approx\\ **27 342 €**
 
 ## 4.10 🪤 Le piège
 
 « Il y a 5 versements, donc la formule s’applique telle quelle, que l’on verse en début ou en fin d’année. »
 
-La formule standard suppose des versements **en fin de période**. En début de période, chaque versement travaille une année de plus : on multiplie par $(1+i)$.
+La formule standard suppose des versements **en fin de période**. En début de période, chaque versement travaille une année de plus : on multiplie par \\(1+i)\\.
 
 Dessine la ligne du temps : **où tombe le premier flux ?**
 
@@ -824,32 +823,32 @@ Dessine la ligne du temps : **où tombe le premier flux ?**
 
 ### 4.11.1 Différées
 
-Les versements commencent après $d$ périodes :
+Les versements commencent après \\d\\ périodes :
 
-1.  Calculer $V_d$ avec les formules habituelles ;
-2.  Actualiser : $V_0 = V_d\,(1+i)^{-d}$.
+1.  Calculer \\V_d\\ avec les formules habituelles ;
+2.  Actualiser : \\V_0 = V_d\\(1+i)^{-d}\\.
 
 Deux étapes, une ligne du temps.
 
 ### 4.11.2 Perpétuités
 
-Quand $n \to \infty$, $(1+i)^{-n} \to 0$ :
+Quand \\n \to \infty\\, \\(1+i)^{-n} \to 0\\ :
 
-$$V_0 = \frac{A}{i}$$
+\\V_0 = \frac{A}{i}\\
 
-Croissante au taux $g < i$ : $V_0 = \dfrac{A_1}{i - g}$ (Gordon-Shapiro)
+Croissante au taux \\g \< i\\ : \\V_0 = \dfrac{A_1}{i - g}\\ (Gordon-Shapiro)
 
-**Exemple** : 1 000 € par an pour toujours, à 4 % → $1\,000 / 0{,}04 =$ **25 000 €**. Si $g \to i$, la valeur explose.
+**Exemple** : 1 000 € par an pour toujours, à 4 % → \\1\\000 / 0{,}04 =\\ **25 000 €**. Si \\g \to i\\, la valeur explose.
 
 ## 4.12 🧠 Vérifiez votre compréhension
 
 > Un bien rapporte un loyer de **600 € par an**, pour toujours. Au taux de **3 %**, quel prix maximal payer aujourd’hui ?
 
-$$V_0 = \frac{600}{0{,}03} = 20\,000\ €$$
+\\V_0 = \frac{600}{0{,}03} = 20\\000\\ €\\
 
 > Une PME verse 2 000 € pendant 4 ans, mais **en début d’année**. Valeur actuelle ?
 
-$$7\,091{,}90 \times 1{,}05 \approx 7\,446{,}50\ €$$
+\\7\\091{,}90 \times 1{,}05 \approx 7\\446{,}50\\ €\\
 
 5 Séquence 6\
 Cas pratique : constituer un capital
@@ -888,31 +887,31 @@ Faire tracer la ligne du temps par les étudiants AVANT d’afficher la suite. L
 
 ## 5.2 Étape 1 — Inverser la formule
 
-On cherche $A$ tel que $V_8 = 500\,000$ :
+On cherche \\A\\ tel que \\V_8 = 500\\000\\ :
 
-$$A = V_n \times \frac{i}{(1+i)^n - 1}$$
+\\A = V_n \times \frac{i}{(1+i)^n - 1}\\
 
-$$A = 500\,000 \times \frac{0{,}035}{1{,}035^8 - 1} = 500\,000 \times \frac{0{,}035}{0{,}316809}$$
+\\A = 500\\000 \times \frac{0{,}035}{1{,}035^8 - 1} = 500\\000 \times \frac{0{,}035}{0{,}316809}\\
 
 ≈ 55 238 € / an
 
-✔️ **Contrôle** : $55\,238 \times \dfrac{1{,}035^8 - 1}{0{,}035} \approx 500\,000$ €. Tout modèle Excel doit avoir sa cellule de contrôle.
+✔️ **Contrôle** : \\55\\238 \times \dfrac{1{,}035^8 - 1}{0{,}035} \approx 500\\000\\ €. Tout modèle Excel doit avoir sa cellule de contrôle.
 
 ## 5.3 Étape 2 — Tester les variantes
 
 | Scénario | Calcul | Résultat |
 |----|----|---:|
-| Référence (fin d’année, 3,5 %) | $500\,000 \times \frac{0{,}035}{1{,}035^8 - 1}$ | **55 238 €/an** |
-| Versements en **début** d’année | $55\,238 / 1{,}035$ | **53 370 €/an** (− 1 868 €) |
-| Taux limité à **2 %** | $500\,000 \times \frac{0{,}02}{1{,}02^8 - 1}$ | **58 255 €/an** (+ 3 017 €) |
-| Versement imposé : **50 000 €** | $50\,000 \times \frac{1{,}035^8 - 1}{0{,}035}$ | **452 584 €** (manque 47 416 €) |
+| Référence (fin d’année, 3,5 %) | \\500\\000 \times \frac{0{,}035}{1{,}035^8 - 1}\\ | **55 238 €/an** |
+| Versements en **début** d’année | \\55\\238 / 1{,}035\\ | **53 370 €/an** (− 1 868 €) |
+| Taux limité à **2 %** | \\500\\000 \times \frac{0{,}02}{1{,}02^8 - 1}\\ | **58 255 €/an** (+ 3 017 €) |
+| Versement imposé : **50 000 €** | \\50\\000 \times \frac{1{,}035^8 - 1}{0{,}035}\\ | **452 584 €** (manque 47 416 €) |
 
 ## 5.4 Cadre de décision
 
-- **Si** l’objectif est un capital futur à date fixe → **inverser** la formule de valeur acquise pour trouver $A$.
-- **Si** on peut verser en début de période → l’effort annuel est **divisé par** $(1+i)$.
+- **Si** l’objectif est un capital futur à date fixe → **inverser** la formule de valeur acquise pour trouver \\A\\.
+- **Si** on peut verser en début de période → l’effort annuel est **divisé par \\(1+i)\\**.
 - **Si** le taux baisse → l’effort augmente : prévoir une **marge de sécurité** sur le taux.
-- **Si** le versement est imposé par la trésorerie → calculer $V_n$, comparer à l’objectif, combler l’écart (durée ou montant).
+- **Si** le versement est imposé par la trésorerie → calculer \\V_n\\, comparer à l’objectif, combler l’écart (durée ou montant).
 - **Si** un montant est retenu → le **contrôler** par la formule inverse avant de le présenter.
 
 6 Séquence 7\
@@ -925,33 +924,33 @@ Ce qu’il faut retenir.
 
 #### → Capitalisation
 
-$C_n = C_0(1+i)^n$
+\\C_n = C_0(1+i)^n\\
 
-On multiplie par $(1+i)$ à chaque période.
+On multiplie par \\(1+i)\\ à chaque période.
 
 #### ← Actualisation
 
-$V_0 = V_n\,(1+i)^{-n}$
+\\V_0 = V_n\\(1+i)^{-n}\\
 
-On divise par $(1+i)$ à chaque période.
+On divise par \\(1+i)\\ à chaque période.
 
 #### % Taux
 
-Proportionnel : $i_p = i_a/m$
+Proportionnel : \\i_p = i_a/m\\
 
-Équivalent : $i_p = (1+i_a)^{1/m} - 1$
+Équivalent : \\i_p = (1+i_a)^{1/m} - 1\\
 
 #### Σ Annuités
 
-Fin : $V_0 = A\,\frac{1-(1+i)^{-n}}{i}$
+Fin : \\V_0 = A\\\frac{1-(1+i)^{-n}}{i}\\
 
-Début : $\times (1+i)$ · Perpétuité : $A/i$
+Début : \\\times (1+i)\\ · Perpétuité : \\A/i\\
 
 ## 6.2 Les erreurs qui coûtent cher
 
 ### 6.2.1 Mathématiques
 
-- Écrire $5$ au lieu de $0{,}05$.
+- Écrire \\5\\ au lieu de \\0{,}05\\.
 - Mélanger taux mensuel et durée en années.
 - Oublier les intérêts composés *(S2)*.
 - Décaler les flux d’une période : ±1 dans l’exposant *(S5)*.
@@ -979,15 +978,15 @@ Du plus direct au plus ouvert.
 
 **1.1** — 15 000 € placés 6 ans à 3 % (composés). Valeur acquise ?
 
-$C_6 = 15\,000 \times 1{,}03^6 \approx$ **17 911 €**
+\\C_6 = 15\\000 \times 1{,}03^6 \approx\\ **17 911 €**
 
 **1.2** — Quelle somme placer aujourd’hui pour obtenir 25 000 € dans 4 ans à 4,5 % ?
 
-$V_0 = 25\,000 / 1{,}045^4 \approx$ **20 964 €**
+\\V_0 = 25\\000 / 1{,}045^4 \approx\\ **20 964 €**
 
 **1.3** — Taux annuel effectif d’un taux mensuel de 0,8 % ?
 
-$i_a = 1{,}008^{12} - 1 \approx$ **10,03 %** (et non 9,6 %, taux proportionnel)
+\\i_a = 1{,}008^{12} - 1 \approx\\ **10,03 %** (et non 9,6 %, taux proportionnel)
 
 ## 7.2 Niveau 2 — Comparer trois placements
 
@@ -999,9 +998,9 @@ $i_a = 1{,}008^{12} - 1 \approx$ **10,03 %** (et non 9,6 %, taux proportionnel)
 
 Quelle offre est la plus avantageuse ?
 
-- A : $1{,}004^{12} - 1 \approx$ **4,91 %**
+- A : \\1{,}004^{12} - 1 \approx\\ **4,91 %**
 - B : **4,70 %**
-- C : $1{,}0115^{4} - 1 \approx$ **4,67 %**
+- C : \\1{,}0115^{4} - 1 \approx\\ **4,67 %**
 
 🏆 **A \> B \> C** — A l’emporte malgré un taux affiché inférieur à B, grâce à sa capitalisation mensuelle.
 
@@ -1015,13 +1014,13 @@ Un cadre de 35 ans verse **800 €/mois en fin de mois** pendant **30 ans**, à 
 4.  Impact d’un taux de 4 % ?
 5.  Recommandation en une phrase.
 
-1.  $i_m = 1{,}03^{1/12} - 1 \approx 0{,}2466\,\%$
+1.  \\i_m = 1{,}03^{1/12} - 1 \approx 0{,}2466\\\\\\
 
-2.  $V_{360} = 800 \times \frac{1{,}002466^{360} - 1}{0{,}002466} \approx$ **462 970 €**
+2.  \\V\_{360} = 800 \times \frac{1{,}002466^{360} - 1}{0{,}002466} \approx\\ **462 970 €**
 
-3.  $A = 462\,970 \times \frac{0{,}002466}{1 - 1{,}002466^{-240}} \approx$ **2 558 €/mois**
+3.  \\A = 462\\970 \times \frac{0{,}002466}{1 - 1{,}002466^{-240}} \approx\\ **2 558 €/mois**
 
-4.  $i_m \approx 0{,}3274\,\%$ → $V_{360} \approx$ **548 216 €** (+ 85 246 €)
+4.  \\i_m \approx 0{,}3274\\\\\\ → \\V\_{360} \approx\\ **548 216 €** (+ 85 246 €)
 
 5.  *Un point de rendement en plus sur 30 ans augmente le capital de près de 20 % : il est justifié d’arbitrer vers des supports plus dynamiques si le profil de risque le permet.*
 
@@ -1077,20 +1076,20 @@ Questions : (1) intérêts 2024 ; (2) solde au 1er janvier 2025 ; (3) intérêts
 
 ## 8.4 Atelier 1 — Correction
 
-Taux par quinzaine : $3\,\% / 24 = 0{,}125\,\%$, en **intérêts simples** dans l’année.
+Taux par quinzaine : \\3\\\\ / 24 = 0{,}125\\\\\\, en **intérêts simples** dans l’année.
 
 | Mouvement | Date de valeur | Quinzaines | Intérêts 2024 |
 |----|----|---:|---:|
-| Solde initial 10 000 € | 1^(er) janvier | 24 | $10\,000 \times 3\,\% = 300{,}00$ € |
-| Dépôt + 2 000 € | 16 mars | 19 | $2\,000 \times 3\,\% \times \frac{19}{24} = 47{,}50$ € |
-| Retrait − 1 000 € | 16 septembre | 7 | $-1\,000 \times 3\,\% \times \frac{7}{24} = -8{,}75$ € |
+| Solde initial 10 000 € | 1^(er) janvier | 24 | \\10\\000 \times 3\\\\ = 300{,}00\\ € |
+| Dépôt + 2 000 € | 16 mars | 19 | \\2\\000 \times 3\\\\ \times \frac{19}{24} = 47{,}50\\ € |
+| Retrait − 1 000 € | 16 septembre | 7 | \\-1\\000 \times 3\\\\ \times \frac{7}{24} = -8{,}75\\ € |
 | **Total** |  |  | **338,75 €** |
 
-Solde au 1^(er) janvier 2025 : $11\,000 + 338{,}75 =$ **11 338,75 €**. En 2025 (3 % en janvier, 2,4 % de février à juillet, 1,7 % d’août à décembre), le taux moyen vaut $\frac{1 \times 3 + 6 \times 2{,}4 + 5 \times 1{,}7}{12} \approx 2{,}158\,\%$ :
+Solde au 1^(er) janvier 2025 : \\11\\000 + 338{,}75 =\\ **11 338,75 €**. En 2025 (3 % en janvier, 2,4 % de février à juillet, 1,7 % d’août à décembre), le taux moyen vaut \\\frac{1 \times 3 + 6 \times 2{,}4 + 5 \times 1{,}7}{12} \approx 2{,}158\\\\\\ :
 
-$$11\,338{,}75 \times 2{,}158\,\% \approx 244{,}73\ € \quad \text{dont } 338{,}75 \times 2{,}158\,\% \approx \mathbf{7{,}31\ €}\ \text{d'intérêts sur intérêts}$$
+\\11\\338{,}75 \times 2{,}158\\\\ \approx 244{,}73\\ € \quad \text{dont } 338{,}75 \times 2{,}158\\\\ \approx \mathbf{7{,}31\\ €}\\ \text{d'intérêts sur intérêts}\\
 
-✔️ **Simples** dans l’année, **composés** d’une année sur l’autre. Taux réel 2024 : $\frac{1{,}03}{1{,}02} - 1 \approx$ **0,98 %**. Le pouvoir d’achat n’a progressé que d’environ 1 %.
+✔️ **Simples** dans l’année, **composés** d’une année sur l’autre. Taux réel 2024 : \\\frac{1{,}03}{1{,}02} - 1 \approx\\ **0,98 %**. Le pouvoir d’achat n’a progressé que d’environ 1 %.
 
 ## 8.5 Atelier 2 — Payer comptant ou à 60 jours ?
 
@@ -1118,11 +1117,11 @@ Cadre réel : délai de paiement plafonné à 60 jours après la date de facture
 
 **Taux implicite sur 60 jours**
 
-$$r_{60} = \frac{12\,000}{11\,760} - 1 \approx 2{,}041\,\%$$
+\\r\_{60} = \frac{12\\000}{11\\760} - 1 \approx 2{,}041\\\\\\
 
 **Taux annuel équivalent** (base 365 j)
 
-$$(1{,}020408)^{365/60} - 1 \approx \mathbf{13{,}08\,\%}$$
+\\(1{,}020408)^{365/60} - 1 \approx \mathbf{13{,}08\\\\}\\
 
 Le taux proportionnel donnerait 12,41 % : il sous-estime l’avantage.
 
@@ -1130,8 +1129,8 @@ Le taux proportionnel donnerait 12,41 % : il sous-estime l’avantage.
 
 Valeur actuelle de 12 000 € dans 60 jours :
 
-- au Livret A (2,4 %) : $12\,000 \times 1{,}024^{-60/365} \approx 11\,953$ € ;
-- au découvert (8 %) : $12\,000 \times 1{,}08^{-60/365} \approx 11\,849$ €.
+- au Livret A (2,4 %) : \\12\\000 \times 1{,}024^{-60/365} \approx 11\\953\\ € ;
+- au découvert (8 %) : \\12\\000 \times 1{,}08^{-60/365} \approx 11\\849\\ €.
 
 Dans les deux cas, **plus que 11 760 €**.
 
@@ -1153,21 +1152,21 @@ Données réelles (Observatoire Crédit Logement/CSA, ordres de grandeur) : taux
 
 ## 8.8 Atelier 3 — Correction
 
-**Mensualité** ($i_m = 0{,}032/12$, $n = 240$)
+**Mensualité** (\\i_m = 0{,}032/12\\, \\n = 240\\)
 
-$$M = 200\,000 \times \frac{i_m}{1 - (1+i_m)^{-240}} \approx \mathbf{1\,129{,}33\ €}$$
+\\M = 200\\000 \times \frac{i_m}{1 - (1+i_m)^{-240}} \approx \mathbf{1\\129{,}33\\ €}\\
 
-**Coût des intérêts** : $1\,129{,}33 \times 240 - 200\,000 \approx$ **71 038 €**
+**Coût des intérêts** : \\1\\129{,}33 \times 240 - 200\\000 \approx\\ **71 038 €**
 
-**Taux d’effort** : $\frac{1\,129{,}33 + 50}{3\,500} \approx$ **33,7 %** ✔️
+**Taux d’effort** : \\\frac{1\\129{,}33 + 50}{3\\500} \approx\\ **33,7 %** ✔️
 
-**Taux actuariel** (équivalent) du nominal : $\left(1 + \frac{0{,}032}{12}\right)^{12} - 1 \approx 3{,}25\,\%$
+**Taux actuariel** (équivalent) du nominal : \\\left(1 + \frac{0{,}032}{12}\right)^{12} - 1 \approx 3{,}25\\\\\\
 
-**TAEG** : on cherche le taux mensuel $x$ qui égalise ce que Camille *reçoit réellement* et ce qu’elle *paie* :
+**TAEG** : on cherche le taux mensuel \\x\\ qui égalise ce que Camille *reçoit réellement* et ce qu’elle *paie* :
 
-$$197\,000 = 1\,179{,}33 \times \frac{1 - (1+x)^{-240}}{x}$$
+\\197\\000 = 1\\179{,}33 \times \frac{1 - (1+x)^{-240}}{x}\\
 
-$x \approx 0{,}3217\,\%$ → TAEG $= (1+x)^{12} - 1 \approx$ **3,93 %**
+\\x \approx 0{,}3217\\\\\\ → TAEG \\= (1+x)^{12} - 1 \approx\\ **3,93 %**
 
 Tableur : `=TAUX(240;-1179,33;197000)` puis on passe à l’année.
 
@@ -1181,7 +1180,7 @@ Nominal 3,20 % → actuariel 3,25 % → **TAEG 3,93 %**. Seul le TAEG permet de 
 | Coût total des intérêts                   |         22 897 € |      71 038 € |
 | Capacité d’emprunt avec **928,74 €/mois** |        200 000 € | **164 477 €** |
 
-Capacité = valeur actuelle de la mensualité : $928{,}74 \times \frac{1 - (1+i_m)^{-240}}{i_m}$ avec $i_m = 0{,}032/12$.
+Capacité = valeur actuelle de la mensualité : \\928{,}74 \times \frac{1 - (1+i_m)^{-240}}{i_m}\\ avec \\i_m = 0{,}032/12\\.
 
 Même budget mensuel, **18 % de pouvoir d’achat immobilier en moins**.
 
@@ -1269,23 +1268,23 @@ Questions : (1) taux mensuel équivalent ; (2) valeur actuelle à 3 % ; (3) à 5
 
 ## 8.12 Atelier 4 — Correction
 
-**Taux mensuel équivalent** : $i_m = 1{,}03^{1/12} - 1 \approx 0{,}2466\,\%$ (et non 3 %/12 = 0,25 %)
+**Taux mensuel équivalent** : \\i_m = 1{,}03^{1/12} - 1 \approx 0{,}2466\\\\\\ (et non 3 %/12 = 0,25 %)
 
 **À 3 %**
 
-$$V_0 = 20\,000 \times \frac{1 - 1{,}03^{-30}}{0{,}002466} \approx \mathbf{4\,768\,442\ €}$$
+\\V_0 = 20\\000 \times \frac{1 - 1{,}03^{-30}}{0{,}002466} \approx \mathbf{4\\768\\442\\ €}\\
 
 soit 66 % du nominal
 
-**À 5 %** ($i_m \approx 0{,}4074\,\%$)
+**À 5 %** (\\i_m \approx 0{,}4074\\\\\\)
 
-$$V_0 \approx \mathbf{3\,773\,192\ €}$$
+\\V_0 \approx \mathbf{3\\773\\192\\ €}\\
 
 soit 52 % du nominal
 
 **Offre de 4 M€ comptant** : à refuser si l’on place à 3 % (4,77 M€ \> 4 M€), à accepter si l’on sait placer à 5 % (3,77 M€ \< 4 M€). **C’est le taux d’actualisation qui tranche.**
 
-Premier versement immédiat (terme à échoir) : $\times (1 + i_m)$ → **4 780 202 €** à 3 %. Avec le taux proportionnel (0,25 %), on trouverait 4 743 788 € : **près de 25 000 € d’erreur**.
+Premier versement immédiat (terme à échoir) : \\\times (1 + i_m)\\ → **4 780 202 €** à 3 %. Avec le taux proportionnel (0,25 %), on trouverait 4 743 788 € : **près de 25 000 € d’erreur**.
 
 ## 8.13 Le même dilemme, version Powerball 🇺🇸
 
@@ -1293,9 +1292,9 @@ Octobre 2023, loterie américaine **Powerball** : jackpot affiché de **1,765 mi
 
 Pourquoi l’option « comptant » ne vaut-elle que 44 % du jackpot ?
 
-1^(er) versement : $P_1 = \dfrac{1\,765}{\sum_{k=0}^{29} 1{,}05^k} = \dfrac{1\,765}{66{,}44} \approx 26{,}6$ M\$
+1^(er) versement : \\P_1 = \dfrac{1\\765}{\sum\_{k=0}^{29} 1{,}05^k} = \dfrac{1\\765}{66{,}44} \approx 26{,}6\\ M\$
 
-Si l’on actualise à **5 %**, la croissance compense exactement l’actualisation : chaque versement vaut $P_1$ aujourd’hui, soit $30 \times 26{,}6 \approx 797$ M\$.
+Si l’on actualise à **5 %**, la croissance compense exactement l’actualisation : chaque versement vaut \\P_1\\ aujourd’hui, soit \\30 \times 26{,}6 \approx 797\\ M\$.
 
 Le montant comptant correspond à un taux d’actualisation implicite d’environ **5,2 %**, proche des taux longs américains de l’époque. Le « jackpot » est une somme de flux de dates différentes, pas une valeur.
 
@@ -1313,14 +1312,14 @@ Questions : (1) valeur du titre, considéré comme une perpétuité, pour des ta
 
 ## 8.15 Atelier 5 — Correction
 
-$$V_0 = \frac{A}{i} = \frac{3{,}50}{i}$$
+\\V_0 = \frac{A}{i} = \frac{3{,}50}{i}\\
 
-| Taux de marché $i$ | Valeur du titre |
-|-------------------:|----------------:|
-|                5 % |            70 £ |
-|              3,5 % |           100 £ |
-|              2,5 % |       **140 £** |
-|                2 % |       **175 £** |
+| Taux de marché \\i\\ | Valeur du titre |
+|---------------------:|----------------:|
+|                  5 % |            70 £ |
+|                3,5 % |           100 £ |
+|                2,5 % |       **140 £** |
+|                  2 % |       **175 £** |
 
 **L’État** rembourse 100 £ et se refinance vers 2,5 % : il paie 2,50 £ au lieu de 3,50 £ par an, soit **29 % d’intérêts en moins**.
 
@@ -1328,7 +1327,7 @@ $$V_0 = \frac{A}{i} = \frac{3{,}50}{i}$$
 
 **En 1932**, la conversion de 5 % à 3,5 % a réduit de **30 %** le revenu des porteurs.
 
-Une perpétuité est **ultra-sensible au taux** : diviser $i$ par deux double sa valeur.
+Une perpétuité est **ultra-sensible au taux** : diviser \\i\\ par deux double sa valeur.
 
 ## 8.16 Atelier 6 — La retraite de Camille
 
@@ -1356,27 +1355,27 @@ Questions : (1) capital nécessaire à 64 ans ; (2) versement mensuel de 30 à 6
 
 ## 8.17 Atelier 6 — Correction
 
-$i_m = 1{,}03^{1/12} - 1 \approx 0{,}2466\,\%$
+\\i_m = 1{,}03^{1/12} - 1 \approx 0{,}2466\\\\\\
 
 **① Capital à 64 ans** (valeur actuelle de la rente)
 
-$$V_{64} = 500 \times \frac{1 - 1{,}03^{-25}}{i_m} \approx \mathbf{105\,908\ €}$$
+\\V\_{64} = 500 \times \frac{1 - 1{,}03^{-25}}{i_m} \approx \mathbf{105\\908\\ €}\\
 
 **② Versement de 30 à 64 ans** (408 mois)
 
-$$A = 105\,908 \times \frac{i_m}{(1+i_m)^{408} - 1} \approx \mathbf{150{,}81\ €/\text{mois}}$$
+\\A = 105\\908 \times \frac{i_m}{(1+i_m)^{408} - 1} \approx \mathbf{150{,}81\\ €/\text{mois}}\\
 
 Versé : 61 533 € · intérêts : 44 375 € (42 % du capital)
 
 **③ Si elle commence à 40 ans** (288 mois)
 
-$A \approx$ **252,90 €/mois** (+ 68 %), pour 72 836 € versés.
+\\A \approx\\ **252,90 €/mois** (+ 68 %), pour 72 836 € versés.
 
 **④ Somme unique aujourd’hui** (annuité différée de 34 ans)
 
-$105\,908 \times 1{,}03^{-34} \approx$ **38 767 €**
+\\105\\908 \times 1{,}03^{-34} \approx\\ **38 767 €**
 
-**⑤ Inflation à 2 %** : 500 € d’aujourd’hui = $500 \times 1{,}02^{34} \approx$ **980 €** à 64 ans. Pour préserver le pouvoir d’achat, il faudrait environ **207 650 €** de capital.
+**⑤ Inflation à 2 %** : 500 € d’aujourd’hui = \\500 \times 1{,}02^{34} \approx\\ **980 €** à 64 ans. Pour préserver le pouvoir d’achat, il faudrait environ **207 650 €** de capital.
 
 Dix ans de retard coûtent **68 % d’effort mensuel en plus** : le temps est le premier levier.
 
@@ -1388,7 +1387,7 @@ Dix ans de retard coûtent **68 % d’effort mensuel en plus** : le temps est le
 | Escompte | Payer maintenant ou plus tard ? | Actualisation, taux équivalent | Payer comptant (≈ 13 %/an) |
 | Crédit | Que coûte vraiment mon prêt ? | Annuités, proportionnel → TAEG | 1 129,33 €/mois ; TAEG 3,93 % |
 | EuroDreams | Que vaut une rente ? | Valeur actuelle, taux mensuel équivalent | ≈ 4,77 M€, pas 7,2 M€ |
-| War Loan | Pourquoi rembourser ? | Perpétuité $A/i$ | Refinancer quand $i$ baisse |
+| War Loan | Pourquoi rembourser ? | Perpétuité \\A/i\\ | Refinancer quand \\i\\ baisse |
 | Retraite | Combien épargner ? | Annuité différée, inversion | 150,81 €/mois dès 30 ans |
 
 Débrief de 10 minutes : faire présenter une décision par binôme, en une phrase, puis dégager les leçons de la diapositive suivante.
