@@ -432,101 +432,9 @@
   inset: 6pt,
   stroke: none
 )
-#let brand-color = (
-  accent: rgb("#2f5d8a"),
-  amber: rgb("#b7791f"),
-  background: rgb("#faf9f5"),
-  border: rgb("#e0ddd2"),
-  border-strong: rgb("#cbc7b9"),
-  code: rgb("#8a3b5c"),
-  cyan: rgb("#1f7a99"),
-  danger: rgb("#b83b3b"),
-  dark: rgb("#121214"),
-  foreground: rgb("#2b2b30"),
-  green: rgb("#2e7d4f"),
-  info: rgb("#1f7a99"),
-  ink: rgb("#2b2b30"),
-  ink-dim: rgb("#6b6b74"),
-  ink-strong: rgb("#121214"),
-  light: rgb("#faf9f5"),
-  link: rgb("#2f5d8a"),
-  primary: rgb("#2f5d8a"),
-  red: rgb("#b83b3b"),
-  secondary: rgb("#6b6b74"),
-  slide-bg: rgb("#1a1e2e"),
-  slide-heading: rgb("#eae6dc"),
-  slide-ink: rgb("#d4cfc6"),
-  slide-link: rgb("#5bdb6d"),
-  success: rgb("#2e7d4f"),
-  surface: rgb("#faf9f5"),
-  surface-raised: rgb("#eae7dd"),
-  surface-subtle: rgb("#f2f0e9"),
-  tertiary: rgb("#eae7dd"),
-  warning: rgb("#b7791f")
-)
-#let brand-color-background = (
-  accent: color.mix((brand-color.accent, 15%), (brand-color.background, 85%)),
-  amber: color.mix((brand-color.amber, 15%), (brand-color.background, 85%)),
-  background: color.mix((brand-color.background, 15%), (brand-color.background, 85%)),
-  border: color.mix((brand-color.border, 15%), (brand-color.background, 85%)),
-  border-strong: color.mix((brand-color.border-strong, 15%), (brand-color.background, 85%)),
-  code: color.mix((brand-color.code, 15%), (brand-color.background, 85%)),
-  cyan: color.mix((brand-color.cyan, 15%), (brand-color.background, 85%)),
-  danger: color.mix((brand-color.danger, 15%), (brand-color.background, 85%)),
-  dark: color.mix((brand-color.dark, 15%), (brand-color.background, 85%)),
-  foreground: color.mix((brand-color.foreground, 15%), (brand-color.background, 85%)),
-  green: color.mix((brand-color.green, 15%), (brand-color.background, 85%)),
-  info: color.mix((brand-color.info, 15%), (brand-color.background, 85%)),
-  ink: color.mix((brand-color.ink, 15%), (brand-color.background, 85%)),
-  ink-dim: color.mix((brand-color.ink-dim, 15%), (brand-color.background, 85%)),
-  ink-strong: color.mix((brand-color.ink-strong, 15%), (brand-color.background, 85%)),
-  light: color.mix((brand-color.light, 15%), (brand-color.background, 85%)),
-  link: color.mix((brand-color.link, 15%), (brand-color.background, 85%)),
-  primary: color.mix((brand-color.primary, 15%), (brand-color.background, 85%)),
-  red: color.mix((brand-color.red, 15%), (brand-color.background, 85%)),
-  secondary: color.mix((brand-color.secondary, 15%), (brand-color.background, 85%)),
-  slide-bg: color.mix((brand-color.slide-bg, 15%), (brand-color.background, 85%)),
-  slide-heading: color.mix((brand-color.slide-heading, 15%), (brand-color.background, 85%)),
-  slide-ink: color.mix((brand-color.slide-ink, 15%), (brand-color.background, 85%)),
-  slide-link: color.mix((brand-color.slide-link, 15%), (brand-color.background, 85%)),
-  success: color.mix((brand-color.success, 15%), (brand-color.background, 85%)),
-  surface: color.mix((brand-color.surface, 15%), (brand-color.background, 85%)),
-  surface-raised: color.mix((brand-color.surface-raised, 15%), (brand-color.background, 85%)),
-  surface-subtle: color.mix((brand-color.surface-subtle, 15%), (brand-color.background, 85%)),
-  tertiary: color.mix((brand-color.tertiary, 15%), (brand-color.background, 85%)),
-  warning: color.mix((brand-color.warning, 15%), (brand-color.background, 85%))
-)
-#set page(fill: brand-color.background)
-#set text(fill: brand-color.foreground)
-#set table.hline(stroke: (paint: brand-color.foreground))
-#set line(stroke: (paint: brand-color.foreground))
-#let brand-logo-images = (
-  favicon: (
-    path: "assets/favicon.png"
-  ),
-  mark: (
-    path: "assets/mark.png"
-  )
-)
-#let brand-logo = (
-  medium: (
-    path: "assets/mark.png"
-  ),
-  small: (
-    path: "assets/favicon.png"
-  )
-)
-#set text(weight: 400, )
-#set par(leading: 0.85em)
-#show heading: set text(font: ("IBM Plex Sans",), weight: 600, fill: rgb("#121214"), )
-#show heading: set par(leading: 0.65em)
-#show raw.where(block: false): set text(weight: 400, size: 0.875em, fill: rgb("#8a3b5c"), )
-#show raw.where(block: false): content => highlight(fill: rgb("#eae7dd"), content)
-#show raw.where(block: true): set text(weight: 400, size: 0.875em, fill: rgb("#2b2b30"), )
-#show raw.where(block: true): set block(fill: rgb("#f2f0e9"))
-#show raw.where(block: true): set par(leading: 0.9em)
-#show link: set text(weight: 400, fill: rgb("#2f5d8a"), )
-#show link: content => underline(content)
+#let brand-color = (:)
+#let brand-color-background = (:)
+#let brand-logo = (:)
 
 #set page(
   paper: "a4",
@@ -534,47 +442,80 @@
   numbering: "1",
   columns: 1,
 )
-#set page(background: align(left+top, box(inset: 0.75in, image("/assets/favicon.png", width: 1.5in))))
 // Configure marginalia page geometry (functions defined in definitions.typ)
 #show: marginalia.setup.with(
   inner: (
-    far: 0.634in,
-    width: 0.792in,
-    sep: 0.787in,
+    far: 2cm,
+    width: 0cm,
+    sep: 0cm,
   ),
   outer: (
-    far: 0.787in,
-    width: 1.582in,
-    sep: 0.316in,
+    far: 2cm,
+    width: 0cm,
+    sep: 0cm,
   ),
-  top: 1.25in,
-  bottom: 1.25in,
+  top: 2cm,
+  bottom: 2cm,
   book: false,
-  clearance: 12pt,
+  clearance: 0pt,
 )
 
 #show: doc => article(
   title: [Guillaume Gilles],
   subtitle: [Economist · Statistician · Data Scientist],
-  date: [2026-12-01],
   lang: "en",
   font: ("IBM Plex Sans",),
   fontsize: 10pt,
   heading-family: ("IBM Plex Sans",),
-  heading-weight: 600,
-  heading-color: rgb("#121214"),
-  heading-line-height: 0.65em,
-  codefont: ("IBM Plex Mono",),
   toc_title: [Table of contents],
   toc_depth: 3,
   doc,
 )
 
-#block[
-I am an economist, statistician and Adjunct professor at the intersection of #strong[economics, finance, mathematics and machine learning]. I apply #strong[econometrics and machine learning] to complex financial and economic systems. building robust, interpretable models and communicating them clearly.
+#let cv-accent = rgb("#2F5D8A")
+#let cv-ink = rgb("#121214")
+#let cv-surface = rgb("#F2F0E9")
+#let cv-border = rgb("#CBC7B9")
 
-#link("https://www.linkedin.com/in/guillaumegilles")[LinkedIn] #link("https://github.com/guillaumegilles")[GitHub] #link("https://ggilles.dev/")[ggilles.dev] #link("mailto:hello@ggilles.dev")[Email]
+#show link: set text(fill: cv-accent)
+#show link: underline
 
+#show heading.where(level: 1): it => {
+  block(above: 1.5em, below: 0.55em, width: 100%)[
+    #set text(fill: cv-ink, weight: 600, size: 1.15em)
+    #it
+  ]
+  line(length: 100%, stroke: 0.6pt + cv-border)
+}
+#show heading.where(level: 2): set text(fill: cv-accent, weight: 600)
+#show heading.where(level: 2): set block(above: 1.1em, below: 0.35em)
+
+#set par(spacing: 0.85em)
+#show list: set block(below: 0.7em)
+
+#block(
+  width: 100%,
+  fill: cv-surface,
+  stroke: 0.5pt + rgb("#E0DDD2"),
+  radius: 8pt,
+  inset: (x: 1.4em, y: 1.1em),
+  below: 1.2em,
+)[
+  #grid(
+    columns: (1fr, 3cm),
+    gutter: 1.4em,
+    align: horizon,
+    [
+      I am an economist, statistician and Adjunct professor at the intersection of #strong[economics, finance, mathematics and machine learning]. I apply #strong[econometrics and machine learning] to complex financial and economic systems, building robust, interpretable models and communicating them clearly.
+
+      #v(0.7em)
+      #link("https://www.linkedin.com/in/guillaumegilles")[LinkedIn] ·
+      #link("https://github.com/guillaumegilles")[GitHub] ·
+      #link("https://ggilles.dev/")[ggilles.dev] ·
+      #link("mailto:hello@ggilles.dev")[Email]
+    ],
+    [#image("assets/profile-avatar.jpg", width: 3cm)],
+  )
 ]
 = Skills
 <skills>
@@ -618,10 +559,8 @@ I am an economist, statistician and Adjunct professor at the intersection of #st
 #block[
 == Statistician and Economist
 <statistician-and-economist>
-==== Banque de France
-<banque-de-france>
-===== 2020-Present
-<present>
+#strong[Banque de France · 2020--Present]
+
 - Lead collection and quality assurance of regional economic data for business-cycle analysis.
 - Model statistical series and produce monthly economic reports for non-specialist audiences.
 
@@ -629,10 +568,8 @@ I am an economist, statistician and Adjunct professor at the intersection of #st
 #block[
 == Adjunct Professor
 <adjunct-professor>
-==== INSEEC, ESSCA and ECE
-<inseec-essca-and-ece>
-===== 2019-Present
-<present-1>
+#strong[INSEEC, ESSCA and ECE · 2019--Present]
+
 - Teach financial analysis, mathematics and statistics, first-year to Master's level.
 - Supervise ten final dissertations per year.
 
@@ -640,10 +577,8 @@ I am an economist, statistician and Adjunct professor at the intersection of #st
 #block[
 == Senior Financial Analyst
 <senior-financial-analyst>
-==== Banque de France
-<banque-de-france-1>
-===== 2011-2020
-<section>
+#strong[Banque de France · 2011--2020]
+
 - Assessed the financial risk of major French companies from statutory and consolidated accounts.
 - Applied IAS/IFRS frameworks and French standards to consolidated financial statements.
 
@@ -651,10 +586,8 @@ I am an economist, statistician and Adjunct professor at the intersection of #st
 #block[
 == Accountant
 <accountant>
-==== KPMG
-<kpmg>
-===== 2009
-<section-1>
+#strong[KPMG · 2009]
+
 - Booked supplier invoices, handled client billing and tracked payments.
 - Contributed to monthly and year-end closings.
 
