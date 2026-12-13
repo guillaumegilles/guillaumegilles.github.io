@@ -40,7 +40,7 @@ Il s’agit de la différence entre l’impôt économiquement justifié et l’
 
 ### 5.1 Impôts différés actifs
 
-Une société provisionne, cette année, \\120\\ k€ d’engagements de retraite.
+Une société provisionne, cette année, $120$ k€ d’engagements de retraite.
 
 1.  **Dans les comptes sociaux**
 
@@ -50,7 +50,7 @@ Une société provisionne, cette année, \\120\\ k€ d’engagements de retrait
 2.  **Dans les comptes consolidés**
 
 - Vision économique sans tenir compte des décalages fiscaux, donc prise en compte de l’impact fiscal dès la constatation de la provision.
-- Constatation d’un impôt différé d’\\1/4\\ des \\120\\ k€, soit \\30\\ k€.
+- Constatation d’un impôt différé d’$1/4$ des $120$ k€, soit $30$ k€.
 
 ### 5.2 Retraitement dans les comptes consolidés
 
@@ -80,7 +80,7 @@ Ces écarts se matérialisent lors de la cession de la filiale ou lors du rapatr
 - La partie « acquise » correspond aux fluctuations cumulées depuis l’acquisition, reflet d’une évolution durable des parités : elle peut être conservée dans les fonds propres.
 - La partie « fluctuante » correspond aux variations récentes et réversibles des parités : elle est déduite des fonds propres retraités lorsqu’elle est positive (FPNR).
 
-\\\text{FPNR} = \text{FP} - \text{Écart d'acquisition élargi} - \text{IDA net} - \text{Écarts de conversion positifs (partie fluctuante)}\\
+$$\text{FPNR} = \text{FP} - \text{Écart d'acquisition élargi} - \text{IDA net} - \text{Écarts de conversion positifs (partie fluctuante)}$$
 
 ## 7 Les autres retraitements des fonds propres
 
@@ -97,7 +97,7 @@ Les engagements de retraite (indemnités de fin de carrière, régimes de retrai
 - S’ils sont **provisionnés** au bilan : la provision est déjà prise en compte dans les fonds propres.
 - S’ils sont **hors bilan** (note annexe) : ils doivent être retraités en dette financière ou en réduction des fonds propres, net d’impôt différé.
 
-\\\text{Retraitement} = \text{Engagement non provisionné} \times (1 - \text{taux IS})\\
+$$\text{Retraitement} = \text{Engagement non provisionné} \times (1 - \text{taux IS})$$
 
 ## 8 L’endettement financier
 
@@ -154,21 +154,21 @@ L’autonomie financière mesure la capacité du groupe à rembourser sa dette f
 
 ### 10.1 Calcul de la CAFr
 
-\\\text{CAFr} = \text{RNR} + \text{Dotations nettes aux amortissements et provisions (récurrentes)}\\
+$$\text{CAFr} = \text{RNR} + \text{Dotations nettes aux amortissements et provisions (récurrentes)}$$
 
 ou de manière équivalente :
 
-\\\text{CAFr} = \text{RCAI} \times \frac{3}{4} + \text{Dotations nettes (D\\A récurrentes)}\\
+$$\text{CAFr} = \text{RCAI} \times \frac{3}{4} + \text{Dotations nettes (D\&A récurrentes)}$$
 
-où \\\text{RCAI}\\ est le résultat courant avant impôts récurrent et \\3/4\\ représente l’hypothèse d’un taux d’IS de 25 %.
+où $\text{RCAI}$ est le résultat courant avant impôts récurrent et $3/4$ représente l’hypothèse d’un taux d’IS de 25 %.
 
 ### 10.2 Indicateurs clés
 
 | Indicateur | Formule | Seuil d’alerte |
 |----|----|----|
-| Capacité de remboursement | \\\dfrac{\text{Endettement financier retraité}}{\text{CAFr}}\\ | \\\> 3\\ ans : risque |
-| Couverture échéance N+1 | \\\text{CAFr} - \text{Échéance MLT}\_{N+1}\\ | \\\< 0\\ : risque de liquidité |
-| Couverture échéance N+2 | \\\text{CAFr} - \text{Échéance MLT}\_{N+2}\\ | \\\< 0\\ : vigilance |
+| Capacité de remboursement | $\dfrac{\text{Endettement financier retraité}}{\text{CAFr}}$ | $> 3$ ans : risque |
+| Couverture échéance N+1 | $\text{CAFr} - \text{Échéance MLT}_{N+1}$ | $< 0$ : risque de liquidité |
+| Couverture échéance N+2 | $\text{CAFr} - \text{Échéance MLT}_{N+2}$ | $< 0$ : vigilance |
 
 **Règle des 3 ans.** Une capacité de remboursement inférieure à 3 ans est généralement considérée comme satisfaisante. Au-delà de 5 ans, la situation est préoccupante.
 
@@ -176,11 +176,11 @@ où \\\text{RCAI}\\ est le résultat courant avant impôts récurrent et \\3/4\\
 
 | Indicateur | Formule | Seuil d’alerte |
 |----|----|----|
-| Taux d’endettement | \\\dfrac{\text{Endettement financier retraité}}{\text{FP retraités}}\\ | \\\> 1\\ : vigilance |
-| Capacité de remboursement | \\\dfrac{\text{Endettement financier retraité}}{\text{CAFr}}\\ | \\\> 3\\ ans : risque |
-| FPNR | \\\text{FP} - \text{Écart d'acquisition élargi} - \text{IDA} - \text{EC}^+\\ | Négatif : alerte |
-| Couverture N+1 | \\\text{CAFr} - \text{Échéance MLT}\_{N+1}\\ | \\\< 0\\ : risque liquidité |
-| Couverture N+2 | \\\text{CAFr} - \text{Échéance MLT}\_{N+2}\\ | \\\< 0\\ : vigilance |
+| Taux d’endettement | $\dfrac{\text{Endettement financier retraité}}{\text{FP retraités}}$ | $> 1$ : vigilance |
+| Capacité de remboursement | $\dfrac{\text{Endettement financier retraité}}{\text{CAFr}}$ | $> 3$ ans : risque |
+| FPNR | $\text{FP} - \text{Écart d'acquisition élargi} - \text{IDA} - \text{EC}^+$ | Négatif : alerte |
+| Couverture N+1 | $\text{CAFr} - \text{Échéance MLT}_{N+1}$ | $< 0$ : risque liquidité |
+| Couverture N+2 | $\text{CAFr} - \text{Échéance MLT}_{N+2}$ | $< 0$ : vigilance |
 
 **Synthèse de l’étape 4.** L’analyse de la structure financière conclut sur deux dimensions :
 

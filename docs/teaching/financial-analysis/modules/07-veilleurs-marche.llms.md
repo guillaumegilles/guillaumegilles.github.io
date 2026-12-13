@@ -46,33 +46,35 @@ Un client signe un bail de **5 ans** avec un loyer de **100 par an**, payé en f
 | Charge d’intérêt sur dette locative  |             0 |        −21,65 |
 | Dette locative à la signature        |             0 |        432,95 |
 
-L’EBITDA augmente de 100 (le loyer sort de l’EBITDA). Le résultat d’exploitation augmente de \\100 - 86{,}59 = 13{,}41\\. Le résultat avant impôt baisse de \\13{,}41 - 21{,}65 = -8{,}24\\ en année 1. La dette nette augmente de 432,95.
+L’EBITDA augmente de 100 (le loyer sort de l’EBITDA). Le résultat d’exploitation augmente de $100 - 86{,}59 = 13{,}41$. Le résultat avant impôt baisse de $13{,}41 - 21{,}65 = -8{,}24$ en année 1. La dette nette augmente de 432,95.
 
 > **CAUTION:**
 >
-> **Étape 1 — Dette locative.** Elle est égale à la valeur actuelle des loyers futurs \\L\\ sur \\n\\ années au taux \\r\\ :
+> **Étape 1 — Dette locative.** Elle est égale à la valeur actuelle des loyers futurs $L$ sur $n$ années au taux $r$ :
 >
-> \\ D_0 = \sum\_{t=1}^{n} \frac{L}{(1+r)^t} = L \cdot \frac{1-(1+r)^{-n}}{r} \\
+> $$D_0 = \sum_{t=1}^{n} \frac{L}{(1+r)^t} = L \cdot \frac{1-(1+r)^{-n}}{r}$$
 >
 > Autrement dit : la dette locative est ce que l’on emprunterait aujourd’hui pour financer tous les loyers à venir.
 >
-> **Étape 2 — Application.** Avec \\L=100\\, \\n=5\\, \\r=5\\\\\\ :
+> **Étape 2 — Application.** Avec $L=100$, $n=5$, $r=5\,\%$ :
 >
-> \\ D_0 = 100 \times \frac{1-1{,}05^{-5}}{0{,}05} = 100 \times 4{,}3295 \approx 432{,}95 \\
+> $$D_0 = 100 \times \frac{1-1{,}05^{-5}}{0{,}05} = 100 \times 4{,}3295
+> \approx 432{,}95$$
 >
-> **Étape 3 — EBITDA.** Avant, \\\text{EBITDA}\_{\text{avant}} = \text{Produits} - \text{Charges hors loyer} - L\\. Après, le loyer n’est plus une charge opérationnelle :
+> **Étape 3 — EBITDA.** Avant, $\text{EBITDA}_{\text{avant}} = \text{Produits}
+> - \text{Charges hors loyer} - L$. Après, le loyer n’est plus une charge opérationnelle :
 >
-> \\ \text{EBITDA}\_{\text{après}} = \text{EBITDA}\_{\text{avant}} + L \\
+> $$\text{EBITDA}_{\text{après}} = \text{EBITDA}_{\text{avant}} + L$$
 >
 > L’EBITDA augmente donc exactement du loyer, soit +100 par an, sans aucun changement de flux de trésorerie réel.
 >
 > **Étape 4 — Dette nette.** Le passif locatif entre dans la dette :
 >
-> \\ \text{Dette nette}\_{\text{après}} = \text{Dette nette}\_{\text{avant}} + D_0 \\
+> $$\text{Dette nette}_{\text{après}} = \text{Dette nette}_{\text{avant}} + D_0$$
 >
 > La dette nette augmente de 432,95 à la signature.
 >
-> **Étape 5 — Où va le loyer ?** Il est remplacé par un amortissement \\A = D_0/n = 86{,}59\\ (sous l’EBITDA) et par des intérêts \\I_1 = r \\ D_0 = 21{,}65\\ (en charges financières) en année 1. La charge totale est plus élevée en début de bail, plus faible ensuite.
+> **Étape 5 — Où va le loyer ?** Il est remplacé par un amortissement $A = D_0/n = 86{,}59$ (sous l’EBITDA) et par des intérêts $I_1 = r \, D_0 = 21{,}65$ (en charges financières) en année 1. La charge totale est plus élevée en début de bail, plus faible ensuite.
 
 ------------------------------------------------------------------------
 
@@ -121,11 +123,12 @@ Chaque équipe complète la fiche suivante et la remet en PDF à l’issue de la
 
 Solution
 
-\\D_0 = 200 \times \frac{1-1{,}04^{-3}}{0{,}04} = 200 \times 2{,}7751 \approx 555{,}02\\. En clair : c’est la valeur actuelle des trois loyers.
+$D_0 = 200 \times \frac{1-1{,}04^{-3}}{0{,}04} = 200 \times 2{,}7751
+\approx 555{,}02$. En clair : c’est la valeur actuelle des trois loyers.
 
-- EBITDA après : \\1\\000 + 200 = 1\\200\\.
-- Dette nette après : \\800 + 555{,}02 = 1\\355{,}02\\.
-- Ratio : \\800/1\\000 = 0{,}80\\ avant, \\1\\355{,}02/1\\200 \approx 1{,}13\\ après.
+- EBITDA après : $1\,000 + 200 = 1\,200$.
+- Dette nette après : $800 + 555{,}02 = 1\,355{,}02$.
+- Ratio : $800/1\,000 = 0{,}80$ avant, $1\,355{,}02/1\,200 \approx 1{,}13$ après.
 
 L’EBITDA « s’améliore » de 200, mais le levier apparent monte : aucun flux de trésorerie n’a changé.
 

@@ -1,6 +1,6 @@
 ## 1 Syllabus
 
-> This course is the natural sequel to [Mathematical Fundamentals (MS01)](../../teaching/mathematical-fundamentals/index.llms.md) and [Mathematical Analysis (MS02)](../../teaching/mathematical-analysis/index.llms.md), and it is itself the prerequisite refresher for [Inferential Statistics (MS04)](../../teaching/decision-making-stat/index.llms.md).
+> This course is the natural sequel to [Mathematical Fundamentals (MS01)](../../teaching/mathematical-fundamentals/index.llms.md) and [Mathematical Analysis (MS02)](../../teaching/mathematical-analysis/index.llms.md), and it is itself the prerequisite refresher for [Inferential Statistics (MS04)](../decision-making-stat/index.qmd).
 
 - **Department**: Operations Management and Decision Science
 - **Code**: MS03-001-G
@@ -57,8 +57,8 @@ Several textbook formulas differ slightly; this course always uses the following
 
 | Question | Convention | Excel |
 |----|----|----|
-| Quartiles and percentiles | Position \\(n+1)\times p\\ with interpolation | `QUARTILE.EXC`, `PERCENTILE.EXC` |
-| Variance and standard deviation | Sample formulas (\\n-1\\) by default | `VAR.S`, `STDEV.S` |
+| Quartiles and percentiles | Position $(n+1)\times p$ with interpolation | `QUARTILE.EXC`, `PERCENTILE.EXC` |
+| Variance and standard deviation | Sample formulas ($n-1$) by default | `VAR.S`, `STDEV.S` |
 | Skewness | Adjusted Fisher–Pearson coefficient | `SKEW` |
 | Kurtosis | Conceptual only: no formula | — |
 | Excel function names | English locale; French names on the [functions page](modules/excel-functions.qmd) | — |

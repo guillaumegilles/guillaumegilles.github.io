@@ -8,7 +8,7 @@ Toutes les études de cas du cours d’analyse financière s’appuient sur les 
 - [Compte de résultat consolidé](../../../teaching/financial-analysis/donnees/compte-de-resultat.llms.md)
 - [Annexe](../../../teaching/financial-analysis/donnees/annexe.llms.md) (périmètre, écarts d’acquisition, opérations intragroupe, intérêts minoritaires)
 - [Tableau des flux de trésorerie](../../../teaching/financial-analysis/donnees/flux-tresorerie.llms.md)
-- [Téléchargements](../../../teaching/financial-analysis/donnees/telechargements.llms.md) (Excel et PDF)
+- [Téléchargements](telechargements.qmd) (Excel et PDF)
 
 ## 2 Périmètre de consolidation
 
@@ -71,7 +71,7 @@ Ce jeu de données est un support de cours, pas un devoir à rendre tel quel. Po
 
 > **CAUTION:**
 >
-> Chaque écriture d’élimination de consolidation débite et crédite le **même montant** : l’élimination des titres (crédit) est compensée par le débit des capitaux propres de la filiale, de l’écart d’acquisition et des intérêts minoritaires ; l’élimination d’un prêt intragroupe touche une créance à l’actif et une dette au passif du même montant. Comme le bilan agrégé vérifie \\A = D + K\\, et que chaque écriture conserve cette égalité, le bilan consolidé s’équilibre toujours. Un bilan consolidé qui ne s’équilibre pas révèle une écriture unilatérale (par exemple une dette non comptabilisée par l’une des sociétés du groupe).
+> Chaque écriture d’élimination de consolidation débite et crédite le **même montant** : l’élimination des titres (crédit) est compensée par le débit des capitaux propres de la filiale, de l’écart d’acquisition et des intérêts minoritaires ; l’élimination d’un prêt intragroupe touche une créance à l’actif et une dette au passif du même montant. Comme le bilan agrégé vérifie $A = D + K$, et que chaque écriture conserve cette égalité, le bilan consolidé s’équilibre toujours. Un bilan consolidé qui ne s’équilibre pas révèle une écriture unilatérale (par exemple une dette non comptabilisée par l’une des sociétés du groupe).
 
 ## Citation
 

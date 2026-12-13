@@ -333,6 +333,8 @@ This site respects your privacy — no cookies, no tracking.
 
 [Guillaume Gilles]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW1ldGFzaXRlbmFtZQ=="}
 
+[Guillaume Gilles]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW9nc2l0ZW5hbWU="}
+
 [One sentence explaining what the project delivers, for whom, and why it matters.]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLXR3aXR0ZXJjYXJkZGVzYw=="}
 
 [One sentence explaining what the project delivers, for whom, and why it matters.]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLW9nY2FyZGRkZXNj"}

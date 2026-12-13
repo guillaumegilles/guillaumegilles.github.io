@@ -14,7 +14,7 @@ Durée : **100 min** (dont 25 min de théorie) \| Équipes : **3–5 étudiants*
 
 - Maîtriser la lecture des états financiers individuels (Quête 1).
 - Connaître les notions de filiale, pourcentage de détention et d’intégration, et le principe des éliminations intragroupe.
-- Lecture préalable : [`banque-france.qmd`](../../../teaching/financial-analysis/modules/banque-france.llms.md), étape 2 de la méthode Banque de France (retraitement des comptes avant analyse).
+- Lecture préalable : [`banque-france.qmd`](banque-france.qmd), étape 2 de la méthode Banque de France (retraitement des comptes avant analyse).
 - Données du fil rouge : [comptes consolidés du Groupe AUBÉPINE](../../../teaching/financial-analysis/donnees/index.llms.md) (données fictives, normes françaises).
 
 ## 1.3 Déroulé de la séance et répartition du temps
@@ -46,9 +46,11 @@ Durée : **100 min** (dont 25 min de théorie) \| Équipes : **3–5 étudiants*
 
 > **TIP:**
 >
-> \\\text{Écart d'acquisition} = \text{Prix des titres} - \\\\\text{détention} \times \text{Capitaux propres de la filiale}\\
+> $$\text{Écart d'acquisition} = \text{Prix des titres} - \%\,\text{détention}
+> \times \text{Capitaux propres de la filiale}$$
 >
-> \\\text{Intérêts minoritaires} = (1 - \\\\\text{détention}) \times \text{Capitaux propres de la filiale}\\
+> $$\text{Intérêts minoritaires} = (1 - \%\,\text{détention}) \times
+> \text{Capitaux propres de la filiale}$$
 >
 > La première formule mesure ce que le groupe a payé *en plus* de la valeur comptable de sa part : c’est l’actif incorporel qui remplace les titres. La seconde isole la part des tiers dans la filiale : sans elle, le groupe afficherait 100% des capitaux propres alors qu’il n’en possède qu’une fraction.
 
@@ -71,34 +73,36 @@ HOLD détient 80% de FILIA (capital 100, acquis à sa valeur comptable) et lui a
 |                 |         | Autres dettes     |      50 |
 | **Total**       | **200** | **Total**         | **200** |
 
-**Étape 1 — Agrégation.** On additionne : actif \\= 320 + 80 + 50 + 150 = 600\\ ; passif \\= 400 + 150 + 50 = 600\\.
+**Étape 1 — Agrégation.** On additionne : actif $= 320 + 80 + 50 + 150 =
+600$ ; passif $= 400 + 150 + 50 = 600$.
 
-**Étape 2 — Élimination de la participation.** Les titres (80) sont éliminés contre 80% du capital de FILIA ; les 20% restants (20) deviennent des intérêts minoritaires. L’écart d’acquisition est nul (\\80 - 80\\ \times 100 = 0\\).
+**Étape 2 — Élimination de la participation.** Les titres (80) sont éliminés contre 80% du capital de FILIA ; les 20% restants (20) deviennent des intérêts minoritaires. L’écart d’acquisition est nul ($80 - 80\% \times
+100 = 0$).
 
 **Étape 3 — Élimination du prêt.** La créance de HOLD (50) et la dette de FILIA (50) s’annulent : le groupe ne se doit rien à lui-même.
 
-**Bilan consolidé** : Immobilisations 320 + Disponibilités 150 \\=\\ **470** ; Capital 300 + Intérêts minoritaires 20 + Dettes 150 \\=\\ **470**. Le bilan reste équilibré.
+**Bilan consolidé** : Immobilisations 320 + Disponibilités 150 $=$ **470** ; Capital 300 + Intérêts minoritaires 20 + Dettes 150 $=$ **470**. Le bilan reste équilibré.
 
 ## 1.5 Dérivation : pourquoi les éliminations préservent l’équilibre
 
 > **CAUTION:**
 >
-> Une écriture d’élimination débite et crédite le **même montant**. Le bilan agrégé vérifie \\A = D + K\\ (actif = dettes + capitaux propres). Montrons que chaque écriture conserve cette égalité.
+> Une écriture d’élimination débite et crédite le **même montant**. Le bilan agrégé vérifie $A = D + K$ (actif = dettes + capitaux propres). Montrons que chaque écriture conserve cette égalité.
 >
 > **Cas du prêt intragroupe de 50.**
 >
 > 1.  Chez HOLD, le prêt s’écrit : débit *Créance* 50, crédit *Disponibilités*
 >     50. Chez FILIA : débit *Disponibilités* 50, crédit *Dette* 50.
-> 2.  Après agrégation, les disponibilités se compensent ; il reste *Créance* \\+50\\ à l’actif et *Dette* \\+50\\ au passif : \\A\\ et \\D\\ augmentent de 50, l’égalité tient.
-> 3.  Écriture d’élimination : débit *Dette* 50, crédit *Créance* 50. Le passif baisse de 50 et l’actif baisse de 50 : \\(A - 50) = (D - 50) + K\\. L’égalité tient toujours.
+> 2.  Après agrégation, les disponibilités se compensent ; il reste *Créance* $+50$ à l’actif et *Dette* $+50$ au passif : $A$ et $D$ augmentent de 50, l’égalité tient.
+> 3.  Écriture d’élimination : débit *Dette* 50, crédit *Créance* 50. Le passif baisse de 50 et l’actif baisse de 50 : $(A - 50) = (D - 50) + K$. L’égalité tient toujours.
 >
 > **Cas de la marge sur stock** (vente de 100 de HOLD à FILIA, coût 80, dont la moitié reste en stock : marge latente de 10).
 >
 > 1.  Le stock figure chez FILIA à 100 alors qu’il vaut 80 pour le groupe : la marge de 10 est un profit non réalisé.
 > 2.  Élimination : débit *Résultat (réserves)* 10, crédit *Stock* 10.
-> 3.  L’actif baisse de 10 et les capitaux propres baissent de 10 : \\(A - 10) = D + (K - 10)\\. L’égalité tient.
+> 3.  L’actif baisse de 10 et les capitaux propres baissent de 10 : $(A - 10) = D + (K - 10)$. L’égalité tient.
 >
-> **Généralisation.** Si \\\sum \text{débits} = \sum \text{crédits}\\, la variation d’un côté du bilan est compensée de l’autre. Le total de l’écriture est nul, donc \\A - D - K\\ reste égal à 0. C’est pourquoi un bilan consolidé qui ne s’équilibre pas révèle toujours une écriture oubliée ou unilatérale (par exemple une dette non comptabilisée par l’une des sociétés).
+> **Généralisation.** Si $\sum \text{débits} = \sum \text{crédits}$, la variation d’un côté du bilan est compensée de l’autre. Le total de l’écriture est nul, donc $A - D - K$ reste égal à 0. C’est pourquoi un bilan consolidé qui ne s’équilibre pas révèle toujours une écriture oubliée ou unilatérale (par exemple une dette non comptabilisée par l’une des sociétés).
 
 ## 1.6 Atelier d’équipe (40 min)
 
@@ -202,7 +206,7 @@ Le total réel du passif devrait être égal à 4 700 : il y a une ligne « Rés
 - Les capitaux propres des filiales sont ceux du bilan (capital + réserves
   - résultat net du bilan). La part des minoritaires dans le résultat de l’exercice se calcule sur le résultat net du compte de résultat.
 - Marge de STRATFIN sur la vente intragroupe : **20 % du prix de vente**.
-- Contrepartie de la dette ORION oubliée : trésorerie reçue et non enregistrée (disponibilités d’ORION \\+50\\).
+- Contrepartie de la dette ORION oubliée : trésorerie reçue et non enregistrée (disponibilités d’ORION $+50$).
 
 **Exercise 1 (Participations, écarts d’acquisition et minoritaires)** Pour PHOENIX et ORION, calculez l’écart d’acquisition et les intérêts minoritaires au bilan, puis la part des minoritaires dans le résultat de l’exercice.
 
@@ -210,12 +214,12 @@ Solution
 
 |  | PHOENIX (80%) | ORION (60%) |
 |:---|---:|---:|
-| Capitaux propres | \\500+200+100 = 800\\ | \\300+100+50 = 450\\ |
-| Quote-part du groupe | \\640\\ | \\270\\ |
+| Capitaux propres | $500+200+100 = 800$ | $300+100+50 = 450$ |
+| Quote-part du groupe | $640$ | $270$ |
 | Prix des titres | 1 200 | 600 |
-| **Écart d’acquisition** | \\1\\200-640 = 560\\ | \\600-270 = 330\\ |
-| **Minoritaires (bilan)** | \\20\\ \times 800 = 160\\ | \\40\\ \times 450 = 180\\ |
-| **Minoritaires (résultat)** | \\20\\ \times 350 = 70\\ | \\40\\ \times 160 = 64\\ |
+| **Écart d’acquisition** | $1\,200-640 = 560$ | $600-270 = 330$ |
+| **Minoritaires (bilan)** | $20\% \times 800 = 160$ | $40\% \times 450 = 180$ |
+| **Minoritaires (résultat)** | $20\% \times 350 = 70$ | $40\% \times 160 = 64$ |
 
 Total : écart d’acquisition **890**, minoritaires au bilan **340**, part des minoritaires dans le résultat **134**.
 
@@ -224,7 +228,7 @@ Total : écart d’acquisition **890**, minoritaires au bilan **340**, part des 
 Solution
 
 1.  **Vente intragroupe** : débit *Chiffre d’affaires* 100, crédit *Coût des ventes* 100 (le groupe n’a rien vendu à un tiers).
-2.  **Marge latente en stock** : \\30 \times 20\\ = 6\\. Débit *Réserves consolidées* 6, crédit *Stock* 6 (vente de STRATFIN vers sa filiale : la marge est entièrement imputée au groupe, les minoritaires ne sont pas touchés).
+2.  **Marge latente en stock** : $30 \times 20\% = 6$. Débit *Réserves consolidées* 6, crédit *Stock* 6 (vente de STRATFIN vers sa filiale : la marge est entièrement imputée au groupe, les minoritaires ne sont pas touchés).
 3.  **Correction ORION** : débit *Disponibilités* 50, crédit *Dettes fournisseurs* 50 (sinon l’élimination serait unilatérale).
 4.  **Élimination créance/dette** : débit *Dettes fournisseurs* 50, crédit *Créances clients* 50.
 
@@ -238,26 +242,26 @@ Solution
 
 | Actif | Montant | Passif | Montant |
 |:---|---:|:---|---:|
-| Immobilisations nettes | \\2\\000+900+400 = 3\\300\\ | Capital | 1 000 |
-| Écart d’acquisition | 890 | Réserves consolidées | \\1\\700-6 = 1\\694\\ |
-| Stocks | \\650-6 = 644\\ | Intérêts minoritaires | 340 |
-| Créances clients | \\930-50 = 880\\ | Emprunts | \\1\\500+400+200 = 2\\100\\ |
-| Disponibilités | \\320+50 = 370\\ | Dettes fournisseurs | \\950+50-50 = 950\\ |
+| Immobilisations nettes | $2\,000+900+400 = 3\,300$ | Capital | 1 000 |
+| Écart d’acquisition | 890 | Réserves consolidées | $1\,700-6 = 1\,694$ |
+| Stocks | $650-6 = 644$ | Intérêts minoritaires | 340 |
+| Créances clients | $930-50 = 880$ | Emprunts | $1\,500+400+200 = 2\,100$ |
+| Disponibilités | $320+50 = 370$ | Dettes fournisseurs | $950+50-50 = 950$ |
 | **Total** | **6 084** | **Total** | **6 084** |
 
 **Compte de résultat consolidé (filiales).**
 
-| Poste                       |                     Montant |
-|:----------------------------|----------------------------:|
-| Chiffre d’affaires          | \\1\\200+600-100 = 1\\700\\ |
-| Coût des ventes             | \\-1\\220+100-6 = -1\\126\\ |
-| **Résultat d’exploitation** |                     **574** |
-| Charges financières         |                     \\-70\\ |
-| **Résultat net**            |                     **504** |
-| dont minoritaires           |                         134 |
-| dont part du groupe         |                         370 |
+| Poste                       |                   Montant |
+|:----------------------------|--------------------------:|
+| Chiffre d’affaires          | $1\,200+600-100 = 1\,700$ |
+| Coût des ventes             | $-1\,220+100-6 = -1\,126$ |
+| **Résultat d’exploitation** |                   **574** |
+| Charges financières         |                     $-70$ |
+| **Résultat net**            |                   **504** |
+| dont minoritaires           |                       134 |
+| dont part du groupe         |                       370 |
 
-Contrôle : \\400+180-6 = 574\\. L’élimination de la créance/dette réduit les créances (donc le BFR affiché) et laisse l’endettement financier inchangé.
+Contrôle : $400+180-6 = 574$. L’élimination de la créance/dette réduit les créances (donc le BFR affiché) et laisse l’endettement financier inchangé.
 
 > **WARNING:**
 >
@@ -305,7 +309,7 @@ PHOENIX a versé **40 k€** de dividendes à STRATFIN au cours de l’exercice 
 
 Solution
 
-Produit de dividendes de STRATFIN : \\40+20 = 60\\. Écriture : débit *Produits de participations* 60, crédit *Réserves* 60 (les dividendes sont des transferts internes, ils ne sont pas un résultat du groupe). Aux minoritaires : \\20\\ \times 40 = 8\\ pour PHOENIX et \\40\\ \times 20 = 8\\ pour ORION, soit 16 versés à l’extérieur du groupe, qui restent dans le périmètre des sorties de trésorerie consolidées.
+Produit de dividendes de STRATFIN : $40+20 = 60$. Écriture : débit *Produits de participations* 60, crédit *Réserves* 60 (les dividendes sont des transferts internes, ils ne sont pas un résultat du groupe). Aux minoritaires : $20\% \times 40 = 8$ pour PHOENIX et $40\% \times 20 = 8$ pour ORION, soit 16 versés à l’extérieur du groupe, qui restent dans le périmètre des sorties de trésorerie consolidées.
 
 > **IMPORTANT:**
 >

@@ -145,7 +145,7 @@ Que constatez-vous sur le **RCAI retraité CB** par rapport au RCAI publié ? Ex
 
 Calculez la **CAFr** pour l’exercice N :
 
-\\CAFr = RNR + Dotations\\aux\\amortissements\\retraitées\\
+$$CAFr = RNR + Dotations\,aux\,amortissements\,retraitées$$
 
 Les dotations retraitées comprennent : DAA publiées (280 k€) + amortissement du bien CB (60 k€).
 
@@ -189,13 +189,13 @@ Commentez en **deux phrases** la différence entre les capitaux propres comptabl
 
 Calculez l’**endettement financier net retraité** en déduisant les disponibilités :
 
-\\Endettement\\net\\retraité = Endettement\\LT\\brut\\retraité - Disponibilités\\
+$$Endettement\,net\,retraité = Endettement\,LT\,brut\,retraité - Disponibilités$$
 
 *(2 pts)*
 
 ### 4.2.3 Ratio d’endettement retraité (Gearing retraité)
 
-\\Gearing\\retraité = \frac{Endettement\\net\\retraité}{Capitaux\\propres\\retraités}\\
+$$Gearing\,retraité = \frac{Endettement\,net\,retraité}{Capitaux\,propres\,retraités}$$
 
 Calculez le gearing retraité et comparez-le au gearing comptable (775 / 1 525). Commentez en une phrase. *(3 pts)*
 
@@ -207,11 +207,11 @@ Calculez le gearing retraité et comparez-le au gearing comptable (775 / 1 525).
 
 1.  Calculez le **capital investi retraité** :
 
-\\CI\\retraité = CP\\retraités + Endettement\\LT\\brut\\retraité\\
+$$CI\,retraité = CP\,retraités + Endettement\,LT\,brut\,retraité$$
 
 2.  Calculez le **ROCE retraité** en utilisant l’EBIT récurrent retraité CB (calculé en P1.2 + ajout de la restructuration) :
 
-\\ROCE\\retraité = \frac{EBIT\\récurrent\\retraité}{CI\\retraité}\\
+$$ROCE\,retraité = \frac{EBIT\,récurrent\,retraité}{CI\,retraité}$$
 
 *(2 pts par calcul)*
 
@@ -219,7 +219,7 @@ Calculez le gearing retraité et comparez-le au gearing comptable (775 / 1 525).
 
 ## 5.2 3.2 — Capacité de remboursement *(2 pts)*
 
-\\Capacité\\de\\remboursement = \frac{Endettement\\net\\retraité}{CAFr}\\
+$$Capacité\,de\,remboursement = \frac{Endettement\,net\,retraité}{CAFr}$$
 
 Situez le résultat dans la grille de lecture suivante et concluez sur l’aptitude de SOLSTICE SAS à rembourser un emprunt supplémentaire de 600 k€.
 
@@ -269,7 +269,7 @@ BibTeX citation:
 @online{gilles2026,
   author = {Gilles, Guillaume},
   title = {Examen — {Diagnostic} {Financier} {Retraité}},
-  date = {2026-12-01},
+  date = {2026-12-13},
   url = {https://ggilles.dev/teaching/financial-analysis/exercices/examen-1h.html},
   langid = {en},
   abstract = {Contrôle final d’une heure. À partir d’états financiers
@@ -282,4 +282,4 @@ BibTeX citation:
 
 For attribution, please cite this work as:
 
-Gilles, Guillaume. 2026. “Examen — Diagnostic Financier Retraité.” December 1. <https://ggilles.dev/teaching/financial-analysis/exercices/examen-1h.html>.
+Gilles, Guillaume. 2026. “Examen — Diagnostic Financier Retraité.” December 13. <https://ggilles.dev/teaching/financial-analysis/exercices/examen-1h.html>.

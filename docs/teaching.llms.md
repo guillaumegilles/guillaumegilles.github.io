@@ -19,7 +19,7 @@ Annotations are **public by default**. Your questions and comments are visible t
 
 ![](./teaching/financial-analysis/image.jpg)
 
-##### Analyse Financière et Stratégique de l’Entreprise
+##### Analyse Financière et Stratégique
 
 Guillaume Gilles
 
@@ -48,14 +48,6 @@ Guillaume Gilles
 **Welcome to MS03-001-G: Data Description.**
 
 This course introduces the basic statistical tools corresponding to the first stage of data analysis: numerical summaries and…
-
-Guillaume Gilles
-
-![](./teaching/decision-making-stat/image.jpg)
-
-##### Decision Making Statistics
-
-Undergraduate course providing the fondamental mathematical intuition to understand, describe, and analyse data in finance, economics, and management.
 
 Guillaume Gilles
 

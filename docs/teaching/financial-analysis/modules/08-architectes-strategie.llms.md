@@ -126,33 +126,34 @@ Hypothèses de travail fournies par la direction :
 > On part de l’identité : variation de trésorerie avant financement = encaissements d’exploitation − décaissements d’exploitation − investissements.
 >
 > 1.  **Cash d’exploitation avant impôt** : l’EBITDA est le résultat d’exploitation avant dotations (charge non décaissée). La croissance immobilise du cash dans le BFR : cash = EBITDA − ΔBFR.
-> 2.  **Impôt décaissé** sur le résultat d’exploitation : \\\text{Impôt} = t \times EBIT\\, avec \\EBIT = EBITDA - D\\A\\.
+> 2.  **Impôt décaissé** sur le résultat d’exploitation : $\text{Impôt} = t \times EBIT$, avec $EBIT = EBITDA - D\&A$.
 > 3.  **Investissements** : on retire le capex décaissé.
 > 4.  En assemblant :
 >
-> \\FTD = EBITDA - t \times EBIT - Capex - \Delta BFR\\
+> $$FTD = EBITDA - t \times EBIT - Capex - \Delta BFR$$
 >
-> 5.  **Équivalence avec la formule de l’étape 3** : comme \\EBITDA = EBIT + D\\A\\,
+> 5.  **Équivalence avec la formule de l’étape 3** : comme $EBITDA = EBIT + D\&A$,
 >
-> \\FTD = EBIT + D\\A - t \times EBIT - Capex - \Delta BFR = EBIT \times (1-t) + D\\A - \Delta BFR - Capex\\
+> $$FTD = EBIT + D\&A - t \times EBIT - Capex - \Delta BFR
+> = EBIT \times (1-t) + D\&A - \Delta BFR - Capex$$
 >
 > **Illustration GREENTECH, N+1 (k€)** : EBITDA = 500 + 187,5 = 687,5 ; impôt = 25% × 500 = 125 ; capex = 187,5 ; ΔBFR = 337,5. Donc FTD = 687,5 − 125 − 187,5 − 337,5 = **37,5**, identique au calcul pas à pas ci-dessus.
 
 > **TIP:**
 >
-> \\FTD = EBITDA - t \times EBIT - Capex - \Delta BFR\\
+> $$FTD = EBITDA - t \times EBIT - Capex - \Delta BFR$$
 >
 > Le FTD est le cash que l’activité dégage après impôt, investissements et financement de la croissance.
 >
-> \\\Delta BFR_n = BFR_n - BFR\_{n-1}, \qquad BFR_n = 15\\ \times CA_n\\
+> $$\Delta BFR_n = BFR_n - BFR_{n-1}, \qquad BFR_n = 15\% \times CA_n$$
 >
 > La variation de BFR est le cash supplémentaire immobilisé dans le cycle d’exploitation sur l’année.
 >
-> \\Tréso\_{n+1} = Tréso_n + FTD_n - Remb_n + Financement_n\\
+> $$Tréso_{n+1} = Tréso_n + FTD_n - Remb_n + Financement_n$$
 >
 > La trésorerie de fin d’année est celle de l’année précédente, plus le FTD, moins les remboursements de dette, plus les financements nouveaux.
 >
-> Quand capex = D&A, la formule se simplifie en \\FTD = EBIT \times (1-t) - \Delta BFR\\ : le résultat net d’exploitation moins le cash absorbé par la croissance.
+> Quand capex = D&A, la formule se simplifie en $FTD = EBIT \times (1-t) - \Delta BFR$ : le résultat net d’exploitation moins le cash absorbé par la croissance.
 
 ------------------------------------------------------------------------
 
@@ -225,8 +226,8 @@ Montants en k€ ; la trésorerie cumulée part de 200 k€ et tient compte du r
 
 1.  **Compte de résultat** : CA, EBIT, impôt, résultat net.
 2.  **BFR et ΔBFR** : BFR = 15% × CA ; ΔBFR = BFR_n − BFR\_{n-1}.
-3.  **FTD** : \\FTD = EBIT \times (1-t) + D\\A - \Delta BFR - Capex\\.
-4.  **Trésorerie** : \\Tréso\_{n+1} = Tréso_n + FTD_n - Remb_n + Financement_n\\. Si elle devient négative, identifiez le financement externe nécessaire.
+3.  **FTD** : $FTD = EBIT \times (1-t) + D\&A - \Delta BFR - Capex$.
+4.  **Trésorerie** : $Tréso_{n+1} = Tréso_n + FTD_n - Remb_n + Financement_n$. Si elle devient négative, identifiez le financement externe nécessaire.
 5.  **Ratios** :
     - **ROCE** = EBIT / (Capitaux propres + Dettes MLT)
     - **ROE** = Résultat net / Capitaux propres
@@ -350,7 +351,7 @@ Scénario +15% (k€) :
 
 1.  Ni la nature ni la présence d’un besoin ne changent (aucun financement externe requis dans les deux cas), mais le coussin de trésorerie est plus confortable : 82,5 k€ contre 37,5 k€ en N+1.
 2.  Oui : ROCE entre 17% et 20%, gearing décroissant sous 1 dès N+1. Le ROCE est un peu inférieur au scénario +25% car la dette pèse plus longtemps relativement aux capitaux employés.
-3.  Avec capex = D&A, la trésorerie de fin d’année n vaut \\200 - 200n + \sum FTD\\ et \\FTD_n = (1+g)^{n-1}(300 - 450g)\\ en k€ (car RN = 300(1+g) et ΔBFR = 750g pour n = 1, etc.). Les conditions de trésorerie ≥ 0 donnent g ≤ 66,7% en N+1, g ≈ 48,8% en N+2 et g ≈ 47% en N+3. La contrainte la plus forte est N+3 : la croissance maximale autofinançable est d’environ **47% par an** (sans trésorerie minimale de sécurité).
+3.  Avec capex = D&A, la trésorerie de fin d’année n vaut $200 - 200n + \sum FTD$ et $FTD_n = (1+g)^{n-1}(300 - 450g)$ en k€ (car RN = 300(1+g) et ΔBFR = 750g pour n = 1, etc.). Les conditions de trésorerie ≥ 0 donnent g ≤ 66,7% en N+1, g ≈ 48,8% en N+2 et g ≈ 47% en N+3. La contrainte la plus forte est N+3 : la croissance maximale autofinançable est d’environ **47% par an** (sans trésorerie minimale de sécurité).
 
 ------------------------------------------------------------------------
 
