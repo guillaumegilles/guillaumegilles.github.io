@@ -34,38 +34,38 @@ La meilleure présentation — alliant rigueur des calculs et qualité de l’an
 
 1.  **ROCE et ROE : que mesurent-ils ?** (6 min)
 2.  **Effet de levier : démonstration de l’identité** (8 min)
-3.  **Démo interactive : faire varier ROCE,** $i$ et D/E (5 min)
+3.  **Démo interactive : faire varier ROCE, \\i\\ et D/E** (5 min)
 4.  **DuPont et BFR en jours de CA** (6 min)
 
 ## 5 Formules clés
 
 > **TIP:**
 >
-> $$\text{ROCE} = \frac{\text{EBIT}}{\text{Capitaux engagés}} = \frac{\text{EBIT}}{\text{Capitaux propres} + \text{Dettes financières nettes}}$$
+> \\\text{ROCE} = \frac{\text{EBIT}}{\text{Capitaux engagés}} = \frac{\text{EBIT}}{\text{Capitaux propres} + \text{Dettes financières nettes}}\\
 >
 > Le ROCE mesure ce que rapportent les capitaux investis dans l’exploitation, quelle que soit la façon dont ils sont financés.
 
 > **TIP:**
 >
-> $$\text{ROE} = \frac{\text{Résultat net}}{\text{Capitaux propres}}$$
+> \\\text{ROE} = \frac{\text{Résultat net}}{\text{Capitaux propres}}\\
 >
 > Le ROE mesure ce que gagnent les actionnaires par euro de capitaux propres investi.
 
 > **TIP:**
 >
-> $$\text{ROE} = \text{ROCE} + (\text{ROCE} - i) \times \text{Gearing}$$
+> \\\text{ROE} = \text{ROCE} + (\text{ROCE} - i) \times \text{Gearing}\\
 >
-> où $i$ est le coût moyen de la dette (charges financières / dettes financières nettes) et $\text{Gearing} = \dfrac{\text{Dettes financières nettes}}{\text{Capitaux propres}}$. Cette relation explique de combien la dette amplifie (ou détruit) le ROE par rapport au ROCE.
+> où \\i\\ est le coût moyen de la dette (charges financières / dettes financières nettes) et \\\text{Gearing} = \dfrac{\text{Dettes financières nettes}}{\text{Capitaux propres}}\\. Cette relation explique de combien la dette amplifie (ou détruit) le ROE par rapport au ROCE.
 
 > **TIP:**
 >
-> $$\text{ROE} = \underbrace{\frac{\text{RN}}{\text{CA}}}_{\text{Marge nette}} \times \underbrace{\frac{\text{CA}}{\text{Actif total}}}_{\text{Rotation des actifs}} \times \underbrace{\frac{\text{Actif total}}{\text{Capitaux propres}}}_{\text{Levier financier}}$$
+> \\\text{ROE} = \underbrace{\frac{\text{RN}}{\text{CA}}}\_{\text{Marge nette}} \times \underbrace{\frac{\text{CA}}{\text{Actif total}}}\_{\text{Rotation des actifs}} \times \underbrace{\frac{\text{Actif total}}{\text{Capitaux propres}}}\_{\text{Levier financier}}\\
 >
 > Elle indique si le ROE provient de la marge, de l’efficacité des actifs ou de l’endettement.
 
 > **TIP:**
 >
-> $$\text{BFR en jours de CA} = \frac{\text{BFR}}{\text{CA} / 365}$$
+> \\\text{BFR en jours de CA} = \frac{\text{BFR}}{\text{CA} / 365}\\
 >
 > Elle exprime le BFR en nombre de jours de chiffre d’affaires immobilisés dans le cycle d’exploitation.
 
@@ -89,11 +89,11 @@ La meilleure présentation — alliant rigueur des calculs et qualité de l’an
 
 **Calcul du ROCE :**
 
-$$\text{ROCE} = \frac{\text{EBIT}}{\text{Capitaux propres} + \text{Dettes financières nettes}} = \frac{5\,726}{24\,861 + 8\,341} = \frac{5\,726}{33\,202} = 17{,}2\%$$
+\\\text{ROCE} = \frac{\text{EBIT}}{\text{Capitaux propres} + \text{Dettes financières nettes}} = \frac{5\\726}{24\\861 + 8\\341} = \frac{5\\726}{33\\202} = 17{,}2\\\\
 
 **Calcul du ROE :**
 
-$$\text{ROE} = \frac{\text{RN}}{\text{Capitaux propres}} = \frac{3\,889}{24\,861} = 15{,}6\%$$
+\\\text{ROE} = \frac{\text{RN}}{\text{Capitaux propres}} = \frac{3\\889}{24\\861} = 15{,}6\\\\
 
 **Interprétation :** Le ROCE (17,2%) est supérieur au coût moyen de la dette (~3%), ce qui confirme un **effet de levier positif**. Le ROE (15,6%) est légèrement inférieur au ROCE car le levier amplifie ici modérément (gearing faible) et, surtout, parce que le ROCE est calculé avant impôt alors que le ROE l’est après impôt (voir la dérivation ci-dessous).
 
@@ -101,26 +101,23 @@ $$\text{ROE} = \frac{\text{RN}}{\text{Capitaux propres}} = \frac{3\,889}{24\,861
 
 > **CAUTION:**
 >
-> **Notations.** $E$ : capitaux propres ; $D$ : dettes financières nettes ; $CE = E + D$ : capitaux engagés ; $i$ : coût de la dette ; $t$ : taux d’impôt.
+> **Notations.** \\E\\ : capitaux propres ; \\D\\ : dettes financières nettes ; \\CE = E + D\\ : capitaux engagés ; \\i\\ : coût de la dette ; \\t\\ : taux d’impôt.
 >
-> **Étape 1 — Résultat net.** Les intérêts versés sont $iD$ et l’impôt porte sur le résultat avant impôt : $$RN = (\text{EBIT} - iD)(1 - t)$$
+> **Étape 1 — Résultat net.** Les intérêts versés sont \\iD\\ et l’impôt porte sur le résultat avant impôt : \\RN = (\text{EBIT} - iD)(1 - t)\\
 >
-> **Étape 2 — Hypothèse de simplification.** Pour que l’identité soit exacte, on définit les taux **après impôt** : $$\text{ROCE}_{AI} = \frac{\text{EBIT}\,(1-t)}{E + D}, \qquad i_{AI} = i\,(1-t)$$ (en ignorant l’impôt, il suffit de poser $t = 0$, alors $\text{ROCE}_{AI}
-> = \text{ROCE}$ et $i_{AI} = i$). Les autres éléments (minoritaires, exceptionnels) sont ignorés.
+> **Étape 2 — Hypothèse de simplification.** Pour que l’identité soit exacte, on définit les taux **après impôt** : \\\text{ROCE}\_{AI} = \frac{\text{EBIT}\\(1-t)}{E + D}, \qquad i\_{AI} = i\\(1-t)\\ (en ignorant l’impôt, il suffit de poser \\t = 0\\, alors \\\text{ROCE}\_{AI} = \text{ROCE}\\ et \\i\_{AI} = i\\). Les autres éléments (minoritaires, exceptionnels) sont ignorés.
 >
-> **Étape 3 — Développement.** On a $\text{EBIT}(1-t) = \text{ROCE}_{AI}\times
-> (E + D)$, donc $$RN = \text{ROCE}_{AI}\,(E + D) - i_{AI}\,D$$
+> **Étape 3 — Développement.** On a \\\text{EBIT}(1-t) = \text{ROCE}\_{AI}\times (E + D)\\, donc \\RN = \text{ROCE}\_{AI}\\(E + D) - i\_{AI}\\D\\
 >
-> **Étape 4 — Division par** $E$. $$\text{ROE} = \frac{RN}{E} = \text{ROCE}_{AI}\,\frac{E + D}{E} - i_{AI}\,\frac{D}{E}
-> = \text{ROCE}_{AI} + \text{ROCE}_{AI}\,\frac{D}{E} - i_{AI}\,\frac{D}{E}$$
+> **Étape 4 — Division par \\E\\.** \\\text{ROE} = \frac{RN}{E} = \text{ROCE}\_{AI}\\\frac{E + D}{E} - i\_{AI}\\\frac{D}{E} = \text{ROCE}\_{AI} + \text{ROCE}\_{AI}\\\frac{D}{E} - i\_{AI}\\\frac{D}{E}\\
 >
-> **Étape 5 — Conclusion.** $$\boxed{\text{ROE} = \text{ROCE}_{AI} + (\text{ROCE}_{AI} - i_{AI}) \times \frac{D}{E}}$$
+> **Étape 5 — Conclusion.** \\\boxed{\text{ROE} = \text{ROCE}\_{AI} + (\text{ROCE}\_{AI} - i\_{AI}) \times \frac{D}{E}}\\
 >
 > Avec les ratios bruts de la page (ROCE avant impôt), la formule donne un ROE théorique avant impôt : il est plus élevé que le ROE publié.
 
 ## 8 Démo interactive — Le levier en action
 
-Essayez de passer le ROCE sous le coût de la dette $i$ puis d’augmenter D/E : le levier change de signe et le ROE s’effondre. (Calcul avant impôt, $t = 0$.)
+Essayez de passer le ROCE sous le coût de la dette \\i\\ puis d’augmenter D/E : le levier change de signe et le ROE s’effondre. (Calcul avant impôt, \\t = 0\\.)
 
 ``` js
 viewof roce = Inputs.range([0, 25], {value: 12, step: 0.5, label: "ROCE (%)"})
@@ -157,25 +154,24 @@ Plot.plot({
 
 ## 9 Exercices
 
-**Exercise 1 (Levier de Schneider Electric)** Avec les données de l’exemple résolu (coût de la dette $i = 3\%$, taux d’impôt $t = 25\%$) :
+**Exercise 1 (Levier de Schneider Electric)** Avec les données de l’exemple résolu (coût de la dette \\i = 3\\\\, taux d’impôt \\t = 25\\\\) :
 
 1.  Calculez le gearing.
 2.  Calculez le ROE théorique avant impôt avec la formule du levier.
-3.  Calculez le ROE théorique après impôt (ROCE et $i$ après impôt) et comparez-le au ROE publié (15,6%).
+3.  Calculez le ROE théorique après impôt (ROCE et \\i\\ après impôt) et comparez-le au ROE publié (15,6%).
 
 Solution
 
-1.  Gearing $= 8\,341 / 24\,861 = 0{,}336$.
-2.  $\text{ROE} = 17{,}25 + (17{,}25 - 3) \times 0{,}336 = 17{,}25 + 4{,}78
-    \approx 22{,}0\%$.
-3.  $\text{ROCE}_{AI} = 17{,}25 \times 0{,}75 = 12{,}93\%$ et $i_{AI} = 2{,}25\%$, d’où $\text{ROE} = 12{,}93 + (12{,}93 - 2{,}25) \times 0{,}336 \approx 16{,}5\%$. Cet écart de moins d’un point avec le ROE publié (15,6%) s’explique par les éléments ignorés (minoritaires, résultat financier réel, éléments exceptionnels). Le levier reste positif.
+1.  Gearing \\= 8\\341 / 24\\861 = 0{,}336\\.
+2.  \\\text{ROE} = 17{,}25 + (17{,}25 - 3) \times 0{,}336 = 17{,}25 + 4{,}78 \approx 22{,}0\\\\.
+3.  \\\text{ROCE}\_{AI} = 17{,}25 \times 0{,}75 = 12{,}93\\\\ et \\i\_{AI} = 2{,}25\\\\, d’où \\\text{ROE} = 12{,}93 + (12{,}93 - 2{,}25) \times 0{,}336 \approx 16{,}5\\\\. Cet écart de moins d’un point avec le ROE publié (15,6%) s’explique par les éléments ignorés (minoritaires, résultat financier réel, éléments exceptionnels). Le levier reste positif.
 
 **Exercise 2 (Signe du levier)** Une entreprise a un D/E de 1,5 et un coût de la dette de 4%. Calculez son ROE (avant impôt) si son ROCE vaut 10%, puis si son ROCE vaut 3%.
 
 Solution
 
-- ROCE = 10% : $\text{ROE} = 10 + (10 - 4) \times 1{,}5 = 19\%$ (levier positif).
-- ROCE = 3% : $\text{ROE} = 3 + (3 - 4) \times 1{,}5 = 1{,}5\%$ (levier négatif : la dette détruit de la valeur).
+- ROCE = 10% : \\\text{ROE} = 10 + (10 - 4) \times 1{,}5 = 19\\\\ (levier positif).
+- ROCE = 3% : \\\text{ROE} = 3 + (3 - 4) \times 1{,}5 = 1{,}5\\\\ (levier négatif : la dette détruit de la valeur).
 
 ## 10 Le Tournoi
 
@@ -253,7 +249,7 @@ Chaque équipe présente ses ratios en **5 minutes chrono**. Le « comité d’i
 
 Solution
 
-La réponse dépend de l’entreprise choisie. Modèle attendu, sur Schneider Electric : ROCE 17,2% et ROE 15,6% ; ROCE nettement supérieur à $i \approx 3\%$ et gearing de 0,34, donc levier positif et peu risqué ; le ROE vient surtout de la performance opérationnelle (marge EBIT $5\,726 / 35\,902 \approx 15{,}9\%$, marge nette $\approx 10{,}8\%$) et non de la dette.
+La réponse dépend de l’entreprise choisie. Modèle attendu, sur Schneider Electric : ROCE 17,2% et ROE 15,6% ; ROCE nettement supérieur à \\i \approx 3\\\\ et gearing de 0,34, donc levier positif et peu risqué ; le ROE vient surtout de la performance opérationnelle (marge EBIT \\5\\726 / 35\\902 \approx 15{,}9\\\\, marge nette \\\approx 10{,}8\\\\) et non de la dette.
 
 ## 11 Livrables et format
 

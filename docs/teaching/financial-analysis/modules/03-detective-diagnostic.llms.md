@@ -145,15 +145,13 @@ Deux indicateurs calculés pas à pas sur l’exercice N-2, pour fixer la métho
 
 > **TIP:**
 >
-> $$\text{Taux de marge brute} = \frac{\text{Marge brute}}{\text{CA}}
-> \qquad
-> \text{Gearing} = \frac{\text{Dettes nettes}}{\text{Capitaux propres}}$$
+> \\\text{Taux de marge brute} = \frac{\text{Marge brute}}{\text{CA}} \qquad \text{Gearing} = \frac{\text{Dettes nettes}}{\text{Capitaux propres}}\\
 
 Le taux de marge brute mesure la part du chiffre d’affaires qui reste après le coût des ventes ; il dit si l’entreprise vend assez cher par rapport à ce que lui coûte sa production. Le gearing compare l’endettement net aux fonds propres ; il dit combien de dettes pèsent pour 1 € apporté par les actionnaires.
 
-- Taux de marge brute N-2 : $2\,100 / 4\,200 = 50{,}0\ \%$.
-- Dettes nettes N-2 : $900 + 600 - 300 = 1\,200$ k€.
-- Gearing N-2 : $1\,200 / 1\,450 \approx 82{,}8\ \%$, soit un endettement net inférieur aux fonds propres : situation saine.
+- Taux de marge brute N-2 : \\2\\100 / 4\\200 = 50{,}0\\ \\\\.
+- Dettes nettes N-2 : \\900 + 600 - 300 = 1\\200\\ k€.
+- Gearing N-2 : \\1\\200 / 1\\450 \approx 82{,}8\\ \\\\, soit un endettement net inférieur aux fonds propres : situation saine.
 
 ------------------------------------------------------------------------
 
@@ -164,12 +162,11 @@ Le taux de marge brute mesure la part du chiffre d’affaires qui reste après l
 > Le RNR est le bénéfice que l’entreprise dégagerait sans événements exceptionnels. On l’obtient en reprenant le résultat avant impôt récurrent et en lui appliquant l’impôt « normal ». Étape par étape :
 >
 > 1.  **Base récurrente.** Le RCAI (résultat courant avant impôt) exclut par construction le résultat exceptionnel : c’est le profit avant impôt de l’activité récurrente.
-> 2.  **Impôt normatif.** Avec un taux d’impôt d’environ 25 %, $\text{IS}_{\text{normatif}} = t \times \text{RCAI}$ avec $t \approx 0{,}25$.
-> 3.  **Résultat net récurrent.** $$\text{RNR} = \text{RCAI} - t \times \text{RCAI} = (1 - t) \times \text{RCAI}$$
-> 4.  **Application numérique.** Avec $t = 25\ \% = \tfrac{1}{4}$ : $$\text{RNR} = \Bigl(1 - \tfrac{1}{4}\Bigr) \times \text{RCAI}
->     = \tfrac{3}{4} \times \text{RCAI}$$
+> 2.  **Impôt normatif.** Avec un taux d’impôt d’environ 25 %, \\\text{IS}\_{\text{normatif}} = t \times \text{RCAI}\\ avec \\t \approx 0{,}25\\.
+> 3.  **Résultat net récurrent.** \\\text{RNR} = \text{RCAI} - t \times \text{RCAI} = (1 - t) \times \text{RCAI}\\
+> 4.  **Application numérique.** Avec \\t = 25\\ \\ = \tfrac{1}{4}\\ : \\\text{RNR} = \Bigl(1 - \tfrac{1}{4}\Bigr) \times \text{RCAI} = \tfrac{3}{4} \times \text{RCAI}\\
 >
-> **Vérification sur MEDITECH.** Le taux d’impôt observé est $83 / 330 \approx 25{,}2\ \%$ en N-2 et $37 / 147 \approx 25{,}2\ \%$ en N-1 : l’approximation est donc cohérente ($\tfrac{3}{4} \times 330 = 247{,}5$ contre un résultat net de 247).
+> **Vérification sur MEDITECH.** Le taux d’impôt observé est \\83 / 330 \approx 25{,}2\\ \\\\ en N-2 et \\37 / 147 \approx 25{,}2\\ \\\\ en N-1 : l’approximation est donc cohérente (\\\tfrac{3}{4} \times 330 = 247{,}5\\ contre un résultat net de 247).
 >
 > **Limites.**
 >
@@ -180,8 +177,7 @@ Le taux de marge brute mesure la part du chiffre d’affaires qui reste après l
 
 > **WARNING:**
 >
-> Appliquer mécaniquement ¾ à un RCAI négatif (ici N : $-80 \times \tfrac{3}{4}
-> = -60$) revient à créer une économie d’impôt qui n’existe pas : MEDITECH a payé 0 € d’IS et son résultat net N est bien de $-80$ k€.
+> Appliquer mécaniquement ¾ à un RCAI négatif (ici N : \\-80 \times \tfrac{3}{4} = -60\\) revient à créer une économie d’impôt qui n’existe pas : MEDITECH a payé 0 € d’IS et son résultat net N est bien de \\-80\\ k€.
 
 ------------------------------------------------------------------------
 
@@ -204,14 +200,11 @@ Pour chaque ratio : calculez la valeur, indiquez la tendance (↗ ↘ →) et r�
 
 > **TIP:**
 >
-> $$\text{Dettes nettes} = \text{Emprunts MLT} + \text{Concours bancaires}
-> - \text{Disponibilités}$$
+> \\\text{Dettes nettes} = \text{Emprunts MLT} + \text{Concours bancaires} - \text{Disponibilités}\\
 >
-> $$\text{Actif circulant} = \text{Stocks} + \text{Créances clients}
-> + \text{Disponibilités}$$
+> \\\text{Actif circulant} = \text{Stocks} + \text{Créances clients} + \text{Disponibilités}\\
 >
-> $$\text{Passif circulant} = \text{Dettes fournisseurs}
-> + \text{Concours bancaires}$$
+> \\\text{Passif circulant} = \text{Dettes fournisseurs} + \text{Concours bancaires}\\
 
 Ces trois agrégats servent à calculer le gearing (poids de la dette nette) et le ratio de liquidité générale (capacité à payer le court terme avec ce qui est réalisable à court terme). Repères de lecture : un gearing supérieur à 100 % signale un endettement net supérieur aux fonds propres ; un ratio de liquidité générale inférieur à 1 traduit un risque de cessation de paiements à court terme.
 
@@ -227,7 +220,7 @@ Solution
 | BFR (k€)                     |    250 |     360 |     510 |    ↗     |
 | Liquidité générale           |   0,96 |    0,97 |    1,09 |    ↗     |
 
-Détails : marge brute $2\,100/4\,200$, $2\,250/5\,000$, $2\,240/5\,600$ ; REX $420/4\,200$, $257/5\,000$, $140/5\,600$ ; ROE $247/1\,450$, $110/1\,560$, $-80/1\,480$ ; dettes nettes $900+600-300$, $1\,380+530-130$, $2\,000+460-80$ ; BFR $380+520-650$, $520+710-870$, $680+890-1\,060$ ; liquidité générale $1\,200/1\,250$, $1\,360/1\,400$, $1\,650/1\,520$.
+Détails : marge brute \\2\\100/4\\200\\, \\2\\250/5\\000\\, \\2\\240/5\\600\\ ; REX \\420/4\\200\\, \\257/5\\000\\, \\140/5\\600\\ ; ROE \\247/1\\450\\, \\110/1\\560\\, \\-80/1\\480\\ ; dettes nettes \\900+600-300\\, \\1\\380+530-130\\, \\2\\000+460-80\\ ; BFR \\380+520-650\\, \\520+710-870\\, \\680+890-1\\060\\ ; liquidité générale \\1\\200/1\\250\\, \\1\\360/1\\400\\, \\1\\650/1\\520\\.
 
 **Commentaire.** Le CA progresse de 33 % en deux ans, mais la croissance est « achetée » : la marge brute perd 10 points (coût des ventes qui augmente plus vite que le CA) et la marge d’exploitation est divisée par 4, avec le poids de la mise en conformité MDR. Le ROE devient négatif. Le gearing passe de 83 % à 161 % : l’endettement finance la croissance, pas la rentabilité. Le BFR double (250 → 510). Le ratio de liquidité générale remonte à 1,09, mais cette amélioration est trompeuse : elle vient du financement par emprunts MLT, non d’une meilleure génération de cash.
 
@@ -235,7 +228,7 @@ Détails : marge brute $2\,100/4\,200$, $2\,250/5\,000$, $2\,240/5\,600$ ; REX $
 
 ### 1.4.2 Étape 2 — Résultat Net Récurrent (RNR) (10 min)
 
-**Exercise 2 (Résultat Net Récurrent)** Calculez le RNR pour chaque année à l’aide de la formule simplifiée $\text{RNR} \approx \text{RCAI} \times \tfrac{3}{4}$.
+**Exercise 2 (Résultat Net Récurrent)** Calculez le RNR pour chaque année à l’aide de la formule simplifiée \\\text{RNR} \approx \text{RCAI} \times \tfrac{3}{4}\\.
 
 Expliquez l’intérêt de cet indicateur par rapport au résultat net comptable. Que révèle son évolution sur la capacité bénéficiaire récurrente de MEDITECH ?
 
@@ -243,11 +236,11 @@ Cette formule estime le bénéfice net « normal » de l’entreprise, hors exce
 
 Solution
 
-|                                  |   N-2 |    N-1 |   N |
-|:---------------------------------|------:|-------:|----:|
-| RCAI                             |   330 |    147 | -80 |
-| RNR $= \tfrac{3}{4} \times$ RCAI | 247,5 | 110,25 | -60 |
-| Résultat net comptable           |   247 |    110 | -80 |
+|                                    |   N-2 |    N-1 |   N |
+|:-----------------------------------|------:|-------:|----:|
+| RCAI                               |   330 |    147 | -80 |
+| RNR \\= \tfrac{3}{4} \times\\ RCAI | 247,5 | 110,25 | -60 |
+| Résultat net comptable             |   247 |    110 | -80 |
 
 Le RNR neutralise l’exceptionnel et la fiscalité propre à chaque exercice : il mesure ce que l’activité courante rapporte durablement. Ici, il chute de 247,5 à 110 puis devient négatif : la capacité bénéficiaire récurrente s’est effondrée en deux ans (charges financières doublées, marge dégradée). En N, le « -60 » est théorique : le RCAI étant négatif, aucun impôt n’est économisé (voir la dérivation : le résultat net réel est de -80).
 
@@ -257,7 +250,7 @@ Le RNR neutralise l’exceptionnel et la fiscalité propre à chaque exercice : 
 
 **Exercise 3 (Fonds Propres Nets Réduits)** À partir des données de l’exercice N, calculez les FPNR selon la formule :
 
-$$\text{FPNR} = \text{Fonds propres} - \text{Goodwill net} - \text{Actifs d'impôt différé}$$
+\\\text{FPNR} = \text{Fonds propres} - \text{Goodwill net} - \text{Actifs d'impôt différé}\\
 
 *Données : goodwill net au 31/12/N = 120 k€ ; actifs d’impôt différé = 0 k€.*
 
@@ -267,9 +260,9 @@ Les FPNR retirent des fonds propres les actifs qui ne valent rien en cas de liqu
 
 Solution
 
-$\text{FPNR} = 1\,480 - 120 - 0 = 1\,360$ k€.
+\\\text{FPNR} = 1\\480 - 120 - 0 = 1\\360\\ k€.
 
-Le goodwill et les impôts différés actifs sont des actifs incorporels difficilement cessibles : ils ne rembourseraient pas un créancier. Les FPNR donnent donc une mesure plus prudente de la solvabilité. Gearing recalculé : $2\,380 / 1\,360 \approx 175\ \%$ (contre 160,8 % en brut).
+Le goodwill et les impôts différés actifs sont des actifs incorporels difficilement cessibles : ils ne rembourseraient pas un créancier. Les FPNR donnent donc une mesure plus prudente de la solvabilité. Gearing recalculé : \\2\\380 / 1\\360 \approx 175\\ \\\\ (contre 160,8 % en brut).
 
 ------------------------------------------------------------------------
 
@@ -277,9 +270,9 @@ Le goodwill et les impôts différés actifs sont des actifs incorporels diffici
 
 **Exercise 4 (Liquidité statique et dynamique)** **Analyse statique (3 exercices).** Calculez et commentez pour chaque exercice :
 
-$$\text{FRNG} = \text{Capitaux permanents} - \text{Actif immobilisé}$$
+\\\text{FRNG} = \text{Capitaux permanents} - \text{Actif immobilisé}\\
 
-$$\text{Trésorerie nette} = \text{FRNG} - \text{BFR}$$
+\\\text{Trésorerie nette} = \text{FRNG} - \text{BFR}\\
 
 *(Capitaux permanents = Capitaux propres + Emprunts MLT)*
 
@@ -306,7 +299,7 @@ Solution
 
 Cohérence vérifiée sur les 3 exercices. Le FRNG ne devient positif qu’en N, grâce à 620 k€ d’emprunts nouveaux, mais il reste très inférieur au BFR (510) : la trésorerie nette est négative sur les trois ans (-380 en N), c’est-à-dire que l’entreprise vit sur ses découverts.
 
-**Dynamique (N).** Le flux opérationnel avant investissement est de **170 k€** (CAF 320, absorbée à 150 k€ par la hausse nette du BFR : $-160-180+190 = -150$). Après investissements de 770 k€, le flux libre est de $170 - 770 = -600$ k€. L’exploitation finance donc $170/770 \approx 22\ \%$ de l’investissement ; le reste (≈ 78 %) vient de l’endettement net (+550) et d’un prélèvement sur la trésorerie (-50). **Risque de dépendance bancaire élevé** : flux libre négatif, charges financières (220) supérieures au REX (140), et une demande de 500 k€ supplémentaires.
+**Dynamique (N).** Le flux opérationnel avant investissement est de **170 k€** (CAF 320, absorbée à 150 k€ par la hausse nette du BFR : \\-160-180+190 = -150\\). Après investissements de 770 k€, le flux libre est de \\170 - 770 = -600\\ k€. L’exploitation finance donc \\170/770 \approx 22\\ \\\\ de l’investissement ; le reste (≈ 78 %) vient de l’endettement net (+550) et d’un prélèvement sur la trésorerie (-50). **Risque de dépendance bancaire élevé** : flux libre négatif, charges financières (220) supérieures au REX (140), et une demande de 500 k€ supplémentaires.
 
 ------------------------------------------------------------------------
 
@@ -404,15 +397,14 @@ Cette partie, optionnelle, approfondit le risque de dépendance bancaire de l’
 
 **Exercise 7 (Couverture des charges financières et DSCR)** Calculez pour l’exercice N la couverture des charges financières (REX / charges financières nettes) et un DSCR simplifié (flux opérationnel / charges financières). Quelles garanties, quels covenants et quelle clause d’information financière annuelle proposez-vous ?
 
-$$\text{DSCR} = \frac{\text{Flux opérationnel}}{\text{Charges financières}
-+ \text{Remboursements}}$$
+\\\text{DSCR} = \frac{\text{Flux opérationnel}}{\text{Charges financières} + \text{Remboursements}}\\
 
 Cette formule mesure combien d’euros de flux sont disponibles pour chaque euro de service de la dette (intérêts et capital) ; un DSCR inférieur à 1 signifie que l’entreprise ne peut pas honorer sa dette avec ses flux.
 
 Solution
 
-- Couverture des charges financières : $140 / 220 \approx 0{,}64$ : le REX ne couvre pas les intérêts.
-- DSCR simplifié (sans remboursements, non fournis) : $170 / 220 \approx 0{,}77 < 1$. Avec les remboursements de capital, il serait encore plus bas : c’est une borne supérieure.
+- Couverture des charges financières : \\140 / 220 \approx 0{,}64\\ : le REX ne couvre pas les intérêts.
+- DSCR simplifié (sans remboursements, non fournis) : \\170 / 220 \approx 0{,}77 \< 1\\. Avec les remboursements de capital, il serait encore plus bas : c’est une borne supérieure.
 - Propositions : garanties réelles sur l’atelier ou caution des dirigeants ; covenants sur le gearing et la couverture des intérêts ; information financière annuelle (idéalement trimestrielle).
 
 ## Citation

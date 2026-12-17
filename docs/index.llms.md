@@ -11,13 +11,3 @@
 Jun 23, 2026
 
 6 min
-
-[![](./assets/posts/overindebtedness.jpg)](posts/overindebtedness/index.llms.md)
-
-### [Map of Overindebtedness in France](posts/overindebtedness/index.llms.md)
-
-[Analyse de la corrélation entre conditions économiques départementales et surendettement](posts/overindebtedness/index.llms.md)
-
-May 18, 2026
-
-104 min

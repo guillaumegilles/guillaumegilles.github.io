@@ -71,7 +71,7 @@ Ce jeu de données est un support de cours, pas un devoir à rendre tel quel. Po
 
 > **CAUTION:**
 >
-> Chaque écriture d’élimination de consolidation débite et crédite le **même montant** : l’élimination des titres (crédit) est compensée par le débit des capitaux propres de la filiale, de l’écart d’acquisition et des intérêts minoritaires ; l’élimination d’un prêt intragroupe touche une créance à l’actif et une dette au passif du même montant. Comme le bilan agrégé vérifie $A = D + K$, et que chaque écriture conserve cette égalité, le bilan consolidé s’équilibre toujours. Un bilan consolidé qui ne s’équilibre pas révèle une écriture unilatérale (par exemple une dette non comptabilisée par l’une des sociétés du groupe).
+> Chaque écriture d’élimination de consolidation débite et crédite le **même montant** : l’élimination des titres (crédit) est compensée par le débit des capitaux propres de la filiale, de l’écart d’acquisition et des intérêts minoritaires ; l’élimination d’un prêt intragroupe touche une créance à l’actif et une dette au passif du même montant. Comme le bilan agrégé vérifie \\A = D + K\\, et que chaque écriture conserve cette égalité, le bilan consolidé s’équilibre toujours. Un bilan consolidé qui ne s’équilibre pas révèle une écriture unilatérale (par exemple une dette non comptabilisée par l’une des sociétés du groupe).
 
 ## Citation
 

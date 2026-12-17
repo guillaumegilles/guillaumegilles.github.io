@@ -38,9 +38,9 @@ Le RCAI capture donc différemment la même réalité économique selon le monta
 
 > **TIP:**
 >
-> Le taux d’imposition effectif est approximé à 25 % (taux de l’impôt sur les sociétés en France), d’où le coefficient $\frac{3}{4}$ :
+> Le taux d’imposition effectif est approximé à 25 % (taux de l’impôt sur les sociétés en France), d’où le coefficient \\\frac{3}{4}\\ :
 >
-> $$\text{RNR} \approx \text{RCAI} \times \left(1 - 25\%\right) = \text{RCAI} \times \frac{3}{4}$$
+> \\\text{RNR} \approx \text{RCAI} \times \left(1 - 25\\\right) = \text{RCAI} \times \frac{3}{4}\\
 
 ## 4 Analyse statique des performances
 
@@ -50,10 +50,10 @@ L’analyse statique consiste à photographier les marges à une date donnée et
 
 | Indicateur | Formule | Ce qu’il mesure |
 |----|----|----|
-| Taux de marge brute | $\frac{\text{Marge brute}}{\text{CA}}$ | Efficacité de la production / politique d’achat |
-| Taux d’EBE (EBITDA) | $\frac{\text{EBE}}{\text{CA}}$ | Performance opérationnelle avant investissement |
-| Taux d’EBIT | $\frac{\text{Résultat d'exploitation}}{\text{CA}}$ | Performance après amortissements |
-| Taux de RNR | $\frac{\text{RNR}}{\text{CA}}$ | Rentabilité nette récurrente |
+| Taux de marge brute | \\\frac{\text{Marge brute}}{\text{CA}}\\ | Efficacité de la production / politique d’achat |
+| Taux d’EBE (EBITDA) | \\\frac{\text{EBE}}{\text{CA}}\\ | Performance opérationnelle avant investissement |
+| Taux d’EBIT | \\\frac{\text{Résultat d'exploitation}}{\text{CA}}\\ | Performance après amortissements |
+| Taux de RNR | \\\frac{\text{RNR}}{\text{CA}}\\ | Rentabilité nette récurrente |
 
 ### 4.2 Décomposition du résultat (exemple schématique)
 
@@ -87,7 +87,7 @@ L’analyse dynamique examine l’évolution des performances dans le temps et e
 
 La croissance affichée peut résulter de trois effets distincts qu’il convient de distinguer :
 
-$$\Delta \text{CA} = \underbrace{\Delta \text{CA}_{\text{organique}}}_{\text{croissance interne}} + \underbrace{\Delta \text{CA}_{\text{périmètre}}}_{\text{acquisitions / cessions}} + \underbrace{\Delta \text{CA}_{\text{change}}}_{\text{effets devises}}$$
+\\\Delta \text{CA} = \underbrace{\Delta \text{CA}\_{\text{organique}}}\_{\text{croissance interne}} + \underbrace{\Delta \text{CA}\_{\text{périmètre}}}\_{\text{acquisitions / cessions}} + \underbrace{\Delta \text{CA}\_{\text{change}}}\_{\text{effets devises}}\\
 
 - **Croissance organique** : reflet de la dynamique commerciale réelle, à privilégier dans l’analyse.
 - **Variation de périmètre** : impact des acquisitions ou cessions réalisées dans l’année — à examiner séparément car non récurrent.
@@ -99,7 +99,7 @@ Seule la croissance organique reflète la performance commerciale intrinsèque d
 
 Le point mort (seuil de rentabilité) est le niveau de chiffre d’affaires à partir duquel le groupe couvre l’ensemble de ses charges fixes :
 
-$$\text{Point mort} = \frac{\text{Charges fixes}}{\text{Taux de marge sur coûts variables}}$$
+\\\text{Point mort} = \frac{\text{Charges fixes}}{\text{Taux de marge sur coûts variables}}\\
 
 Un groupe dont le point mort représente 80 % du CA est très sensible aux retournements conjoncturels. À l’inverse, un groupe avec un point mort à 50 % dispose d’une marge de sécurité confortable.
 
@@ -109,11 +109,11 @@ Un groupe dont le point mort représente 80 % du CA est très sensible aux retou
 
 La capacité d’autofinancement récurrente mesure les flux de trésorerie générés par l’activité opérationnelle courante, indépendamment des éléments exceptionnels :
 
-$$\text{CAF}_r = \text{RNR} + \text{Dotations nettes aux amortissements et provisions}$$
+\\\text{CAF}\_r = \text{RNR} + \text{Dotations nettes aux amortissements et provisions}\\
 
 Soit en développant :
 
-$$\text{CAF}_r = \text{RCAI} \times \frac{3}{4} + \text{Dotations nettes}$$
+\\\text{CAF}\_r = \text{RCAI} \times \frac{3}{4} + \text{Dotations nettes}\\
 
 Les dotations aux amortissements sont des charges **non décaissées** : elles diminuent le résultat mais ne sortent pas de trésorerie. La CAF_(r) reconstitue donc le flux réel disponible pour rembourser les dettes, investir ou distribuer des dividendes.
 
@@ -121,25 +121,25 @@ Les dotations aux amortissements sont des charges **non décaissées** : elles d
 
 Le ratio d’endettement rapporté à la CAF_(r) indique combien d’années il faudrait au groupe pour rembourser sa dette nette en conservant son rythme d’autofinancement :
 
-$$\text{Capacité de remboursement} = \frac{\text{Endettement financier net}}{\text{CAF}_r}$$
+\\\text{Capacité de remboursement} = \frac{\text{Endettement financier net}}{\text{CAF}\_r}\\
 
 **Seuils de référence :**
 
-- $< 2$ ans : endettement très maîtrisé
-- $2$ à $3$ ans : situation saine
-- $3$ à $4$ ans : vigilance recommandée
-- $> 4$ ans : risque financier élevé ; au-delà de 5 ans, la situation peut devenir critique
+- \\\< 2\\ ans : endettement très maîtrisé
+- \\2\\ à \\3\\ ans : situation saine
+- \\3\\ à \\4\\ ans : vigilance recommandée
+- \\\> 4\\ ans : risque financier élevé ; au-delà de 5 ans, la situation peut devenir critique
 
 ## 7 Tableau de synthèse des indicateurs clés
 
 | Indicateur | Formule | Interprétation |
 |----|----|----|
-| Taux de marge brute | $\frac{\text{Marge brute}}{\text{CA}}$ | Efficacité commerciale et politique d’achat |
-| Taux d’EBE (EBITDA) | $\frac{\text{EBE}}{\text{CA}}$ | Performance opérationnelle avant investissement |
-| Taux d’EBIT | $\frac{\text{EBIT}}{\text{CA}}$ | Performance après amortissements |
-| RNR | $\text{RCAI} \times \frac{3}{4}$ | Résultat net récurrent, indépendant du financement |
-| CAF_(r) | $\text{RNR} + \text{dotations nettes}$ | Flux d’autofinancement récurrent |
-| Capacité de remboursement | $\frac{\text{Dette nette}}{\text{CAF}_r}$ | $< 3$ ans = situation saine |
+| Taux de marge brute | \\\frac{\text{Marge brute}}{\text{CA}}\\ | Efficacité commerciale et politique d’achat |
+| Taux d’EBE (EBITDA) | \\\frac{\text{EBE}}{\text{CA}}\\ | Performance opérationnelle avant investissement |
+| Taux d’EBIT | \\\frac{\text{EBIT}}{\text{CA}}\\ | Performance après amortissements |
+| RNR | \\\text{RCAI} \times \frac{3}{4}\\ | Résultat net récurrent, indépendant du financement |
+| CAF_(r) | \\\text{RNR} + \text{dotations nettes}\\ | Flux d’autofinancement récurrent |
+| Capacité de remboursement | \\\frac{\text{Dette nette}}{\text{CAF}\_r}\\ | \\\< 3\\ ans = situation saine |
 
 ## Citation
 

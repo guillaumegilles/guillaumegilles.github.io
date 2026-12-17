@@ -27,11 +27,11 @@ L’analyse se déroule en **4 phases** : statique, dynamique, prospective, puis
 | FRNG | Capitaux permanents – Actifs immobilisés | \< 0 : déséquilibre structurel |
 | FRNG / BFR | — | \< 1 : le FRNG ne couvre pas le BFR |
 | Trésorerie nette / Fonds propres | — | Ratio négatif et dégradé |
-| Variation trésorerie nette / Fonds propres | $\Delta$ Trésorerie / Fonds propres | Tendance négative sur plusieurs exercices |
+| Variation trésorerie nette / Fonds propres | \\\Delta\\ Trésorerie / Fonds propres | Tendance négative sur plusieurs exercices |
 
 > **TIP:**
 >
-> $$\text{Trésorerie nette} = \text{FRNG} - \text{BFR}$$
+> \\\text{Trésorerie nette} = \text{FRNG} - \text{BFR}\\
 >
 > - Un **FRNG positif** signifie que les ressources longues financent les emplois longs : l’équilibre structurel est respecté.
 > - Si le **BFR dépasse le FRNG**, la trésorerie nette devient négative, signalant une tension de liquidité potentielle.
@@ -44,7 +44,7 @@ L’analyse se déroule en **4 phases** : statique, dynamique, prospective, puis
 
 ### 4.1 Indicateur principal
 
-$$\frac{\text{FTA}}{\text{Chiffre d'affaires}}$$
+\\\frac{\text{FTA}}{\text{Chiffre d'affaires}}\\
 
 Ce ratio permet d’anticiper une éventuelle dégradation de la liquidité et de diagnostiquer son origine.
 
@@ -52,11 +52,11 @@ Ce ratio permet d’anticiper une éventuelle dégradation de la liquidité et d
 >
 > Le FTA correspond au **flux de trésorerie opérationnel** (*operating cash flow*).
 >
-> $$\text{FTA} = \text{RNR} + \text{Dotations aux amortissements} - \Delta\text{BFR}$$
+> \\\text{FTA} = \text{RNR} + \text{Dotations aux amortissements} - \Delta\text{BFR}\\
 >
 > - **RNR** : Résultat Net Récurrent
 > - **Dotations** : charges non décaissées réintégrées
-> - $\Delta$BFR : variation du besoin en fonds de roulement (positive = emploi de trésorerie)
+> - **\\\Delta\\BFR** : variation du besoin en fonds de roulement (positive = emploi de trésorerie)
 
 ### 4.2 Axes d’analyse
 
@@ -74,7 +74,7 @@ Un FTA / CA structurellement faible ou en dégradation est un signal précoce de
 
 ### 5.1 Indicateur principal — FTD
 
-$$\text{FTD} = \text{FTA} - \text{Investissements de maintien} - \text{Dividendes}$$
+\\\text{FTD} = \text{FTA} - \text{Investissements de maintien} - \text{Dividendes}\\
 
 Le **Flux de Trésorerie Disponible (FTD)** mesure la capacité de désendettement après maintien de l’outil productif et rémunération des actionnaires.
 
@@ -82,9 +82,9 @@ Le **Flux de Trésorerie Disponible (FTD)** mesure la capacité de désendetteme
 
 Checks de solvabilité à 24 mois :
 
-**Horizon N+1** $$\text{Ressources}_{N+1} - \text{Échéances MLT}_{N+1} > 0$$
+**Horizon N+1** \\\text{Ressources}\_{N+1} - \text{Échéances MLT}\_{N+1} \> 0\\
 
-**Horizon N+2** $$\text{Ressources}_{N+2} - \text{Échéances MLT}_{N+2} > 0$$
+**Horizon N+2** \\\text{Ressources}\_{N+2} - \text{Échéances MLT}\_{N+2} \> 0\\
 
 Si l’un de ces checks est négatif, un **gap de liquidité** est identifié et doit être justifié par des sources de financement alternatives (refinancement, lignes de crédit confirmées, cessions d’actifs…).
 

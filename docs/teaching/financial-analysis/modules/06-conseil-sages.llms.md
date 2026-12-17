@@ -65,9 +65,9 @@ Votre mission : **produire une analyse comparative rigoureuse** et recommander a
 
 > **TIP:**
 >
-> $$\text{PER} = \frac{\text{Cours de l'action}}{\text{BPA}} = \frac{\text{Capitalisation boursière}}{\text{Résultat net}}$$
+> \\\text{PER} = \frac{\text{Cours de l'action}}{\text{BPA}} = \frac{\text{Capitalisation boursière}}{\text{Résultat net}}\\
 >
-> $$\text{Price/Book} = \frac{\text{Capitalisation boursière}}{\text{Capitaux propres comptables}}$$
+> \\\text{Price/Book} = \frac{\text{Capitalisation boursière}}{\text{Capitaux propres comptables}}\\
 >
 > Le PER indique combien d’années de bénéfices les investisseurs paient ; le Price/Book compare le prix de marché à la valeur comptable.
 >
@@ -85,9 +85,9 @@ Votre mission : **produire une analyse comparative rigoureuse** et recommander a
 
 > **TIP:**
 >
-> $$\text{Valeur d'Entreprise (EV)} = \text{Multiple sectoriel} \times \text{EBITDA}$$
+> \\\text{Valeur d'Entreprise (EV)} = \text{Multiple sectoriel} \times \text{EBITDA}\\
 >
-> $$\text{Valeur des Capitaux propres} = \text{EV} - \text{Dettes financières nettes}$$
+> \\\text{Valeur des Capitaux propres} = \text{EV} - \text{Dettes financières nettes}\\
 >
 > On applique à l’EBITDA de la cible le multiple payé pour des entreprises comparables, puis on retire la dette nette pour obtenir ce qui revient aux actionnaires.
 >
@@ -169,21 +169,21 @@ Avec un multiple sectoriel de 6x et un EBITDA de 2,0 M€ :
 >
 > **Pourquoi retirer la dette ?** L’EV est la valeur de l’*activité*, financée par les actionnaires **et** les prêteurs. Les actionnaires ne possèdent que ce qui reste une fois les prêteurs servis :
 >
-> $$\text{EV} = \text{Valeur des capitaux propres} + \text{Dette financière nette} + \text{Intérêts minoritaires} - \text{Actifs associés}$$
+> \\\text{EV} = \text{Valeur des capitaux propres} + \text{Dette financière nette} + \text{Intérêts minoritaires} - \text{Actifs associés}\\
 >
 > On isole la valeur des capitaux propres (part du groupe) :
 >
-> $$\text{Equity value} = \text{EV} - \text{Dette nette} - \text{Minoritaires} + \text{Associés}$$
+> \\\text{Equity value} = \text{EV} - \text{Dette nette} - \text{Minoritaires} + \text{Associés}\\
 >
 > En clair : on part de la valeur de l’activité, on enlève ce qui revient aux prêteurs et aux actionnaires minoritaires, et on ajoute les participations non consolidées dans l’EV.
 >
 > **Application pas à pas (BIOTECH SERVICES, M€) :**
 >
-> 1.  EBITDA = 2,0 et multiple sectoriel = 6x, donc $\text{EV} = 6 \times 2{,}0 = 12{,}0$.
-> 2.  Dette financière nette = 4,0, donc $12{,}0 - 4{,}0 = 8{,}0$.
+> 1.  EBITDA = 2,0 et multiple sectoriel = 6x, donc \\\text{EV} = 6 \times 2{,}0 = 12{,}0\\.
+> 2.  Dette financière nette = 4,0, donc \\12{,}0 - 4{,}0 = 8{,}0\\.
 > 3.  Aucun minoritaire ni associé n’apparaît dans le dossier : les deux ajustements valent 0 et l’Equity value est **8,0 M€**.
-> 4.  Variante pédagogique (hypothèses fictives : minoritaires 0,5 et associés 0,3) : $12{,}0 - 4{,}0 - 0{,}5 + 0{,}3 = 7{,}8$ M€.
-> 5.  Contrôle : $8{,}0 + 4{,}0 = 12{,}0$ = EV. Le pont est cohérent.
+> 4.  Variante pédagogique (hypothèses fictives : minoritaires 0,5 et associés 0,3) : \\12{,}0 - 4{,}0 - 0{,}5 + 0{,}3 = 7{,}8\\ M€.
+> 5.  Contrôle : \\8{,}0 + 4{,}0 = 12{,}0\\ = EV. Le pont est cohérent.
 
 ------------------------------------------------------------------------
 

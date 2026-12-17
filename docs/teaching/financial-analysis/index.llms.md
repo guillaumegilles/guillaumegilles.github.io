@@ -217,8 +217,7 @@ La note finale sur 20 combine les XP (40 %) et l’examen (60 %).
 
 > **TIP:**
 >
-> $$\text{note} = 0{,}4 \times \left(\frac{\text{XP}}{1500} \times 20\right)
-> + 0{,}6 \times \text{examen sur 20}$$
+> \\ \text{note} = 0{,}4 \times \left(\frac{\text{XP}}{1500} \times 20\right) + 0{,}6 \times \text{examen sur 20} \\
 
 Cette formule transforme les XP en une note sur 20, puis la pondère avec la note d’examen : l’engagement pendant les trois journées compte pour deux cinquièmes de la note.
 
@@ -228,8 +227,8 @@ Cette formule transforme les XP en une note sur 20, puis la pondère avec la not
 
 Une étudiante obtient 900 XP et 12/20 à l’examen.
 
-1.  Note XP : $900 / 1500 \times 20 = 12$.
-2.  Note finale : $0{,}4 \times 12 + 0{,}6 \times 12 = 4{,}8 + 7{,}2 = 12{,}0$.
+1.  Note XP : \\900 / 1500 \times 20 = 12\\.
+2.  Note finale : \\0{,}4 \times 12 + 0{,}6 \times 12 = 4{,}8 + 7{,}2 = 12{,}0\\.
 3.  Niveau : 900 XP est supérieur à 800, donc **Stratège Financier**.
 
 ## 2.8 Usage de l’IA générative et variantes de données

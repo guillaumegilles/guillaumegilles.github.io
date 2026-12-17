@@ -57,8 +57,8 @@ Several textbook formulas differ slightly; this course always uses the following
 
 | Question | Convention | Excel |
 |----|----|----|
-| Quartiles and percentiles | Position $(n+1)\times p$ with interpolation | `QUARTILE.EXC`, `PERCENTILE.EXC` |
-| Variance and standard deviation | Sample formulas ($n-1$) by default | `VAR.S`, `STDEV.S` |
+| Quartiles and percentiles | Position \\(n+1)\times p\\ with interpolation | `QUARTILE.EXC`, `PERCENTILE.EXC` |
+| Variance and standard deviation | Sample formulas (\\n-1\\) by default | `VAR.S`, `STDEV.S` |
 | Skewness | Adjusted Fisher–Pearson coefficient | `SKEW` |
 | Kurtosis | Conceptual only: no formula | — |
 | Excel function names | English locale; French names on the [functions page](modules/excel-functions.qmd) | — |

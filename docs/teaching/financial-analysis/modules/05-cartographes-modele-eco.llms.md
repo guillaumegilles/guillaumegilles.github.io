@@ -120,20 +120,19 @@ L’analyse stratégique moderne intègre obligatoirement la dimension **RSE (Re
 >
 > Le Canvas décrit *qualitativement* les coûts ; la marge EBIT les traduit en pourcentage du chiffre d’affaires (CA). On part du compte de résultat :
 >
-> $$\text{EBIT} = \text{CA} - \text{Coûts directs} - \text{Coûts opérationnels}$$
+> \\\text{EBIT} = \text{CA} - \text{Coûts directs} - \text{Coûts opérationnels}\\
 >
-> **Étape 1.** Définir la marge brute (bloc « Proposition de valeur » : le pouvoir de fixation des prix) : $\text{Marge brute \%} = \dfrac{\text{CA} - \text{Coûts directs}}{\text{CA}}$.
+> **Étape 1.** Définir la marge brute (bloc « Proposition de valeur » : le pouvoir de fixation des prix) : \\\text{Marge brute \\} = \dfrac{\text{CA} - \text{Coûts directs}}{\text{CA}}\\.
 >
-> **Étape 2.** Définir le poids des coûts opérationnels (R&D, marketing, SG&A : blocs « Activités clés », « Canaux », « Ressources clés ») : $\text{Coûts op. \%} = \dfrac{\text{Coûts opérationnels}}{\text{CA}}$.
+> **Étape 2.** Définir le poids des coûts opérationnels (R&D, marketing, SG&A : blocs « Activités clés », « Canaux », « Ressources clés ») : \\\text{Coûts op. \\} = \dfrac{\text{Coûts opérationnels}}{\text{CA}}\\.
 >
 > **Étape 3.** Diviser l’équation de l’EBIT par le CA :
 >
-> $$\frac{\text{EBIT}}{\text{CA}} = \frac{\text{CA} - \text{Coûts directs}}{\text{CA}}
-> - \frac{\text{Coûts opérationnels}}{\text{CA}}$$
+> \\\frac{\text{EBIT}}{\text{CA}} = \frac{\text{CA} - \text{Coûts directs}}{\text{CA}} - \frac{\text{Coûts opérationnels}}{\text{CA}}\\
 >
 > **Étape 4.** Conclure :
 >
-> $$\text{Marge EBIT \%} = \text{Marge brute \%} - \text{Coûts op. \%}$$
+> \\\text{Marge EBIT \\} = \text{Marge brute \\} - \text{Coûts op. \\}\\
 >
 > **Exemple numérique** (ordres de grandeur inspirés de Schneider Electric, illustratifs) : CA = 100, coûts directs = 60, coûts opérationnels = 24.
 >

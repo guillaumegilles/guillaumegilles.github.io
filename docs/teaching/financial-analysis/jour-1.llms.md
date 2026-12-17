@@ -161,7 +161,7 @@ Source : ANC, règlement n° 2014-03 relatif au Plan comptable général (PCG), 
 
 Pour mesurer l’**activité réelle** d’un exercice, il faut corriger les achats de la variation de stocks :
 
-$$\text{Consommation} = \text{Achats} + \text{Stock initial} - \text{Stock final}$$
+\\ \text{Consommation} = \text{Achats} + \text{Stock initial} - \text{Stock final} \\
 
 . . .
 
@@ -381,9 +381,7 @@ Deux façons de financer la même machine :
 
 On **réécrit** le crédit-bail comme s’il s’agissait d’un achat financé par emprunt :
 
-$$\text{Dotation} = \frac{\text{valeur à neuf} - \text{valeur résiduelle}}{\text{durée du contrat}}
-\qquad
-\text{Intérêts} = \text{redevance} - \text{dotation}$$
+\\ \text{Dotation} = \frac{\text{valeur à neuf} - \text{valeur résiduelle}}{\text{durée du contrat}} \qquad \text{Intérêts} = \text{redevance} - \text{dotation} \\
 
 ## 4.6 Exemple — crédit-bail, pas à pas
 
@@ -538,7 +536,7 @@ La CAF n’est **pas** un flux de trésorerie disponible : elle ignore la variat
 
 > **TIP:**
 >
-> $$\text{FTD} = \text{EBE} - \text{IS normatif} - \Delta\text{BFR} - \text{Investissements nets}$$
+> \\ \text{FTD} = \text{EBE} - \text{IS normatif} - \Delta\text{BFR} - \text{Investissements nets} \\
 
 Ce que mesure le FTD : l’argent réellement disponible après avoir financé l’activité et les investissements, avant remboursement des dettes et dividendes.
 
@@ -559,7 +557,7 @@ Certains supports désignent le free cash flow par « capacité d’autofinancem
 
 ## 5.6 Capacité de remboursement
 
-$$\text{Capacité de remboursement} = \frac{\text{Dettes financières nettes}}{\text{CAF}}$$
+\\ \text{Capacité de remboursement} = \frac{\text{Dettes financières nettes}}{\text{CAF}} \\
 
 . . .
 
@@ -787,7 +785,7 @@ Société Iris : matériel neuf **150 000**, durée **4 ans**, loyer annuel 38 0
 
 > **TIP:**
 >
-> $$\text{FRNG} = \text{Ressources stables} - \text{Emplois stables}$$
+> \\ \text{FRNG} = \text{Ressources stables} - \text{Emplois stables} \\
 
 Ce que mesure le FRNG : l’excédent de ressources durables qui reste, une fois les immobilisations financées, pour financer l’exploitation.
 
@@ -800,11 +798,11 @@ Ce que mesure le FRNG : l’excédent de ressources durables qui reste, une fois
 
 > **TIP:**
 >
-> $$\text{BFRE} = \text{Actif d'exploitation} - \text{Passif d'exploitation}$$
+> \\ \text{BFRE} = \text{Actif d'exploitation} - \text{Passif d'exploitation} \\
 >
-> $$\text{BFRHE} = \text{Actif hors exploitation} - \text{Passif hors exploitation}$$
+> \\ \text{BFRHE} = \text{Actif hors exploitation} - \text{Passif hors exploitation} \\
 >
-> $$\text{BFR} = \text{BFRE} + \text{BFRHE}$$
+> \\ \text{BFR} = \text{BFRE} + \text{BFRHE} \\
 
 Ce que mesure le BFR : le besoin de financement créé par le décalage entre encaissements clients et paiements fournisseurs, et par le volume des stocks.
 
@@ -816,7 +814,7 @@ Dans l’industrie le BFR est **positif** (stocks et délais clients longs) ; da
 
 > **TIP:**
 >
-> $$\text{TN} = \text{Trésorerie active} - \text{Trésorerie passive} = \text{FRNG} - \text{BFR}$$
+> \\ \text{TN} = \text{Trésorerie active} - \text{Trésorerie passive} = \text{FRNG} - \text{BFR} \\
 
 Ce que mesure la trésorerie nette : ce qu’il reste en caisse (ou ce qu’il manque) une fois l’exploitation financée par les ressources stables.
 
@@ -850,7 +848,7 @@ Atelier Delta (K€), valeurs brutes. CA HT : 1 600.
 
 ## 7.9 Le BFR en jours
 
-$$\text{BFR en jours de CA} = \frac{\text{BFR}}{\text{CA HT} / 365}$$
+\\ \text{BFR en jours de CA} = \frac{\text{BFR}}{\text{CA HT} / 365} \\
 
 Ce que mesure le BFR en jours : le nombre de jours de chiffre d’affaires immobilisés dans le cycle d’exploitation.
 
@@ -996,9 +994,7 @@ Durée : 45 min. Étapes 3 et 4. La dérivation de l’effet de levier est le mo
 
 > **TIP:**
 >
-> $$\text{ROCE} = \frac{\text{REX net d'IS}}{\text{Actif économique}}
-> \qquad
-> \text{ROE} = \frac{\text{Résultat net}}{\text{Capitaux propres}}$$
+> \\ \text{ROCE} = \frac{\text{REX net d'IS}}{\text{Actif économique}} \qquad \text{ROE} = \frac{\text{Résultat net}}{\text{Capitaux propres}} \\
 
 Ce que mesurent ces ratios : le ROCE, la rentabilité de **tous les capitaux investis** dans l’exploitation, quel que soit leur financement ; le ROE, la rentabilité des **seuls actionnaires**.
 
@@ -1075,7 +1071,7 @@ Toutes les droites se croisent en **ROCE = i = 4 %** ; au-dessus, plus D/CP est 
 
 ## 9.7 Décomposition DuPont
 
-$$\text{ROE} = \underbrace{\frac{\text{RN}}{\text{CA}}}_{\text{marge nette}} \times \underbrace{\frac{\text{CA}}{\text{Actif total}}}_{\text{rotation de l'actif}} \times \underbrace{\frac{\text{Actif total}}{\text{CP}}}_{\text{levier}}$$
+\\ \text{ROE} = \underbrace{\frac{\text{RN}}{\text{CA}}}\_{\text{marge nette}} \times \underbrace{\frac{\text{CA}}{\text{Actif total}}}\_{\text{rotation de l'actif}} \times \underbrace{\frac{\text{Actif total}}{\text{CP}}}\_{\text{levier}} \\
 
 . . .
 

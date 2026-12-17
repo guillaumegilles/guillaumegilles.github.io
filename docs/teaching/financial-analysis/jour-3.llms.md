@@ -61,7 +61,7 @@ Source : support de cours INSEEC, « L’analyse financière des comptes consoli
 
 > **TIP:**
 >
-> $$\text{FPNR} = \text{FP} - \text{écart d'acquisition élargi} - \text{IDA} - \text{écarts de conversion positifs}$$
+> \\\text{FPNR} = \text{FP} - \text{écart d'acquisition élargi} - \text{IDA} - \text{écarts de conversion positifs}\\
 
 Ce que mesure le FPNR : la valeur des fonds propres une fois retirés les actifs dont la valeur n’est pas assurée ; un FPNR très inférieur aux fonds propres publiés est un signal d’alerte.
 
@@ -239,7 +239,7 @@ Durée : 60 min · Corrigé : « Cas pratiques d’analyse financière corrigé.
 
 > **TIP:**
 >
-> $$\text{Taux d'endettement} = \frac{\text{endettement financier retraité}}{\text{fonds propres retraités}}$$
+> \\\text{Taux d'endettement} = \frac{\text{endettement financier retraité}}{\text{fonds propres retraités}}\\
 
 Ce que mesure le taux d’endettement : la part des ressources de financement fournie par les créanciers, après retraitements, par rapport aux fonds propres.
 
@@ -370,7 +370,7 @@ Durée : 45 min · Corrigé : « Cas pratiques d’analyse financière corrigé.
 
 > **TIP:**
 >
-> $$\text{CAFr} = \tfrac{3}{4}\times \text{RCAI} + \text{dotations nettes d'exploitation}$$
+> \\\text{CAFr} = \tfrac{3}{4}\times \text{RCAI} + \text{dotations nettes d'exploitation}\\
 
 Ce que mesure la CAFr : le flux de trésorerie que l’activité courante peut consacrer au remboursement de la dette, net d’impôt (taux de 25 %).
 
@@ -382,7 +382,7 @@ Source : support de cours INSEEC, diapositive 85, corrigée au taux d’IS de 25
 
 > **TIP:**
 >
-> $$\text{Capacité de remboursement} = \frac{\text{endettement financier retraité}}{\text{CAFr}}$$
+> \\\text{Capacité de remboursement} = \frac{\text{endettement financier retraité}}{\text{CAFr}}\\
 
 Ce que mesure la capacité de remboursement : le nombre d’années de CAFr nécessaires pour rembourser la dette retraitée.
 
@@ -433,7 +433,7 @@ Capacité **récurrente** du groupe à générer de la liquidité.
 
 > **TIP:**
 >
-> $$\frac{\text{FTA}}{\text{CA}}$$ où FTA = flux de trésorerie lié à l’activité.
+> \\\frac{\text{FTA}}{\text{CA}}\\ où FTA = flux de trésorerie lié à l’activité.
 
 Ce que mesure FTA/CA : la part du chiffre d’affaires qui se transforme en trésorerie d’exploitation.
 
@@ -443,7 +443,7 @@ Ce que mesure FTA/CA : la part du chiffre d’affaires qui se transforme en tré
 
 > **TIP:**
 >
-> $$\text{FTD} = \text{FTA} - \text{investissements de maintien} - \text{dividendes}$$
+> \\\text{FTD} = \text{FTA} - \text{investissements de maintien} - \text{dividendes}\\
 
 Ce que mesure le FTD : la trésorerie réellement disponible pour rembourser la dette.
 

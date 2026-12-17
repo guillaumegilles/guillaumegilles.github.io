@@ -184,9 +184,9 @@ Rédigez une synthèse diagnostique de **15 à 20 lignes** couvrant :
 
 Calculez pour N-1 et N :
 
-1.  Le **ROCE** (Return on Capital Employed) : $ROCE = \dfrac{EBIT}{Capitaux\,propres + Dettes\,financières\,LT}$
+1.  Le **ROCE** (Return on Capital Employed) : \\ROCE = \dfrac{EBIT}{Capitaux\\propres + Dettes\\financières\\LT}\\
 
-2.  Le **ROE** (Return on Equity) : $ROE = \dfrac{R\acute{e}sultat\,net}{Capitaux\,propres}$
+2.  Le **ROE** (Return on Equity) : \\ROE = \dfrac{R\acute{e}sultat\\net}{Capitaux\\propres}\\
 
 3.  Commentez l’évolution de ces deux indicateurs entre N-1 et N.
 
@@ -196,9 +196,9 @@ Calculez pour N-1 et N :
 
 2.  Décomposez le ROE en N à l’aide de la relation d’effet de levier après impôt :
 
-$$ROE = ROCE \times (1-t) + \left[ROCE \times (1-t) - r_d \times (1-t)\right] \times \frac{D}{CP}$$
+\\ROE = ROCE \times (1-t) + \left\[ROCE \times (1-t) - r_d \times (1-t)\right\] \times \frac{D}{CP}\\
 
-où $t = 25\,\%$, $r_d$ = coût apparent de la dette, $D$ = dettes financières LT, $CP$ = capitaux propres.
+où \\t = 25\\\\\\, \\r_d\\ = coût apparent de la dette, \\D\\ = dettes financières LT, \\CP\\ = capitaux propres.
 
 3.  L’effet de levier est-il **positif ou négatif** ? Que se passerait-il si le taux d’intérêt augmentait de 3 points ?
 
@@ -206,7 +206,7 @@ où $t = 25\,\%$, $r_d$ = coût apparent de la dette, $D$ = dettes financières 
 
 Décomposez le ROE de l’année N selon la formule DuPont :
 
-$$ROE = \underbrace{\frac{R\acute{e}sultat\,net}{CA}}_{\text{Marge nette}} \times \underbrace{\frac{CA}{Total\,actif}}_{\text{Rotation des actifs}} \times \underbrace{\frac{Total\,actif}{CP}}_{\text{Levier financier}}$$
+\\ROE = \underbrace{\frac{R\acute{e}sultat\\net}{CA}}\_{\text{Marge nette}} \times \underbrace{\frac{CA}{Total\\actif}}\_{\text{Rotation des actifs}} \times \underbrace{\frac{Total\\actif}{CP}}\_{\text{Levier financier}}\\
 
 Calculez chacun des trois facteurs et interprétez le résultat : quel est le principal moteur de la rentabilité financière de VERIDIAN SA ?
 
@@ -300,11 +300,11 @@ Construisez le compte de résultat prévisionnel de VERIDIAN SA pour N+1. Prése
 
 1.  Calculez le **BFR prévisionnel N+1** en appliquant les délais inchangés au CA et aux achats projetés.
 
-2.  Calculez la **variation de BFR** entre N et N+1 ($\Delta BFR = BFR_{N+1} - BFR_N$). Indiquez si cette variation représente une **entrée ou une sortie** de trésorerie.
+2.  Calculez la **variation de BFR** entre N et N+1 (\\\Delta BFR = BFR\_{N+1} - BFR_N\\). Indiquez si cette variation représente une **entrée ou une sortie** de trésorerie.
 
 3.  Calculez le **flux de trésorerie d’exploitation (FTE)** prévisionnel N+1 :
 
-$$FTE_{N+1} = R\acute{e}sultat\,net_{N+1} + Dotations_{N+1} - \Delta BFR$$
+\\FTE\_{N+1} = R\acute{e}sultat\\net\_{N+1} + Dotations\_{N+1} - \Delta BFR\\
 
 4.  Commentez la capacité de VERIDIAN à autofinancer son développement prévu.
 
@@ -324,7 +324,7 @@ $$FTE_{N+1} = R\acute{e}sultat\,net_{N+1} + Dotations_{N+1} - \Delta BFR$$
 
 1.  Appliquez la prime de risque ESG au WACC de base. Quel est le **WACC ajusté** pour VERIDIAN SA ?
 
-2.  En modélisant la valeur d’entreprise comme une rente perpétuelle ($VE = FCF / WACC$), calculez l’**impact en valeur absolue** de la prime ESG sur la valeur de VERIDIAN SA. Commentez.
+2.  En modélisant la valeur d’entreprise comme une rente perpétuelle (\\VE = FCF / WACC\\), calculez l’**impact en valeur absolue** de la prime ESG sur la valeur de VERIDIAN SA. Commentez.
 
 ------------------------------------------------------------------------
 
@@ -353,7 +353,7 @@ BibTeX citation:
 @online{gilles2026,
   author = {Gilles, Guillaume},
   title = {Examen {Final} — {Analyse} {Financière} Et {Stratégique}},
-  date = {2026-12-13},
+  date = {2026-12-17},
   url = {https://ggilles.dev/teaching/financial-analysis/exercices/examen-final.html},
   langid = {en}
 }
@@ -361,4 +361,4 @@ BibTeX citation:
 
 For attribution, please cite this work as:
 
-Gilles, Guillaume. 2026. “Examen Final — Analyse Financière Et Stratégique.” December 13. <https://ggilles.dev/teaching/financial-analysis/exercices/examen-final.html>.
+Gilles, Guillaume. 2026. “Examen Final — Analyse Financière Et Stratégique.” December 17. <https://ggilles.dev/teaching/financial-analysis/exercices/examen-final.html>.

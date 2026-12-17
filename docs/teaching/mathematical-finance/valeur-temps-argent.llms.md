@@ -27,7 +27,7 @@ Toute la finance repose sur une idée simple mais fondamentale : **un euro aujou
 
 > **IMPORTANT:**
 >
-> Un placement est à **intérêts simples** lorsque les intérêts de chaque période sont calculés sur le seul capital initial $C_0$. Il est à **intérêts composés** lorsque les intérêts de chaque période sont ajoutés au capital et portent eux-mêmes intérêt aux périodes suivantes (capital courant $C_{t-1}$).
+> Un placement est à **intérêts simples** lorsque les intérêts de chaque période sont calculés sur le seul capital initial \\C_0\\. Il est à **intérêts composés** lorsque les intérêts de chaque période sont ajoutés au capital et portent eux-mêmes intérêt aux périodes suivantes (capital courant \\C\_{t-1}\\).
 
 Léa vient de recevoir une prime de **10 000 €** dont elle n’aura pas besoin avant **10 ans**. Sa banque lui propose deux placements au même taux de **3 % par an**. Le livret « Simple » verse chaque année 3 % de la somme de départ, soit 300 €, que Léa garde de côté sans les replacer. Le compte à terme « Cumul » ajoute chaque année les intérêts au capital, si bien que l’année suivante les 3 % portent sur un montant plus élevé. Le conseiller assure que « c’est le même taux, donc à peu près le même résultat ».
 
@@ -57,8 +57,8 @@ Suivons les deux placements année par année. Avec le livret « Simple », Léa
 
 Au bout de 10 ans, le compte « Cumul » lui rapporte **13 439 €** contre **13 000 €** pour le livret « Simple », soit **439 €** de plus. Le conseiller se trompe : même taux ne veut pas dire même résultat. Léa a intérêt à choisir « Cumul », et l’écart se creuse d’année en année.
 
-- La colonne « Simple » augmente toujours du **même montant** (+300 €) : on part de 10 000 € et on ajoute $t$ fois 300 €, soit $10\,000 \times (1 + t \times 0{,}03)$.
-- La colonne « Cumul » est multipliée chaque année par le **même facteur** (× 1,03) : après $t$ années, on a multiplié $t$ fois par 1,03, soit $10\,000 \times 1{,}03^t$.
+- La colonne « Simple » augmente toujours du **même montant** (+300 €) : on part de 10 000 € et on ajoute \\t\\ fois 300 €, soit \\10\\000 \times (1 + t \times 0{,}03)\\.
+- La colonne « Cumul » est multipliée chaque année par le **même facteur** (× 1,03) : après \\t\\ années, on a multiplié \\t\\ fois par 1,03, soit \\10\\000 \times 1{,}03^t\\.
 - L’écart grandit de plus en plus vite : chaque année, les intérêts déjà gagnés **produisent à leur tour des intérêts**.
 
 #### Visualisation des intérêts « simples » et « cumulés »
@@ -98,73 +98,73 @@ Plot.plot({
 
 ### 2.2 Intérêts simples
 
-En intérêts simples, les intérêts sont calculés **uniquement sur le capital initial**, à chaque période, sans jamais être réinvestis. Si vous placez 10 000 € à 3 % par an, vous touchez 300 € chaque année et ce sera toujours 300 € dix ans plus tard, quelle que soit la durée. La formule est linéaire : $C_n = C_0(1 + ni)$. Ce régime est intuitif mais peu réaliste sur le long terme : il revient à garder les intérêts « de côté » sans qu’ils ne travaillent eux-mêmes, ce qui sous-estime le véritable rendement d’un placement.
+En intérêts simples, les intérêts sont calculés **uniquement sur le capital initial**, à chaque période, sans jamais être réinvestis. Si vous placez 10 000 € à 3 % par an, vous touchez 300 € chaque année et ce sera toujours 300 € dix ans plus tard, quelle que soit la durée. La formule est linéaire : \\C_n = C_0(1 + ni)\\. Ce régime est intuitif mais peu réaliste sur le long terme : il revient à garder les intérêts « de côté » sans qu’ils ne travaillent eux-mêmes, ce qui sous-estime le véritable rendement d’un placement.
 
 Prenons quelques valeurs abstraites :
 
-- $C_0$ : le capital initial ;
-- $n$ : le nombre de périodes ;
-- $i$ : le taux d’intérêt.
+- \\C_0\\ : le capital initial ;
+- \\n\\ : le nombre de périodes ;
+- \\i\\ : le taux d’intérêt.
 
 #### À la fin de la période 1
 
-les intérêts valent $C_0 \cdot i$, on les ajoute au capital :
+les intérêts valent \\C_0 \cdot i\\, on les ajoute au capital :
 
-$$C_1 = C_0 + C_0 \cdot i$$ $$C_1 = C_0(1 + i)$$
+\\C_1 = C_0 + C_0 \cdot i\\ \\C_1 = C_0(1 + i)\\
 
 #### À la fin de la période 2
 
-les intérêts sont à nouveau calculés sur le seul capital initial, donc toujours $C_0 \cdot i$ :
+les intérêts sont à nouveau calculés sur le seul capital initial, donc toujours \\C_0 \cdot i\\ :
 
-$$C_2 = C_1 + C_0 \cdot i$$ $$C_2 = C_0(1 + i) + C_0 \cdot i$$ $$C_2 = C_0(1 + 2i)$$
+\\C_2 = C_1 + C_0 \cdot i\\ \\C_2 = C_0(1 + i) + C_0 \cdot i\\ \\C_2 = C_0(1 + 2i)\\
 
-#### À la fin de la période $n$
+#### À la fin de la période \\n\\
 
-**Le point clé :** en intérêts simples, on ajoute **toujours le même montant** $C_0 \cdot i$ à chaque période, car la base de calcul reste le capital initial $C_0$ (et non le capital courant $C_{t-1}$ comme en intérêts composés).
+**Le point clé :** en intérêts simples, on ajoute **toujours le même montant** \\C_0 \cdot i\\ à chaque période, car la base de calcul reste le capital initial \\C_0\\ (et non le capital courant \\C\_{t-1}\\ comme en intérêts composés).
 
-$$C_n = C_0 + \underbrace{C_0 \cdot i + C_0 \cdot i + \cdots + C_0 \cdot i}_{n \text{ fois}}$$ $$C_n = C_0 + n \cdot C_0 \cdot i$$ $$\boxed{C_n = C_0(1 + ni)}$$
+\\C_n = C_0 + \underbrace{C_0 \cdot i + C_0 \cdot i + \cdots + C_0 \cdot i}\_{n \text{ fois}}\\ \\C_n = C_0 + n \cdot C_0 \cdot i\\ \\\boxed{C_n = C_0(1 + ni)}\\
 
 #### Total des intérêts simple générés
 
 On peut déterminer rapidement ce que le placement rapporte, au-delà du capital. avec quelques valeurs abstraites :
 
-- $I$ : le total des intérêts perçus, de même montant à chaque période ;
-- $C_0$ : la somme placée au départ, seule base de calcul des intérêts ;
-- $n$ : le nombre de périodes pendant lesquelles l’argent reste placé ;
-- $i$ : le taux d’intérêt par période, exprimé en décimal (0,03 pour 3 %).
+- \\I\\ : le total des intérêts perçus, de même montant à chaque période ;
+- \\C_0\\ : la somme placée au départ, seule base de calcul des intérêts ;
+- \\n\\ : le nombre de périodes pendant lesquelles l’argent reste placé ;
+- \\i\\ : le taux d’intérêt par période, exprimé en décimal (0,03 pour 3 %).
 
-$$I = C_n - C_0$$ $$I = C_0(1 + ni) - C_0$$ $$\boxed{I = C_0 \, n \, i}$$
+\\I = C_n - C_0\\ \\I = C_0(1 + ni) - C_0\\ \\\boxed{I = C_0 \\ n \\ i}\\
 
 ### 2.3 Intérêts composés
 
-Les intérêts composés changent la donne : à chaque période, les intérêts sont **ajoutés au capital** et produisent eux-mêmes des intérêts pour les périodes suivantes. C’est l’effet « boule de neige » ou « intérêts sur intérêts ». La formule devient exponentielle : $C_n = C_0(1+i)^n$. Avec 10 000 € à 3 % sur 10 ans, on obtient 13 439 € en composé contre 13 000 € en simple. Cet écart peut sembler modeste, mais il s’amplifie considérablement avec la durée et le taux : c’est pourquoi commencer à épargner tôt est si puissant.
+Les intérêts composés changent la donne : à chaque période, les intérêts sont **ajoutés au capital** et produisent eux-mêmes des intérêts pour les périodes suivantes. C’est l’effet « boule de neige » ou « intérêts sur intérêts ». La formule devient exponentielle : \\C_n = C_0(1+i)^n\\. Avec 10 000 € à 3 % sur 10 ans, on obtient 13 439 € en composé contre 13 000 € en simple. Cet écart peut sembler modeste, mais il s’amplifie considérablement avec la durée et le taux : c’est pourquoi commencer à épargner tôt est si puissant.
 
 #### À la fin de la période 1
 
-$$C_1 = C_0 + C_0 \cdot i$$ $$C_1 = C_0(1+i)$$
+\\C_1 = C_0 + C_0 \cdot i\\ \\C_1 = C_0(1+i)\\
 
 #### À la fin de la période 2
 
-$$C_2 = C_1(1+i)$$ $$C_2 = C_0(1+i) \cdot (1+i)$$ $$C_2 = C_0(1+i)^2$$
+\\C_2 = C_1(1+i)\\ \\C_2 = C_0(1+i) \cdot (1+i)\\ \\C_2 = C_0(1+i)^2\\
 
-#### À la fin de la période $n$
+#### À la fin de la période \\n\\
 
-La clé est que la base de calcul des intérêts est le *capital courant* $C_{t-1}$ etnon le capital initial, d’où l’exposant $n$.
+La clé est que la base de calcul des intérêts est le *capital courant* \\C\_{t-1}\\ etnon le capital initial, d’où l’exposant \\n\\.
 
-$$C_n = C_0 \underbrace{(1+i) \cdot (1+i) \cdot \dots \cdot (1+i)}_{\text{$n$ fois}}$$ $$\boxed{C_n = C_0(1+i)^n}$$
+\\C_n = C_0 \underbrace{(1+i) \cdot (1+i) \cdot \dots \cdot (1+i)}\_{\text{\$n\$ fois}}\\ \\\boxed{C_n = C_0(1+i)^n}\\
 
 #### Total des intérêts composés générés
 
 À chaque période, les intérêts s’ajoutent au capital et produisent eux-mêmes des intérêts lors des périodes suivantes. C’est l’effet des **intérêts composés** (ou « intérêts sur intérêts »).
 
-**Intérêts produits :** $I = C_0\left[(1+i)^n - 1\right]$
+**Intérêts produits :** \\I = C_0\left\[(1+i)^n - 1\right\]\\
 
 > **WARNING:**
 >
-> Pour une même durée $n$ et un même taux $i$ :
+> Pour une même durée \\n\\ et un même taux \\i\\ :
 >
-> - **Pour** $n < 1$ (fraction d’année) : les intérêts simples donnent un montant *supérieur* aux intérêts composés.
-> - **Pour** $n > 1$ : les intérêts composés donnent toujours un montant *supérieur*.
+> - **Pour \\n \< 1\\** (fraction d’année) : les intérêts simples donnent un montant *supérieur* aux intérêts composés.
+> - **Pour \\n \> 1\\** : les intérêts composés donnent toujours un montant *supérieur*.
 > - L’écart s’amplifie avec le taux et la durée.
 
 ### 2.4 Exemple résolu
@@ -173,11 +173,11 @@ $$C_n = C_0 \underbrace{(1+i) \cdot (1+i) \cdot \dots \cdot (1+i)}_{\text{$n$ fo
 
 **Intérêts simples :**
 
-$$C_5 = 20\,000 \times (1 + 5 \times 0{,}04) = 20\,000 \times 1{,}20 = 24\,000 \text{ €}$$
+\\C_5 = 20\\000 \times (1 + 5 \times 0{,}04) = 20\\000 \times 1{,}20 = 24\\000 \text{ €}\\
 
 **Intérêts composés :**
 
-$$C_5 = 20\,000 \times (1{,}04)^5 = 20\,000 \times 1{,}21665 \approx 24\,333 \text{ €}$$
+\\C_5 = 20\\000 \times (1{,}04)^5 = 20\\000 \times 1{,}21665 \approx 24\\333 \text{ €}\\
 
 L’écart (333 €) représente les intérêts générés par les intérêts capitalisés.
 
@@ -199,8 +199,8 @@ L’écart (333 €) représente les intérêts générés par les intérêts ca
 >
 > Avant d’appliquer une formule, vérifiez systématiquement :
 >
-> 1.  Le **taux exprimé** ($i$ en décimal, pas en pourcentage : $0{,}04$ et non $4$)
-> 2.  La **durée** $n$ (en nombre de *périodes*, pas nécessairement en années)
+> 1.  Le **taux exprimé** (\\i\\ en décimal, pas en pourcentage : \\0{,}04\\ et non \\4\\)
+> 2.  La **durée** \\n\\ (en nombre de *périodes*, pas nécessairement en années)
 > 3.  La **périodicité de calcul** (mensuelle, trimestrielle, annuelle…)
 > 4.  La **fréquence de capitalisation** (combien de fois par an les intérêts sont-ils capitalisés ?)
 
@@ -216,7 +216,7 @@ L’écart (333 €) représente les intérêts générés par les intérêts ca
 
 Si la capitalisation répond à « combien vaut un capital *dans le futur* ? », l’actualisation répond à « combien vaut un capital futur *aujourd’hui* ? »
 
-La **capitalisation** est donc l’opération qui projette un capital vers l’avenir : on multiplie le capital par $(1+i)$ autant de fois qu’il y a de périodes. C’est le mouvement naturel de l’épargne — chaque euro placé aujourd’hui grossit avec le temps — et le cœur de la constitution d’un capital, que ce soit pour un projet immobilier ou pour la retraite.
+La **capitalisation** est donc l’opération qui projette un capital vers l’avenir : on multiplie le capital par \\(1+i)\\ autant de fois qu’il y a de périodes. C’est le mouvement naturel de l’épargne — chaque euro placé aujourd’hui grossit avec le temps — et le cœur de la constitution d’un capital, que ce soit pour un projet immobilier ou pour la retraite.
 
 ### 3.2 Exploration numérique
 
@@ -226,13 +226,13 @@ Les deux montants ne sont pas disponibles à la même date : pour les comparer, 
 
 **Façon 1 — Avancer dans le temps (dans un an).** Si vous acceptez 1 000 € aujourd’hui et les placez à 5 % :
 
-$$1\,000 \times 1{,}05 = 1\,050 \text{ € dans un an}$$
+\\1\\000 \times 1{,}05 = 1\\050 \text{ € dans un an}\\
 
 1 050 € \< 1 100 € : attendre le paiement du client rapporte 50 € de plus.
 
 **Façon 2 — Reculer dans le temps (aujourd’hui).** Quelle somme faudrait-il placer aujourd’hui à 5 % pour obtenir 1 100 € dans un an ? On fait le chemin inverse, en divisant au lieu de multiplier :
 
-$$1\,100 \div 1{,}05 \approx 1\,047{,}62 \text{ € aujourd'hui}$$
+\\1\\100 \div 1{,}05 \approx 1\\047{,}62 \text{ € aujourd'hui}\\
 
 1 047,62 € \> 1 000 € : la promesse de 1 100 € vaut davantage, aujourd’hui, que les 1 000 € proposés.
 
@@ -246,8 +246,8 @@ $$1\,100 \div 1{,}05 \approx 1\,047{,}62 \text{ € aujourd'hui}$$
 > **TIP:**
 >
 > - Avancer d’un an, c’est **multiplier** par 1,05 ; reculer d’un an, c’est **diviser** par 1,05 : l’actualisation est l’opération inverse de la capitalisation.
-> - Si les 1 100 € étaient versés dans **deux** ans, il faudrait reculer deux fois : $1\,100 \div 1{,}05 \div 1{,}05 = 1\,100 / 1{,}05^2 \approx 997{,}73$ €, et l’offre deviendrait moins intéressante que 1 000 € aujourd’hui.
-> - Plus généralement, ramener aujourd’hui une somme $V_n$ disponible dans $n$ années revient à diviser $n$ fois par $(1+i)$ : diviser par $(1+i)^n$, c’est **remonter le temps**.
+> - Si les 1 100 € étaient versés dans **deux** ans, il faudrait reculer deux fois : \\1\\100 \div 1{,}05 \div 1{,}05 = 1\\100 / 1{,}05^2 \approx 997{,}73\\ €, et l’offre deviendrait moins intéressante que 1 000 € aujourd’hui.
+> - Plus généralement, ramener aujourd’hui une somme \\V_n\\ disponible dans \\n\\ années revient à diviser \\n\\ fois par \\(1+i)\\ : diviser par \\(1+i)^n\\, c’est **remonter le temps**.
 
 ### 3.3 Représentation (ligne du temps)
 
@@ -264,11 +264,11 @@ flowchart RL
 
 > **TIP:**
 >
-> $$V_0 = \frac{V_n}{(1+i)^n} = V_n \cdot (1+i)^{-n}$$
+> \\V_0 = \frac{V_n}{(1+i)^n} = V_n \cdot (1+i)^{-n}\\
 >
-> **Facteur d’actualisation :** $a_n = (1+i)^{-n}$
+> **Facteur d’actualisation :** \\a_n = (1+i)^{-n}\\
 >
-> **Lecture :** $V_0$ est la valeur *aujourd’hui* d’une somme $V_n$ disponible dans $n$ périodes. Le facteur $(1+i)^{-n}$ est toujours inférieur à 1 : une somme future vaut moins aujourd’hui.
+> **Lecture :** \\V_0\\ est la valeur *aujourd’hui* d’une somme \\V_n\\ disponible dans \\n\\ périodes. Le facteur \\(1+i)^{-n}\\ est toujours inférieur à 1 : une somme future vaut moins aujourd’hui.
 
 > **NOTE:**
 >
@@ -286,7 +286,7 @@ flowchart RL
 >
 > **Intuition directionnelle** : si le taux `i` ou la durée `n` augmente, la valeur actuelle `V_0` diminue, car l’attente coûte plus cher.
 
-L’**actualisation** est l’opération inverse de la capitalisation : au lieu de faire voyager l’argent vers le futur, on le ramène vers le présent. « Que vaut aujourd’hui une promesse de 1 100 € dans un an, si je peux placer à 5 % ? » On divise alors par $(1+i)^n$ : $V_0 = V_n / (1+i)^n$. Le facteur $(1+i)^{-n}$, toujours inférieur à 1, traduit l’idée que l’attente a un coût. L’actualisation est l’outil indispensable pour comparer des offres de paiement échelonné, valoriser un projet d’investissement ou calculer le prix « juste » d’un actif financier.
+L’**actualisation** est l’opération inverse de la capitalisation : au lieu de faire voyager l’argent vers le futur, on le ramène vers le présent. « Que vaut aujourd’hui une promesse de 1 100 € dans un an, si je peux placer à 5 % ? » On divise alors par \\(1+i)^n\\ : \\V_0 = V_n / (1+i)^n\\. Le facteur \\(1+i)^{-n}\\, toujours inférieur à 1, traduit l’idée que l’attente a un coût. L’actualisation est l’outil indispensable pour comparer des offres de paiement échelonné, valoriser un projet d’investissement ou calculer le prix « juste » d’un actif financier.
 
 ### 3.5 B. Équivalence financière
 
@@ -294,7 +294,7 @@ L’**actualisation** est l’opération inverse de la capitalisation : au lieu 
 >
 > Deux capitaux sont **financièrement équivalents** s’ils ont la même valeur actualisée à une date de référence commune, au même taux.
 >
-> Pour comparer $C_1$ versé à la date $n_1$ et $C_2$ versé à la date $n_2$, on les ramène tous deux à une date commune (souvent $t = 0$).
+> Pour comparer \\C_1\\ versé à la date \\n_1\\ et \\C_2\\ versé à la date \\n_2\\, on les ramène tous deux à une date commune (souvent \\t = 0\\).
 
 Deux capitaux sont **financièrement équivalents** lorsqu’ils ont la même valeur à une date commune, au même taux. Dire que 1 000 € aujourd’hui équivaut à 1 050 € dans un an à 5 %, c’est exactement la même chose que de dire que 1 050 € dans un an actualisés valent 1 000 € aujourd’hui. Ce concept permet de remplacer un flux futur par un flux présent (ou l’inverse) sans changer la richesse : c’est la base de tous les arbitrages financiers, qu’il s’agisse de choisir entre payer comptant ou à crédit, ou d’accepter un paiement immédiat ou différé.
 
@@ -309,9 +309,9 @@ Deux capitaux sont **financièrement équivalents** lorsqu’ils ont la même va
 
 **Valeur actuelle du paiement différé :**
 
-$$VA = \frac{52\,000}{(1{,}05)^2} = \frac{52\,000}{1{,}1025} \approx 47\,166 \text{ €}$$
+\\VA = \frac{52\\000}{(1{,}05)^2} = \frac{52\\000}{1{,}1025} \approx 47\\166 \text{ €}\\
 
-$47\,166 < 48\,000$ : le paiement différé a une valeur actuelle *inférieure*. Toutes choses égales par ailleurs, il est financièrement préférable.
+\\47\\166 \< 48\\000\\ : le paiement différé a une valeur actuelle *inférieure*. Toutes choses égales par ailleurs, il est financièrement préférable.
 
 > **NOTE:**
 >
@@ -329,7 +329,7 @@ $47\,166 < 48\,000$ : le paiement différé a une valeur actuelle *inférieure*.
 
 > **WARNING:**
 >
-> Le choix du taux $i$ reflète :
+> Le choix du taux \\i\\ reflète :
 >
 > - le **coût du capital** (le rendement minimum exigé par les investisseurs) ;
 > - le **risque** (un projet risqué exige un taux plus élevé) ;
@@ -379,9 +379,9 @@ Plot.plot({
 
 > **NOTE:**
 >
-> - La barre **bleue** (Capitalisation) montre $C_n = C_0(1+i)^t$ : le capital *croit* avec le temps.
-> - La barre **orange** (Actualisation) montre $V_0 = C_n / (1+i)^{n-t}$ : vue depuis la date $n$, la valeur *actuelle* d’un flux futur *décroît* plus on s’éloigne dans le temps.
-> - La ligne pointillée indique $C_0$ de départ.
+> - La barre **bleue** (Capitalisation) montre \\C_n = C_0(1+i)^t\\ : le capital *croit* avec le temps.
+> - La barre **orange** (Actualisation) montre \\V_0 = C_n / (1+i)^{n-t}\\ : vue depuis la date \\n\\, la valeur *actuelle* d’un flux futur *décroît* plus on s’éloigne dans le temps.
+> - La ligne pointillée indique \\C_0\\ de départ.
 >
 > Choix technique (T-IV) : OJS, car il s’agit d’arithmétique pure et la réponse est instantanée.
 
@@ -429,9 +429,9 @@ Le douzième mois, les intérêts atteignent 81,42 € (contre 75 € le premier
 
 > **TIP:**
 >
-> - Multiplier 12 fois par 1,0075 revient à multiplier par $1{,}0075^{12} \approx 1{,}0938$ : le taux annuel réellement subi est $1{,}0075^{12} - 1 \approx 9{,}38\,\%$.
+> - Multiplier 12 fois par 1,0075 revient à multiplier par \\1{,}0075^{12} \approx 1{,}0938\\ : le taux annuel réellement subi est \\1{,}0075^{12} - 1 \approx 9{,}38\\\\\\.
 > - Multiplier 0,75 % par 12 (le calcul du commercial) donne 9 % : cela correspond à la colonne « +75 € par mois », qui **oublie** les intérêts sur les intérêts.
-> - Pour qu’un taux mensuel $i_m$ donne *exactement* 9 % sur un an, il faudrait donc $(1 + i_m)^{12} = 1{,}09$, c’est-à-dire $i_m = 1{,}09^{1/12} - 1 \approx 0{,}721\,\%$ : on prend la **racine douzième**, on ne divise pas par 12.
+> - Pour qu’un taux mensuel \\i_m\\ donne *exactement* 9 % sur un an, il faudrait donc \\(1 + i_m)^{12} = 1{,}09\\, c’est-à-dire \\i_m = 1{,}09^{1/12} - 1 \approx 0{,}721\\\\\\ : on prend la **racine douzième**, on ne divise pas par 12.
 >
 > La division par 12 définit le taux *proportionnel* ; la racine définit le taux *équivalent*. Ce sont les deux conventions formalisées ci-dessous.
 
@@ -439,9 +439,9 @@ Le douzième mois, les intérêts atteignent 81,42 € (contre 75 € le premier
 
 > **NOTE:**
 >
-> Le taux mensuel **proportionnel** au taux annuel $i_a$ est :
+> Le taux mensuel **proportionnel** au taux annuel \\i_a\\ est :
 >
-> $$i_m = \frac{i_a}{12}$$
+> \\i_m = \frac{i_a}{12}\\
 >
 > **Logique :** on divise simplement le taux annuel par le nombre de périodes. Cette convention *ignore* la capitalisation infra-annuelle.
 
@@ -465,19 +465,19 @@ Lorsqu’un taux annuel de 9 % est « converti » en mensuel en divisant simplem
 
 > **TIP:**
 >
-> Le taux mensuel **équivalent** au taux annuel $i_a$ vérifie :
+> Le taux mensuel **équivalent** au taux annuel \\i_a\\ vérifie :
 >
-> $$(1 + i_m)^{12} = 1 + i_a$$
+> \\(1 + i_m)^{12} = 1 + i_a\\
 >
 > Donc :
 >
-> $$i_m = (1 + i_a)^{1/12} - 1$$
+> \\i_m = (1 + i_a)^{1/12} - 1\\
 >
-> De façon générale, pour $m$ sous-périodes par an :
+> De façon générale, pour \\m\\ sous-périodes par an :
 >
-> $$i_p = (1 + i_a)^{1/m} - 1$$
+> \\i_p = (1 + i_a)^{1/m} - 1\\
 >
-> **Lecture :** placer au taux mensuel équivalent pendant 12 mois donne *exactement* le même résultat que placer au taux annuel $i_a$ pendant 1 an.
+> **Lecture :** placer au taux mensuel équivalent pendant 12 mois donne *exactement* le même résultat que placer au taux annuel \\i_a\\ pendant 1 an.
 
 > **NOTE:**
 >
@@ -494,43 +494,43 @@ Lorsqu’un taux annuel de 9 % est « converti » en mensuel en divisant simplem
 >
 > **Intuition directionnelle** : si le nombre de sous-périodes `m` augmente, le taux équivalent `i_p` devient un peu plus petit que la simple division par `m`, car des intérêts capitalisés plus souvent produisent davantage d’intérêts.
 
-Le **taux équivalent** est le seul qui permette une comparaison honnête entre des offres exprimées sur des périodicités différentes. Il répond à la question : « quel taux mensuel, capitalisé chaque mois, donne exactement le même résultat qu’un taux annuel de 9 % sur un an ? » La réponse s’obtient en prenant la racine douzième : $i_m = (1+i_a)^{1/12} - 1$, soit environ 0,721 % pour 9 % annuel. Deux taux sont équivalents quand $(1+i_p)^m = 1+i_a$ : c’est la définition même de l’équivalence actuarielle, et c’est toujours le taux équivalent qu’il faut utiliser pour comparer des prêts ou des placements réels.
+Le **taux équivalent** est le seul qui permette une comparaison honnête entre des offres exprimées sur des périodicités différentes. Il répond à la question : « quel taux mensuel, capitalisé chaque mois, donne exactement le même résultat qu’un taux annuel de 9 % sur un an ? » La réponse s’obtient en prenant la racine douzième : \\i_m = (1+i_a)^{1/12} - 1\\, soit environ 0,721 % pour 9 % annuel. Deux taux sont équivalents quand \\(1+i_p)^m = 1+i_a\\ : c’est la définition même de l’équivalence actuarielle, et c’est toujours le taux équivalent qu’il faut utiliser pour comparer des prêts ou des placements réels.
 
 > **CAUTION:**
 >
-> On cherche $i_p$ tel que placer $C_0$ pendant $m$ sous-périodes au taux $i_p$ donne le même résultat que placer $C_0$ pendant 1 an au taux $i_a$ :
+> On cherche \\i_p\\ tel que placer \\C_0\\ pendant \\m\\ sous-périodes au taux \\i_p\\ donne le même résultat que placer \\C_0\\ pendant 1 an au taux \\i_a\\ :
 >
-> $$C_0(1 + i_p)^m = C_0(1 + i_a)$$
+> \\C_0(1 + i_p)^m = C_0(1 + i_a)\\
 >
-> $$\Rightarrow \quad i_p = (1 + i_a)^{1/m} - 1$$
+> \\\Rightarrow \quad i_p = (1 + i_a)^{1/m} - 1\\
 >
-> Pour $m = 12$ (mensuel) : $i_m = (1 + i_a)^{1/12} - 1$
+> Pour \\m = 12\\ (mensuel) : \\i_m = (1 + i_a)^{1/12} - 1\\
 >
-> Pour $m = 4$ (trimestriel) : $i_t = (1 + i_a)^{1/4} - 1$
+> Pour \\m = 4\\ (trimestriel) : \\i_t = (1 + i_a)^{1/4} - 1\\
 
 > **IMPORTANT:**
 >
-> Deux taux relatifs à des périodes différentes sont **équivalents** lorsque, appliqués en intérêts composés au même capital pendant la même durée, ils produisent la même valeur acquise : $(1 + i_p)^m = 1 + i_a$, où $m$ est le nombre de sous-périodes dans l’année.
+> Deux taux relatifs à des périodes différentes sont **équivalents** lorsque, appliqués en intérêts composés au même capital pendant la même durée, ils produisent la même valeur acquise : \\(1 + i_p)^m = 1 + i_a\\, où \\m\\ est le nombre de sous-périodes dans l’année.
 
 ### 4.5 C. Taux annuel effectif global (TAEG)
 
-À partir d’un taux périodique $i_p$ et de $m$ périodes par an :
+À partir d’un taux périodique \\i_p\\ et de \\m\\ périodes par an :
 
-$$i_{\text{annuel effectif}} = (1 + i_p)^m - 1$$
+\\i\_{\text{annuel effectif}} = (1 + i_p)^m - 1\\
 
 ### 4.6 Exemple résolu
 
 > Pour un taux mensuel de **0,5 %** :
 
-$$i_a = (1{,}005)^{12} - 1 \approx 0{,}0617 = 6{,}17\,\%$$
+\\i_a = (1{,}005)^{12} - 1 \approx 0{,}0617 = 6{,}17\\\\\\
 
-Le taux annuel effectif est **6,17 %**, et non 6 % (qui serait le taux proportionnel $0{,}5\% \times 12$). L’écart (0,17 point) représente l’effet de la capitalisation mensuelle.
+Le taux annuel effectif est **6,17 %**, et non 6 % (qui serait le taux proportionnel \\0{,}5\\ \times 12\\). L’écart (0,17 point) représente l’effet de la capitalisation mensuelle.
 
 > **NOTE:**
 >
 > Un taux affiché ne dit rien du coût réel tant que l’on ne connaît pas la fréquence de capitalisation. Si les intérêts sont capitalisés plus souvent (chaque mois, chaque jour), le coût annuel effectif augmente, à taux affiché identique ; l’écart grandit aussi avec le niveau du taux. Pour comparer deux offres de crédit ou de placement, il faut donc les convertir sur une même période avec des taux **équivalents** — c’est précisément le rôle du TAEG que les prêteurs doivent afficher : dans la situation concrète, 9,38 % pour B contre 9 % pour A.
 
-Le **TAEG** (taux annuel effectif global) est tout simplement le taux annuel effectif correspondant à un taux périodique donné, calculé par $(1+i_p)^m - 1$. Si une banque applique 0,5 % par mois, le TAEG est de $(1{,}005)^{12} - 1 \approx 6{,}17\,\%$, et non 6 %. En France, la loi oblige les prêteurs à afficher le TAEG précisément pour que l’emprunteur puisse comparer le coût réel de différentes offres de crédit, indépendamment de la fréquence de capitalisation affichée.
+Le **TAEG** (taux annuel effectif global) est tout simplement le taux annuel effectif correspondant à un taux périodique donné, calculé par \\(1+i_p)^m - 1\\. Si une banque applique 0,5 % par mois, le TAEG est de \\(1{,}005)^{12} - 1 \approx 6{,}17\\\\\\, et non 6 %. En France, la loi oblige les prêteurs à afficher le TAEG précisément pour que l’emprunteur puisse comparer le coût réel de différentes offres de crédit, indépendamment de la fréquence de capitalisation affichée.
 
 > **WARNING:**
 >
@@ -546,8 +546,8 @@ Le **TAEG** (taux annuel effectif global) est tout simplement le taux annuel eff
 >
 > | Conversion | Formule | Prend en compte la capitalisation ? |
 > |----|----|----|
-> | Proportionnel | $i_p = i_a / m$ | ❌ Non |
-> | Équivalent | $i_p = (1+i_a)^{1/m} - 1$ | ✅ Oui |
+> | Proportionnel | \\i_p = i_a / m\\ | ❌ Non |
+> | Équivalent | \\i_p = (1+i_a)^{1/m} - 1\\ | ✅ Oui |
 >
 > En finance exacte (prêts immobiliers, obligations), on utilise toujours les taux **équivalents**. Le taux proportionnel n’est utilisé que dans des conventions simplifiées ou pour des durées inférieures à 1 an.
 
@@ -571,7 +571,7 @@ Une **annuité** est un flux financier constant (versement ou encaissement) rép
 >
 > Avant d’appliquer une formule d’annuités, tracez *systématiquement* la ligne du temps et répondez à ces cinq questions :
 >
-> 1.  Quelle est la **date d’évaluation** souhaitée ($t = 0$ ou $t = n$) ?
+> 1.  Quelle est la **date d’évaluation** souhaitée (\\t = 0\\ ou \\t = n\\) ?
 > 2.  Les flux sont-ils en **début** ou en **fin de période** ?
 > 3.  Y a-t-il un **différé** (les flux commencent après plusieurs périodes) ?
 > 4.  Le taux et les flux sont-ils sur la **même périodicité** ?
@@ -583,7 +583,7 @@ Avant toute formule, le réflexe absolu consiste à **tracer la ligne du temps**
 
 *Règle d’or : tracez d’abord la ligne du temps (voir [Règle d’or](#rule-ligne-temps)).*
 
-Appliquons la règle d’or au projet de Thomas : date d’évaluation $t = 5$ (le jour de l’achat), versements en **fin** d’année, pas de différé, taux et versements annuels, et l’on **capitalise** vers le futur.
+Appliquons la règle d’or au projet de Thomas : date d’évaluation \\t = 5\\ (le jour de l’achat), versements en **fin** d’année, pas de différé, taux et versements annuels, et l’on **capitalise** vers le futur.
 
 **Année par année.** Chaque année, le solde rapporte 3 %, puis Thomas ajoute 5 000 €.
 
@@ -595,9 +595,9 @@ Appliquons la règle d’or au projet de Thomas : date d’évaluation $t = 5$ (
 | 4 | 15 454,50 | 463,64 | 5 000 | 20 918,14 |
 | 5 | 20 918,14 | 627,54 | 5 000 | 26 545,68 |
 
-**Versement par versement.** On peut aussi suivre chaque versement jusqu’à $t = 5$ : le premier travaille 4 ans, le deuxième 3 ans… le dernier, versé le jour même, ne travaille pas du tout.
+**Versement par versement.** On peut aussi suivre chaque versement jusqu’à \\t = 5\\ : le premier travaille 4 ans, le deuxième 3 ans… le dernier, versé le jour même, ne travaille pas du tout.
 
-| Versement | Années de placement | Valeur à $t = 5$ (€) |
+| Versement | Années de placement | Valeur à \\t = 5\\ (€) |
 |----|---:|---:|
 | Fin d’année 1 | 4 | 5 000 × 1,03 × 1,03 × 1,03 × 1,03 = 5 627,54 |
 | Fin d’année 2 | 3 | 5 000 × 1,03 × 1,03 × 1,03 = 5 463,64 |
@@ -636,11 +636,11 @@ flowchart LR
 > - Les deux tableaux donnent le même total : la valeur acquise est la **somme des valeurs capitalisées** de chaque versement.
 > - Chaque ligne du second tableau est la précédente multipliée (ou divisée) par 1,03 : le total est une **somme géométrique**.
 >
-> $$5\,000 \times \left(1 + 1{,}03 + 1{,}03^2 + 1{,}03^3 + 1{,}03^4\right) = 5\,000 \times 5{,}30914 \approx 26\,545{,}68 \text{ €}$$
+> \\5\\000 \times \left(1 + 1{,}03 + 1{,}03^2 + 1{,}03^3 + 1{,}03^4\right) = 5\\000 \times 5{,}30914 \approx 26\\545{,}68 \text{ €}\\
 >
-> - Une somme géométrique de raison $1{,}03$ et de 5 termes se calcule en une seule opération : $\dfrac{1{,}03^5 - 1}{0{,}03} \approx 5{,}30914$.
+> - Une somme géométrique de raison \\1{,}03\\ et de 5 termes se calcule en une seule opération : \\\dfrac{1{,}03^5 - 1}{0{,}03} \approx 5{,}30914\\.
 >
-> En remplaçant 5 000 € par un versement $A$, 3 % par un taux $i$ et 5 par $n$, on obtient la formule de la valeur acquise des annuités de fin de période.
+> En remplaçant 5 000 € par un versement \\A\\, 3 % par un taux \\i\\ et 5 par \\n\\, on obtient la formule de la valeur acquise des annuités de fin de période.
 
 ### 5.3 A. Annuités de fin de période (terme échu)
 
@@ -657,19 +657,19 @@ flowchart LR
     tn_1 --> tn
 ```
 
-Les versements ont lieu aux dates $t = 1, 2, \dots, n$ (fin de période).
+Les versements ont lieu aux dates \\t = 1, 2, \dots, n\\ (fin de période).
 
 > **TIP:**
 >
-> **Valeur acquise** (à la date $n$) :
+> **Valeur acquise** (à la date \\n\\) :
 >
-> $$V_n = A \cdot \frac{(1+i)^n - 1}{i}$$
+> \\V_n = A \cdot \frac{(1+i)^n - 1}{i}\\
 >
-> **Valeur actuelle** (à la date $0$) :
+> **Valeur actuelle** (à la date \\0\\) :
 >
-> $$V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i}$$
+> \\V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i}\\
 >
-> **Lecture :** $A$ est le montant de chaque versement, $i$ le taux périodique, $n$ le nombre de versements. Les formules donnent la valeur *équivalente* de tous les versements à la date choisie.
+> **Lecture :** \\A\\ est le montant de chaque versement, \\i\\ le taux périodique, \\n\\ le nombre de versements. Les formules donnent la valeur *équivalente* de tous les versements à la date choisie.
 
 > **NOTE:**
 >
@@ -687,54 +687,49 @@ Les versements ont lieu aux dates $t = 1, 2, \dots, n$ (fin de période).
 >
 > **Intuition directionnelle** : si le taux `i` augmente, la valeur acquise `V_n` augmente tandis que la valeur actuelle `V_0` diminue.
 
-Une **annuité** est une suite de versements identiques et réguliers. Lorsqu’ils ont lieu en **fin de période** (terme échu) — par exemple 5 000 € chaque 31 décembre — chaque versement est capitalisé jusqu’à la date d’évaluation. La valeur acquise à la date du dernier versement est $V_n = A \cdot \frac{(1+i)^n - 1}{i}$, et la valeur actuelle (un an avant le premier versement) est $V_0 = A \cdot \frac{1-(1+i)^{-n}}{i}$. Ces formules condensent en une seule opération ce qui serait autrement un long tableau de capitalisation année par année.
+Une **annuité** est une suite de versements identiques et réguliers. Lorsqu’ils ont lieu en **fin de période** (terme échu) — par exemple 5 000 € chaque 31 décembre — chaque versement est capitalisé jusqu’à la date d’évaluation. La valeur acquise à la date du dernier versement est \\V_n = A \cdot \frac{(1+i)^n - 1}{i}\\, et la valeur actuelle (un an avant le premier versement) est \\V_0 = A \cdot \frac{1-(1+i)^{-n}}{i}\\. Ces formules condensent en une seule opération ce qui serait autrement un long tableau de capitalisation année par année.
 
 > **CAUTION:**
 >
-> **Hypothèses.** $n$ versements de même montant $A$ ont lieu aux dates $t = 1, 2, \dots, n$ ; le taux périodique $i$ est constant et strictement positif ($i > 0$), de même périodicité que les versements.
+> **Hypothèses.** \\n\\ versements de même montant \\A\\ ont lieu aux dates \\t = 1, 2, \dots, n\\ ; le taux périodique \\i\\ est constant et strictement positif (\\i \> 0\\), de même périodicité que les versements.
 >
-> **Étape 1 — Actualiser chaque flux.** Un montant $A$ reçu à la date $t$ vaut aujourd’hui $A(1+i)^{-t}$ (formule d’actualisation). La valeur actuelle de l’annuité est, par définition, la somme des valeurs actuelles de tous les versements :
+> **Étape 1 — Actualiser chaque flux.** Un montant \\A\\ reçu à la date \\t\\ vaut aujourd’hui \\A(1+i)^{-t}\\ (formule d’actualisation). La valeur actuelle de l’annuité est, par définition, la somme des valeurs actuelles de tous les versements :
 >
-> $$V_0 = \sum_{t=1}^{n} \frac{A}{(1+i)^t}
->      = \frac{A}{1+i} + \frac{A}{(1+i)^2} + \cdots + \frac{A}{(1+i)^n} \qquad (1)$$
+> \\V_0 = \sum\_{t=1}^{n} \frac{A}{(1+i)^t} = \frac{A}{1+i} + \frac{A}{(1+i)^2} + \cdots + \frac{A}{(1+i)^n} \qquad (1)\\
 >
-> **Étape 2 — Multiplier par** $(1+i)$. Chaque terme « avance » d’une période : l’exposant de chaque dénominateur diminue de 1.
+> **Étape 2 — Multiplier par \\(1+i)\\.** Chaque terme « avance » d’une période : l’exposant de chaque dénominateur diminue de 1.
 >
-> $$(1+i)\,V_0 = A + \frac{A}{1+i} + \cdots + \frac{A}{(1+i)^{n-1}} \qquad (2)$$
+> \\(1+i)\\V_0 = A + \frac{A}{1+i} + \cdots + \frac{A}{(1+i)^{n-1}} \qquad (2)\\
 >
-> **Étape 3 — Soustraire (1) de (2).** Les termes de $\dfrac{A}{1+i}$ à $\dfrac{A}{(1+i)^{n-1}}$ apparaissent dans les deux sommes et s’annulent. Il ne reste que le premier terme de (2) et le dernier terme de (1) :
+> **Étape 3 — Soustraire (1) de (2).** Les termes de \\\dfrac{A}{1+i}\\ à \\\dfrac{A}{(1+i)^{n-1}}\\ apparaissent dans les deux sommes et s’annulent. Il ne reste que le premier terme de (2) et le dernier terme de (1) :
 >
-> $$(1+i)\,V_0 - V_0 = A - \frac{A}{(1+i)^n}$$
+> \\(1+i)\\V_0 - V_0 = A - \frac{A}{(1+i)^n}\\
 >
-> $$i \, V_0 = A\left[1 - (1+i)^{-n}\right]$$
+> \\i \\ V_0 = A\left\[1 - (1+i)^{-n}\right\]\\
 >
-> **Étape 4 — Diviser par** $i$ (licite puisque $i > 0$) :
+> **Étape 4 — Diviser par \\i\\** (licite puisque \\i \> 0\\) :
 >
-> $$\boxed{V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i}}$$
+> \\\boxed{V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i}}\\
 >
-> **Variante — Lecture par la suite géométrique.** La somme (1) est celle d’une suite géométrique de premier terme $u_1 = \dfrac{A}{1+i}$, de raison $q = \dfrac{1}{1+i}$ et de $n$ termes. Comme $i > 0$, on a $0 < q < 1$, donc $q \neq 1$ et l’on peut appliquer $u_1 + u_1 q + \cdots + u_1 q^{n-1} = u_1 \dfrac{1 - q^n}{1 - q}$. Or $1 - q = 1 - \dfrac{1}{1+i} = \dfrac{i}{1+i}$, d’où :
+> **Variante — Lecture par la suite géométrique.** La somme (1) est celle d’une suite géométrique de premier terme \\u_1 = \dfrac{A}{1+i}\\, de raison \\q = \dfrac{1}{1+i}\\ et de \\n\\ termes. Comme \\i \> 0\\, on a \\0 \< q \< 1\\, donc \\q \neq 1\\ et l’on peut appliquer \\u_1 + u_1 q + \cdots + u_1 q^{n-1} = u_1 \dfrac{1 - q^n}{1 - q}\\. Or \\1 - q = 1 - \dfrac{1}{1+i} = \dfrac{i}{1+i}\\, d’où :
 >
-> $$V_0 = \frac{A}{1+i} \cdot \frac{1 - (1+i)^{-n}}{\dfrac{i}{1+i}}
->      = \frac{A}{1+i} \cdot \frac{1+i}{i} \cdot \left[1 - (1+i)^{-n}\right]
->      = A \cdot \frac{1 - (1+i)^{-n}}{i}$$
+> \\V_0 = \frac{A}{1+i} \cdot \frac{1 - (1+i)^{-n}}{\dfrac{i}{1+i}} = \frac{A}{1+i} \cdot \frac{1+i}{i} \cdot \left\[1 - (1+i)^{-n}\right\] = A \cdot \frac{1 - (1+i)^{-n}}{i}\\
 >
 > On retrouve le même résultat : l’étape 3 n’est rien d’autre que la preuve de la formule de la somme géométrique, appliquée directement aux flux.
 >
-> **Corollaire — Valeur acquise.** $V_0$ et $V_n$ décrivent les mêmes flux à deux dates séparées de $n$ périodes ; par équivalence financière, $V_n = V_0 (1+i)^n$ :
+> **Corollaire — Valeur acquise.** \\V_0\\ et \\V_n\\ décrivent les mêmes flux à deux dates séparées de \\n\\ périodes ; par équivalence financière, \\V_n = V_0 (1+i)^n\\ :
 >
-> $$V_n = A \cdot \frac{1 - (1+i)^{-n}}{i} \cdot (1+i)^n
->      = A \cdot \frac{(1+i)^n - 1}{i}$$
+> \\V_n = A \cdot \frac{1 - (1+i)^{-n}}{i} \cdot (1+i)^n = A \cdot \frac{(1+i)^n - 1}{i}\\
 >
 > **Contrôles de cohérence.**
 >
-> - *Taux nul* : quand $i \to 0$, $(1+i)^{-n} \approx 1 - n i$, donc $V_0 \to A \cdot \dfrac{n i}{i} = nA$. Sans rémunération du temps, la valeur actuelle est simplement la somme des versements.
-> - *Horizon infini* : quand $n \to +\infty$, $(1+i)^{-n} \to 0$ (car $1 + i > 1$), donc $V_0 \to \dfrac{A}{i}$ : c’est la formule de la perpétuité (section D).
-> - *Application numérique (Thomas)* : $A = 5\,000$ €, $i = 3\,\%$, $n = 5$ : $V_0 = 5\,000 \times \dfrac{1 - 1{,}03^{-5}}{0{,}03}
->   \approx 5\,000 \times 4{,}57971 \approx 22\,898{,}54$ €, et $22\,898{,}54 \times 1{,}03^5 \approx 26\,545{,}68$ € $= V_5$. $\blacksquare$
+> - *Taux nul* : quand \\i \to 0\\, \\(1+i)^{-n} \approx 1 - n i\\, donc \\V_0 \to A \cdot \dfrac{n i}{i} = nA\\. Sans rémunération du temps, la valeur actuelle est simplement la somme des versements.
+> - *Horizon infini* : quand \\n \to +\infty\\, \\(1+i)^{-n} \to 0\\ (car \\1 + i \> 1\\), donc \\V_0 \to \dfrac{A}{i}\\ : c’est la formule de la perpétuité (section D).
+> - *Application numérique (Thomas)* : \\A = 5\\000\\ €, \\i = 3\\\\\\, \\n = 5\\ : \\V_0 = 5\\000 \times \dfrac{1 - 1{,}03^{-5}}{0{,}03} \approx 5\\000 \times 4{,}57971 \approx 22\\898{,}54\\ €, et \\22\\898{,}54 \times 1{,}03^5 \approx 26\\545{,}68\\ € \\= V_5\\. \\\blacksquare\\
 
 > **IMPORTANT:**
 >
-> Une suite d’**annuités constantes de fin de période** (terme échu) est une suite de $n$ flux de même montant $A$, versés aux dates $t = 1, 2, \dots, n$, la période des flux étant celle du taux $i$. Sa **valeur acquise** $V_n$ est évaluée à la date du dernier flux ; sa **valeur actuelle** $V_0$, une période avant le premier flux.
+> Une suite d’**annuités constantes de fin de période** (terme échu) est une suite de \\n\\ flux de même montant \\A\\, versés aux dates \\t = 1, 2, \dots, n\\, la période des flux étant celle du taux \\i\\. Sa **valeur acquise** \\V_n\\ est évaluée à la date du dernier flux ; sa **valeur actuelle** \\V_0\\, une période avant le premier flux.
 
 ### 5.4 Exemple résolu
 
@@ -742,15 +737,13 @@ Une **annuité** est une suite de versements identiques et réguliers. Lorsqu’
 
 **Valeur actuelle** (ce que représente l’engagement aujourd’hui) :
 
-$$V_0 = 2\,000 \times \frac{1 - 1{,}05^{-4}}{0{,}05}
-     = 2\,000 \times 3{,}54595 \approx 7\,091{,}90 \text{ €}$$
+\\V_0 = 2\\000 \times \frac{1 - 1{,}05^{-4}}{0{,}05} = 2\\000 \times 3{,}54595 \approx 7\\091{,}90 \text{ €}\\
 
 **Valeur acquise** (à la date du dernier versement) :
 
-$$V_4 = 2\,000 \times \frac{1{,}05^{4} - 1}{0{,}05}
-     = 2\,000 \times 4{,}31013 \approx 8\,620{,}25 \text{ €}$$
+\\V_4 = 2\\000 \times \frac{1{,}05^{4} - 1}{0{,}05} = 2\\000 \times 4{,}31013 \approx 8\\620{,}25 \text{ €}\\
 
-Vérification : $7\,091{,}90 \times 1{,}05^4 \approx 8\,620{,}25$ €. Les deux valeurs décrivent les mêmes flux, vus à deux dates différentes.
+Vérification : \\7\\091{,}90 \times 1{,}05^4 \approx 8\\620{,}25\\ €. Les deux valeurs décrivent les mêmes flux, vus à deux dates différentes.
 
 > **NOTE:**
 >
@@ -781,17 +774,17 @@ flowchart LR
     tn_1 --> tn
 ```
 
-Les versements ont lieu aux dates $t = 0, 1, \dots, n-1$ (début de période).
+Les versements ont lieu aux dates \\t = 0, 1, \dots, n-1\\ (début de période).
 
 Chaque versement est avancé d’une période par rapport au cas précédent, donc il bénéficie d’une période de capitalisation supplémentaire.
 
 > **TIP:**
 >
-> $$V_n = A \cdot \frac{(1+i)^n - 1}{i} \cdot (1+i)$$
+> \\V_n = A \cdot \frac{(1+i)^n - 1}{i} \cdot (1+i)\\
 >
-> $$V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i} \cdot (1+i)$$
+> \\V_0 = A \cdot \frac{1 - (1+i)^{-n}}{i} \cdot (1+i)\\
 >
-> **Lecture :** il suffit de multiplier les formules de fin de période par $(1+i)$ pour obtenir celles de début de période.
+> **Lecture :** il suffit de multiplier les formules de fin de période par \\(1+i)\\ pour obtenir celles de début de période.
 
 > **NOTE:**
 >
@@ -810,16 +803,16 @@ Chaque versement est avancé d’une période par rapport au cas précédent, do
 >
 > **Intuition directionnelle** : si le taux `i` augmente, l’avantage de verser en début de période augmente, car la période de capitalisation supplémentaire rapporte davantage.
 
-Si les versements ont lieu en **début de période** (terme à échoir) — par exemple 5 000 € chaque 1er janvier — chaque flux bénéficie d’une période de capitalisation supplémentaire. Il suffit donc de multiplier les formules du terme échu par $(1+i)$ : la valeur acquise devient $V_n = A \cdot \frac{(1+i)^n - 1}{i} \cdot (1+i)$. Concrètement, verser en début d’année plutôt qu’en fin d’année rapporte toujours plus, à effort égal — un avantage que la ligne du temps permet de visualiser immédiatement.
+Si les versements ont lieu en **début de période** (terme à échoir) — par exemple 5 000 € chaque 1er janvier — chaque flux bénéficie d’une période de capitalisation supplémentaire. Il suffit donc de multiplier les formules du terme échu par \\(1+i)\\ : la valeur acquise devient \\V_n = A \cdot \frac{(1+i)^n - 1}{i} \cdot (1+i)\\. Concrètement, verser en début d’année plutôt qu’en fin d’année rapporte toujours plus, à effort égal — un avantage que la ligne du temps permet de visualiser immédiatement.
 
 ### 5.6 C. Annuités différées
 
-Si les versements commencent après $d$ périodes de différé :
+Si les versements commencent après \\d\\ périodes de différé :
 
-1.  Calculer $V_{d}$ : la valeur *juste avant le premier versement* (à $t = d$) à l’aide des formules habituelles.
-2.  Actualiser $V_{d}$ jusqu’à la date souhaitée : $V_0 = V_{d} \cdot (1+i)^{-d}$.
+1.  Calculer \\V\_{d}\\ : la valeur *juste avant le premier versement* (à \\t = d\\) à l’aide des formules habituelles.
+2.  Actualiser \\V\_{d}\\ jusqu’à la date souhaitée : \\V_0 = V\_{d} \cdot (1+i)^{-d}\\.
 
-Une annuité est **différée** lorsque les versements ne commencent qu’après un certain délai $d$. La méthode est en deux temps : on calcule d’abord la valeur de l’annuité à la date du premier versement (comme si elle commençait à $t = d$), puis on actualise ce montant jusqu’à la date d’évaluation souhaitée en le divisant par $(1+i)^d$. Cette double étape — évaluer à la date de début, puis ramener à aujourd’hui — est un schéma général que l’on retrouve dans de nombreux problèmes de finance.
+Une annuité est **différée** lorsque les versements ne commencent qu’après un certain délai \\d\\. La méthode est en deux temps : on calcule d’abord la valeur de l’annuité à la date du premier versement (comme si elle commençait à \\t = d\\), puis on actualise ce montant jusqu’à la date d’évaluation souhaitée en le divisant par \\(1+i)^d\\. Cette double étape — évaluer à la date de début, puis ramener à aujourd’hui — est un schéma général que l’on retrouve dans de nombreux problèmes de finance.
 
 ### 5.7 D. Perpétuités
 
@@ -827,13 +820,13 @@ Une annuité est **différée** lorsque les versements ne commencent qu’après
 >
 > **Perpétuité constante** (versements infinis et constants) :
 >
-> $$V_0 = \frac{A}{i}$$
+> \\V_0 = \frac{A}{i}\\
 >
-> **Perpétuité croissante** au taux $g$ ($i > g$) :
+> **Perpétuité croissante** au taux \\g\\ (\\i \> g\\) :
 >
-> $$V_0 = \frac{A_1}{i - g}$$
+> \\V_0 = \frac{A_1}{i - g}\\
 >
-> **Lecture :** quand $n \to \infty$, le facteur $1-(1+i)^{-n} \to 1$, donc $V_0 \to A/i$. La perpétuité croissante correspond au modèle de Gordon-Shapiro utilisé en évaluation d’actions.
+> **Lecture :** quand \\n \to \infty\\, le facteur \\1-(1+i)^{-n} \to 1\\, donc \\V_0 \to A/i\\. La perpétuité croissante correspond au modèle de Gordon-Shapiro utilisé en évaluation d’actions.
 
 > **NOTE:**
 >
@@ -851,7 +844,7 @@ Une annuité est **différée** lorsque les versements ne commencent qu’après
 >
 > **Intuition directionnelle** : si le taux `i` augmente ou si la croissance `g` diminue, la valeur `V_0` baisse, et elle explose lorsque `g` se rapproche de `i`.
 
-Une **perpetuité** est une annuité qui ne s’arrête jamais : des versements de montant constant $A$ à l’infini. Quand $n$ tend vers l’infini dans la formule de valeur actuelle, le terme $(1+i)^{-n}$ tend vers 0, et il reste simplement $V_0 = A / i$. Ainsi, recevoir 1 000 € par an à perpétuité au taux de 4 % « vaut » 25 000 € aujourd’hui. La perpétuité croissante (modèle de Gordon-Shapiro, $V_0 = A_1/(i-g)$) est le fondement de l’évaluation de nombreuses actions : elle valorise un dividende qui croît régulièrement avec le temps.
+Une **perpetuité** est une annuité qui ne s’arrête jamais : des versements de montant constant \\A\\ à l’infini. Quand \\n\\ tend vers l’infini dans la formule de valeur actuelle, le terme \\(1+i)^{-n}\\ tend vers 0, et il reste simplement \\V_0 = A / i\\. Ainsi, recevoir 1 000 € par an à perpétuité au taux de 4 % « vaut » 25 000 € aujourd’hui. La perpétuité croissante (modèle de Gordon-Shapiro, \\V_0 = A_1/(i-g)\\) est le fondement de l’évaluation de nombreuses actions : elle valorise un dividende qui croît régulièrement avec le temps.
 
 ------------------------------------------------------------------------
 
@@ -869,45 +862,42 @@ Une **perpetuité** est une annuité qui ne s’arrête jamais : des versements 
 
 ### 6.1 Étape 1 — Calcul de l’annuité nécessaire (question principale)
 
-On cherche $A$ tel que $V_n = 500\,000$ avec $n = 8$ et $i = 0{,}035$.
+On cherche \\A\\ tel que \\V_n = 500\\000\\ avec \\n = 8\\ et \\i = 0{,}035\\.
 
 On inverse la formule de valeur acquise des annuités de fin de période :
 
-$$A = V_n \times \frac{i}{(1+i)^n - 1}$$
+\\A = V_n \times \frac{i}{(1+i)^n - 1}\\
 
-$$A = 500\,000 \times \frac{0{,}035}{(1{,}035)^8 - 1}
-   = 500\,000 \times \frac{0{,}035}{0{,}316809}
-   \approx 55\,238 \text{ €}$$
+\\A = 500\\000 \times \frac{0{,}035}{(1{,}035)^8 - 1} = 500\\000 \times \frac{0{,}035}{0{,}316809} \approx 55\\238 \text{ €}\\
 
 > **IMPORTANT:**
 >
-> Vérifiez que $55\,238 \times \frac{(1{,}035)^8 - 1}{0{,}035} \approx 500\,000$. Tout modèle Excel doit comporter ce type de cellule de contrôle.
+> Vérifiez que \\55\\238 \times \frac{(1{,}035)^8 - 1}{0{,}035} \approx 500\\000\\. Tout modèle Excel doit comporter ce type de cellule de contrôle.
 
 ### 6.2 Étape 2 — Tester les variantes (questions subsidiaires)
 
 **Q2 — Versements en début d’année :**
 
-$$A_{\text{début}} = V_n \times \frac{i}{(1+i)^n - 1} \times \frac{1}{1+i}
-\approx 55\,238 / 1{,}035 \approx 53\,370 \text{ €}$$
+\\A\_{\text{début}} = V_n \times \frac{i}{(1+i)^n - 1} \times \frac{1}{1+i} \approx 55\\238 / 1{,}035 \approx 53\\370 \text{ €}\\
 
 Verser en début d’année permet d’économiser environ 1 868 € par an.
 
 **Q3 — Taux limité à 2 % :**
 
-$$A = 500\,000 \times \frac{0{,}02}{(1{,}02)^8 - 1} \approx 58\,255 \text{ €}$$
+\\A = 500\\000 \times \frac{0{,}02}{(1{,}02)^8 - 1} \approx 58\\255 \text{ €}\\
 
 Un taux plus faible impose des versements plus élevés (la capitalisation travaille moins).
 
 **Q4 — Versements fixes de 50 000 € :**
 
-$$V_8 = 50\,000 \times \frac{(1{,}035)^8 - 1}{0{,}035} \approx 452\,584 \text{ €}$$
+\\V_8 = 50\\000 \times \frac{(1{,}035)^8 - 1}{0{,}035} \approx 452\\584 \text{ €}\\
 
 Ces versements ne suffisent pas : il manquerait environ 47 416 €.
 
 > **IMPORTANT:**
 >
-> - **Si** l’objectif est un capital futur à une date fixe, **alors** on inverse la formule de valeur acquise pour trouver le versement périodique $A$.
-> - **Si** les versements peuvent être effectués en début de période, **alors** chaque versement travaille une période de plus et l’effort annuel est divisé par $(1+i)$.
+> - **Si** l’objectif est un capital futur à une date fixe, **alors** on inverse la formule de valeur acquise pour trouver le versement périodique \\A\\.
+> - **Si** les versements peuvent être effectués en début de période, **alors** chaque versement travaille une période de plus et l’effort annuel est divisé par \\(1+i)\\.
 > - **Si** le taux de placement baisse, **alors** l’effort d’épargne augmente : il faut prévoir une marge de sécurité sur le taux retenu.
 > - **Si** le versement est imposé par la trésorerie, **alors** on calcule la valeur acquise, on la compare à l’objectif et l’on comble l’écart en allongeant la durée ou en augmentant les versements.
 > - **Si** un montant est retenu, **alors** on le contrôle par la formule inverse avant de le présenter.
@@ -945,7 +935,7 @@ mindmap
 >
 > **Erreurs mathématiques**
 >
-> - Utiliser $5$ au lieu de $0{,}05$ pour un taux de 5 %.
+> - Utiliser \\5\\ au lieu de \\0{,}05\\ pour un taux de 5 %.
 > - Mélanger un taux mensuel avec une durée exprimée en années (sans conversion).
 > - Oublier les intérêts composés (utiliser la formule simple quand la période \> 1 an) — [voir Séquence 2](#err-s2).
 > - Décaler les flux d’une période (erreur de ±1 dans l’exposant) — [voir Séquence 5](#err-s5).
@@ -971,25 +961,25 @@ mindmap
 
 ### 8.1 Niveau 1 — Application directe
 
-**Exercice 1.1** — Un capital de **15 000 €** est placé pendant **6 ans** au taux annuel de **3 %** en intérêts composés. Calculez la valeur acquise $C_6$.
+**Exercice 1.1** — Un capital de **15 000 €** est placé pendant **6 ans** au taux annuel de **3 %** en intérêts composés. Calculez la valeur acquise \\C_6\\.
 
 > **CAUTION:**
 >
-> $$C_6 = 15\,000 \times (1{,}03)^6 = 15\,000 \times 1{,}1941 \approx 17\,911 \text{ €}$$
+> \\C_6 = 15\\000 \times (1{,}03)^6 = 15\\000 \times 1{,}1941 \approx 17\\911 \text{ €}\\
 
 **Exercice 1.2** — Quelle somme faut-il placer aujourd’hui pour obtenir **25 000 €** dans **4 ans**, si le taux annuel est **4,5 %** ?
 
 > **CAUTION:**
 >
-> $$V_0 = \frac{25\,000}{(1{,}045)^4} = \frac{25\,000}{1{,}192519} \approx 20\,964 \text{ €}$$
+> \\V_0 = \frac{25\\000}{(1{,}045)^4} = \frac{25\\000}{1{,}192519} \approx 20\\964 \text{ €}\\
 
 **Exercice 1.3** — Un taux mensuel de **0,8 %** correspond à quel taux annuel effectif ?
 
 > **CAUTION:**
 >
-> $$i_a = (1{,}008)^{12} - 1 \approx 0{,}1003 = 10{,}03\,\%$$
+> \\i_a = (1{,}008)^{12} - 1 \approx 0{,}1003 = 10{,}03\\\\\\
 >
-> (Et non $0{,}8\% \times 12 = 9{,}6\,\%$ qui serait le taux proportionnel.)
+> (Et non \\0{,}8\\ \times 12 = 9{,}6\\\\\\ qui serait le taux proportionnel.)
 
 ------------------------------------------------------------------------
 
@@ -1007,15 +997,15 @@ Quelle offre est la plus avantageuse ?
 
 > **CAUTION:**
 >
-> **Offre A** — taux mensuel proportionnel $4{,}8\% / 12 = 0{,}4\,\%$
+> **Offre A** — taux mensuel proportionnel \\4{,}8\\ / 12 = 0{,}4\\\\\\
 >
-> Taux annuel effectif : $$i_A = (1{,}004)^{12} - 1 \approx 4{,}91\,\%$$
+> Taux annuel effectif : \\i_A = (1{,}004)^{12} - 1 \approx 4{,}91\\\\\\
 >
-> **Offre B** — déjà sur base annuelle : $i_B = 4{,}70\,\%$
+> **Offre B** — déjà sur base annuelle : \\i_B = 4{,}70\\\\\\
 >
-> **Offre C** — taux trimestriel proportionnel $4{,}6\,\% / 4 = 1{,}15\,\%$
+> **Offre C** — taux trimestriel proportionnel \\4{,}6\\\\ / 4 = 1{,}15\\\\\\
 >
-> Taux annuel effectif : $$i_C = (1{,}0115)^{4} - 1 \approx 4{,}67\,\%$$
+> Taux annuel effectif : \\i_C = (1{,}0115)^{4} - 1 \approx 4{,}67\\\\\\
 >
 > Classement : **A (4,91 %) \> B (4,70 %) \> C (4,67 %)**
 >
@@ -1037,16 +1027,13 @@ Un cadre de 35 ans souhaite constituer un complément de retraite. Il envisage d
 
 > **CAUTION:**
 >
-> **1. Taux mensuel équivalent :** $$i_m = (1{,}03)^{1/12} - 1 \approx 0{,}2466\,\%$$
+> **1. Taux mensuel équivalent :** \\i_m = (1{,}03)^{1/12} - 1 \approx 0{,}2466\\\\\\
 >
-> **2. Capital à 65 ans (**$n = 360$ mois) : $$V_{360} = 800 \times \frac{(1{,}002466)^{360} - 1}{0{,}002466}
-> \approx 800 \times 578{,}71 \approx 462\,970 \text{ €}$$
+> **2. Capital à 65 ans (\\n = 360\\ mois) :** \\V\_{360} = 800 \times \frac{(1{,}002466)^{360} - 1}{0{,}002466} \approx 800 \times 578{,}71 \approx 462\\970 \text{ €}\\
 >
-> **3. Rente mensuelle pendant 20 ans (**$n = 240$ mois) : $$A = 462\,970 \times \frac{0{,}002466}{1 - (1{,}002466)^{-240}}
-> \approx 462\,970 \times 0{,}005526 \approx 2\,558 \text{ €/mois}$$
+> **3. Rente mensuelle pendant 20 ans (\\n = 240\\ mois) :** \\A = 462\\970 \times \frac{0{,}002466}{1 - (1{,}002466)^{-240}} \approx 462\\970 \times 0{,}005526 \approx 2\\558 \text{ €/mois}\\
 >
-> **4. Impact d’un taux de 4 % :** $$i_m = (1{,}04)^{1/12} - 1 \approx 0{,}3274\,\%$$ $$V_{360} \approx 800 \times \frac{(1{,}003274)^{360} - 1}{0{,}003274}
-> \approx 800 \times 685{,}27 \approx 548\,216 \text{ €}$$
+> **4. Impact d’un taux de 4 % :** \\i_m = (1{,}04)^{1/12} - 1 \approx 0{,}3274\\\\\\ \\V\_{360} \approx 800 \times \frac{(1{,}003274)^{360} - 1}{0{,}003274} \approx 800 \times 685{,}27 \approx 548\\216 \text{ €}\\
 >
 > Soit un gain d’environ +85 246 € par rapport au scénario à 3 %.
 >

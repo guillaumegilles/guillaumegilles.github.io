@@ -19,7 +19,7 @@ flowchart LR
     t2 -.-> tn
 ```
 
-### 1.3 Flux initial ($t = 0$)
+### 1.3 Flux initial (\\t = 0\\)
 
 Le flux initial peut comprendre :
 
@@ -30,9 +30,9 @@ Le flux initial peut comprendre :
 - **variation initiale du BFR** (besoin en fonds de roulement) ;
 - **conséquences fiscales** éventuelles de la cession.
 
-$$I_0 = \text{Prix d'achat} + \text{Frais} - \text{Produit de cession} + \Delta BFR_0$$
+\\ I_0 = \text{Prix d'achat} + \text{Frais} - \text{Produit de cession} + \Delta BFR_0 \\
 
-### 1.4 Flux d’exploitation ($1 \leq t \leq n$)
+### 1.4 Flux d’exploitation (\\1 \leq t \leq n\\)
 
 Les flux d’exploitation sont les flux générés (la trésorerie réellement encaissée) par le projet au cours de l’année, une fois l’impôt payé et les besoins d’exploitation financés.
 
@@ -40,7 +40,7 @@ Les flux d’exploitation sont les flux générés (la trésorerie réellement e
 
 En apartant du résultat net, on ajoute les dotations aux amortissements car elles ont été déduites fiscalement sans générer de sortie de trésorerie (réintégration d’une charge non décaissée).
 
-$$CF_t = \text{Résultat d'exploitation après impôt} + \text{Dotation aux amortissements}$$
+\\ CF_t = \text{Résultat d'exploitation après impôt} + \text{Dotation aux amortissements} \\
 
 Avec :
 
@@ -50,7 +50,7 @@ Avec :
 
 #### Présentation à partir de l’EBE
 
-$$CF_t = EBE - \text{Impôt théorique sur l'EBE} - \Delta BFR_t - \text{Investissements complémentaires}$$
+\\ CF_t = EBE - \text{Impôt théorique sur l'EBE} - \Delta BFR_t - \text{Investissements complémentaires} \\
 
 Avec :
 
@@ -63,7 +63,7 @@ Un `CF_t` positif est de l’argent réellement disponible cette année-là pour
 
 Si l’EBE augmente, le flux augmente, alors que si le BFR ou l’impôt augmente, le flux diminue, les amortissements ne jouant que par l’économie d’impôt qu’ils procurent.
 
-### 1.5 Flux terminal ($t = n$)
+### 1.5 Flux terminal (\\t = n\\)
 
 Il comprend éventuellement :
 
@@ -94,20 +94,20 @@ Un atelier de menuiserie envisage d’acheter une machine à commande numérique
 
 ### 2.2 Exploration numérique
 
-Ramenons chaque flux de 15 000 € à sa valeur d’aujourd’hui : un euro reçu dans $t$ années vaut aujourd’hui $1/1{,}08^t$ euro, puisque les associés pourraient le faire fructifier à 8 % par an ailleurs.
+Ramenons chaque flux de 15 000 € à sa valeur d’aujourd’hui : un euro reçu dans \\t\\ années vaut aujourd’hui \\1/1{,}08^t\\ euro, puisque les associés pourraient le faire fructifier à 8 % par an ailleurs.
 
-| Année $t$ | Flux         | Facteur $1/1{,}08^t$ | Valeur d’aujourd’hui |
-|-----------|--------------|----------------------|----------------------|
-| 1         | 15 000 €     | 0,9259               | 13 888,89 €          |
-| 2         | 15 000 €     | 0,8573               | 12 860,08 €          |
-| 3         | 15 000 €     | 0,7938               | 11 907,48 €          |
-| 4         | 15 000 €     | 0,7350               | 11 025,45 €          |
-| 5         | 15 000 €     | 0,6806               | 10 208,75 €          |
-| **Total** | **75 000 €** |                      | **59 890,65 €**      |
+| Année \\t\\ | Flux         | Facteur \\1/1{,}08^t\\ | Valeur d’aujourd’hui |
+|-------------|--------------|------------------------|----------------------|
+| 1           | 15 000 €     | 0,9259                 | 13 888,89 €          |
+| 2           | 15 000 €     | 0,8573                 | 12 860,08 €          |
+| 3           | 15 000 €     | 0,7938                 | 11 907,48 €          |
+| 4           | 15 000 €     | 0,7350                 | 11 025,45 €          |
+| 5           | 15 000 €     | 0,6806                 | 10 208,75 €          |
+| **Total**   | **75 000 €** |                        | **59 890,65 €**      |
 
 Les 75 000 € « comptables » ne valent que 59 890,65 € aujourd’hui. On les compare aux 50 000 € décaissés maintenant :
 
-$$59\,890{,}65 - 50\,000 = 9\,890{,}65 \text{ €}$$
+\\ 59\\890{,}65 - 50\\000 = 9\\890{,}65 \text{ €} \\
 
 **Réponse :** oui, il faut acheter la machine. Elle rembourse les 50 000 €, rémunère les associés à 8 % par an, et dégage en plus près de 9 900 € exprimés en euros d’aujourd’hui.
 
@@ -115,25 +115,25 @@ $$59\,890{,}65 - 50\,000 = 9\,890{,}65 \text{ €}$$
 
 Nous avons fait trois gestes :
 
-1.  **diviser** chaque flux par $1{,}08$ élevé à sa date,
+1.  **diviser** chaque flux par \\1{,}08\\ élevé à sa date,
 2.  **additionner** les valeurs obtenues,
 3.  **retrancher** la mise initiale.
 
-Rien ne dépend du fait que les flux soient égaux ou qu’il y en ait cinq : notons $CF_t$ le flux de l’année $t$, $k$ le taux exigé, $n$ la durée et $I_0$ l’investissement, et le calcul devient une formule générale.
+Rien ne dépend du fait que les flux soient égaux ou qu’il y en ait cinq : notons \\CF_t\\ le flux de l’année \\t\\, \\k\\ le taux exigé, \\n\\ la durée et \\I_0\\ l’investissement, et le calcul devient une formule générale.
 
-$$VAN = -I_0 + \sum_{t=1}^{n} \frac{CF_t}{(1+k)^t}$$
+\\ VAN = -I_0 + \sum\_{t=1}^{n} \frac{CF_t}{(1+k)^t} \\
 
-Avec: - `VAN` : enrichissement net des apporteurs de capitaux, mesuré en euros d’aujourd’hui. - `I_0` : investissement initial décaissé aujourd’hui, compté en négatif. - `CF_t` : flux de trésorerie net attendu à la fin de l’année `t`. - `k` : $k$ est le **taux d’actualisation**, le rendement minimal exigé par ceux qui financent le projet. - `t` : date du flux en années, qui fixe combien de fois on l’actualise. - `n` : durée de vie du projet, donc nombre de flux futurs additionnés.
+Avec: - `VAN` : enrichissement net des apporteurs de capitaux, mesuré en euros d’aujourd’hui. - `I_0` : investissement initial décaissé aujourd’hui, compté en négatif. - `CF_t` : flux de trésorerie net attendu à la fin de l’année `t`. - `k` : \\k\\ est le **taux d’actualisation**, le rendement minimal exigé par ceux qui financent le projet. - `t` : date du flux en années, qui fixe combien de fois on l’actualise. - `n` : durée de vie du projet, donc nombre de flux futurs additionnés.
 
 **Ce que calcule cette formule** : Cette formule calcule la valeur nette créée aujourd’hui par le projet, c’est-à-dire ce que rapportent ses flux futurs ramenés en euros d’aujourd’hui, moins ce qu’il coûte maintenant.
 
 #### Règle de décision
 
-| Résultat  | Interprétation                                    | Décision    |
-|-----------|---------------------------------------------------|-------------|
-| $VAN > 0$ | Le projet crée de la valeur au-delà du taux exigé | Accepter    |
-| $VAN = 0$ | Le projet rémunère exactement au taux exigé       | Indifférent |
-| $VAN < 0$ | Le projet ne couvre pas le rendement exigé        | Rejeter     |
+| Résultat     | Interprétation                                    | Décision    |
+|--------------|---------------------------------------------------|-------------|
+| \\VAN \> 0\\ | Le projet crée de la valeur au-delà du taux exigé | Accepter    |
+| \\VAN = 0\\  | Le projet rémunère exactement au taux exigé       | Indifférent |
+| \\VAN \< 0\\ | Le projet ne couvre pas le rendement exigé        | Rejeter     |
 
 Une VAN positive signifie que le projet rembourse la mise, rémunère les capitaux au taux exigé et laisse en plus un surplus, alors qu’une VAN négative signifie qu’il détruit de la valeur.
 
@@ -232,7 +232,7 @@ viewof dir_mult = Inputs.range([50, 150], {value: 100, step: 1, label: "Niveau d
 }
 ```
 
-Le panneau bleu, à gauche, représente une VAN telle qu’une fonction **décroissante** du taux $k$. Plus on exige un rendement élevé, moins les flux futurs pèsent aujourd’hui. Le point se déplace le long de la courbe quand vous bougez le curseur $k$.
+Le panneau bleu, à gauche, représente une VAN telle qu’une fonction **décroissante** du taux \\k\\. Plus on exige un rendement élevé, moins les flux futurs pèsent aujourd’hui. Le point se déplace le long de la courbe quand vous bougez le curseur \\k\\.
 
 Alors que le panneau vert, à droite, représente une VAN telle qu’une fonction **croissante** du niveau des flux. Plus le projet génère de trésorerie chaque année, plus il crée de valeur.
 
@@ -240,40 +240,37 @@ Les deux panneaux réagissent **simultanément** aux deux curseurs : la VAN dép
 
 > **IMPORTANT:**
 >
-> La **valeur actuelle nette** d’un projet est la différence entre la somme des flux de trésorerie futurs actualisés au taux exigé $k$ et l’investissement initial $I_0$. Elle mesure, en euros d’aujourd’hui, la richesse créée au-delà de la rémunération minimale des capitaux engagés.
+> La **valeur actuelle nette** d’un projet est la différence entre la somme des flux de trésorerie futurs actualisés au taux exigé \\k\\ et l’investissement initial \\I_0\\. Elle mesure, en euros d’aujourd’hui, la richesse créée au-delà de la rémunération minimale des capitaux engagés.
 
 ### 2.4 Exemple résolu
 
-Une imprimerie étudie une presse à **30 000 €** qui rapporterait **10 000 €**, **12 000 €** puis **14 000 €** sur 3 ans ; le taux exigé est $k = 10\,\%$.
+Une imprimerie étudie une presse à **30 000 €** qui rapporterait **10 000 €**, **12 000 €** puis **14 000 €** sur 3 ans ; le taux exigé est \\k = 10\\\\\\.
 
-$$VAN = -30\,000 + \frac{10\,000}{1{,}10} + \frac{12\,000}{1{,}10^2}
-+ \frac{14\,000}{1{,}10^3}$$
+\\VAN = -30\\000 + \frac{10\\000}{1{,}10} + \frac{12\\000}{1{,}10^2} + \frac{14\\000}{1{,}10^3}\\
 
-$$VAN = -30\,000 + 9\,090{,}91 + 9\,917{,}36 + 10\,518{,}41
-= -473{,}33 \text{ €}$$
+\\VAN = -30\\000 + 9\\090{,}91 + 9\\917{,}36 + 10\\518{,}41 = -473{,}33 \text{ €}\\
 
-La somme brute des flux (36 000 €) dépasse la mise, mais une fois actualisés ils ne valent que 29 526,67 € : $VAN < 0$, on **rejette** la presse.
+La somme brute des flux (36 000 €) dépasse la mise, mais une fois actualisés ils ne valent que 29 526,67 € : \\VAN \< 0\\, on **rejette** la presse.
 
 > **NOTE:**
 >
-> Une $VAN = 120\,000$ € signifie que le projet :
+> Une \\VAN = 120\\000\\ € signifie que le projet :
 >
-> 1.  **rembourse** l’investissement initial $I_0$ ;
-> 2.  **rémunère** les capitaux engagés au taux $k$ sur toute la durée ;
+> 1.  **rembourse** l’investissement initial \\I_0\\ ;
+> 2.  **rémunère** les capitaux engagés au taux \\k\\ sur toute la durée ;
 > 3.  **crée un surplus** de 120 000 € (exprimé en valeur d’aujourd’hui).
 >
 > Ce surplus enrichit les actionnaires : c’est la création de valeur.
 >
-> Pour la machine de l’atelier, $VAN = 9\,890{,}65$ € : les associés sont plus riches de ce montant s’ils investissent. **Si le taux exigé** $k$ augmente, la VAN diminue (à 12 %, elle tombe à environ 4 072 €) ; **si les flux annuels baissent, la VAN baisse aussi**. Tant qu’elle reste positive, la décision d’investir est justifiée.
+> Pour la machine de l’atelier, \\VAN = 9\\890{,}65\\ € : les associés sont plus riches de ce montant s’ils investissent. **Si le taux exigé \\k\\ augmente, la VAN diminue** (à 12 %, elle tombe à environ 4 072 €) ; **si les flux annuels baissent, la VAN baisse aussi**. Tant qu’elle reste positive, la décision d’investir est justifiée.
 
 > **CAUTION:**
 >
-> Supposons que le projet est financé entièrement par fonds propres au coût $k$. Les actionnaires investissent $I_0$ et reçoivent $CF_t$ chaque année. La VAN est exactement la valeur présente de leur enrichissement *au-delà* de ce qu’ils auraient obtenu en plaçant $I_0$ au taux $k$ :
+> Supposons que le projet est financé entièrement par fonds propres au coût \\k\\. Les actionnaires investissent \\I_0\\ et reçoivent \\CF_t\\ chaque année. La VAN est exactement la valeur présente de leur enrichissement *au-delà* de ce qu’ils auraient obtenu en plaçant \\I_0\\ au taux \\k\\ :
 >
-> $$VAN = \underbrace{-I_0}_{\text{mise initiale}}
-> + \underbrace{\sum \frac{CF_t}{(1+k)^t}}_{\text{VA des flux reçus}}$$
+> \\VAN = \underbrace{-I_0}\_{\text{mise initiale}} + \underbrace{\sum \frac{CF_t}{(1+k)^t}}\_{\text{VA des flux reçus}}\\
 >
-> Si $VAN > 0$, le projet rapporte *plus* que l’alternative de placement au taux $k$ — il crée de la valeur nette.
+> Si \\VAN \> 0\\, le projet rapporte *plus* que l’alternative de placement au taux \\k\\ — il crée de la valeur nette.
 
 > **WARNING:**
 >
@@ -289,7 +286,7 @@ La somme brute des flux (36 000 €) dépasse la mise, mais une fois actualisés
 
 > **NOTE:**
 >
-> $$IP = \frac{\text{VA des flux futurs}}{I_0} = 1 + \frac{VAN}{I_0}$$
+> \\IP = \frac{\text{VA des flux futurs}}{I_0} = 1 + \frac{VAN}{I_0}\\
 >
 > **Lecture :** l’IP mesure la valeur créée *par euro investi*. Il est utile quand le budget d’investissement est contraint et qu’il faut hiérarchiser des projets de tailles différentes.
 >
@@ -335,7 +332,7 @@ Recalculons la VAN de la machine (même tableau qu’en Séquence 2) pour plusie
 
 La VAN diminue quand le taux monte et change de signe entre 12 % et 16 %. Une interpolation linéaire entre ces deux points donne :
 
-$$12\,\% + 4\,\% \times \frac{4\,072}{4\,072 + 886} \approx 15{,}3\,\%$$
+\\12\\\\ + 4\\\\ \times \frac{4\\072}{4\\072 + 886} \approx 15{,}3\\\\\\
 
 Le calcul exact (par essais successifs ou avec un tableur) donne **15,24 %**.
 
@@ -349,11 +346,11 @@ Le calcul exact (par essais successifs ou avec un tableur) donne **15,24 %**.
 
 > **NOTE:**
 >
-> Le TRI est le taux $r$ qui **annule la VAN** :
+> Le TRI est le taux \\r\\ qui **annule la VAN** :
 >
-> $$0 = -I_0 + \sum_{t=1}^{n} \frac{CF_t}{(1+r)^t}$$
+> \\0 = -I_0 + \sum\_{t=1}^{n} \frac{CF_t}{(1+r)^t}\\
 >
-> **Règle de décision :** le projet est acceptable si $TRI > k$ (taux exigé).
+> **Règle de décision :** le projet est acceptable si \\TRI \> k\\ (taux exigé).
 
 > **NOTE:**
 >
@@ -374,19 +371,18 @@ Le calcul exact (par essais successifs ou avec un tableur) donne **15,24 %**.
 
 ### 3.3 Exemple résolu
 
-Un food-truck coûte **10 000 €** et rapporte **6 000 € par an pendant 2 ans**. On cherche $r$ tel que :
+Un food-truck coûte **10 000 €** et rapporte **6 000 € par an pendant 2 ans**. On cherche \\r\\ tel que :
 
-$$0 = -10\,000 + \frac{6\,000}{1+r} + \frac{6\,000}{(1+r)^2}$$
+\\0 = -10\\000 + \frac{6\\000}{1+r} + \frac{6\\000}{(1+r)^2}\\
 
-- À $r = 12\,\%$ : $VAN = +140{,}31$ € ;
-- À $r = 14\,\%$ : $VAN = -120{,}04$ €.
+- À \\r = 12\\\\\\ : \\VAN = +140{,}31\\ € ;
+- À \\r = 14\\\\\\ : \\VAN = -120{,}04\\ €.
 
 Par interpolation :
 
-$$TRI \approx 12\,\% + 2\,\% \times \frac{140{,}31}{140{,}31 + 120{,}04}
-\approx 13{,}08\,\%$$
+\\TRI \approx 12\\\\ + 2\\\\ \times \frac{140{,}31}{140{,}31 + 120{,}04} \approx 13{,}08\\\\\\
 
-(la résolution exacte donne $13{,}07\,\%$). Si le taux exigé est de 10 %, $TRI > k$ : le projet est acceptable.
+(la résolution exacte donne \\13{,}07\\\\\\). Si le taux exigé est de 10 %, \\TRI \> k\\ : le projet est acceptable.
 
 > **NOTE:**
 >
@@ -417,7 +413,7 @@ $$TRI \approx 12\,\% + 2\,\% \times \frac{140{,}31}{140{,}31 + 120{,}04}
 >
 > **4. Hypothèse de réinvestissement**
 >
-> Le TRI suppose implicitement que les flux intermédiaires sont réinvestis au taux $r$ lui-même — hypothèse souvent irréaliste si $r$ est élevé. La VAN suppose implicitement un réinvestissement au taux $k$, ce qui est plus réaliste (coût d’opportunité).
+> Le TRI suppose implicitement que les flux intermédiaires sont réinvestis au taux \\r\\ lui-même — hypothèse souvent irréaliste si \\r\\ est élevé. La VAN suppose implicitement un réinvestissement au taux \\k\\, ce qui est plus réaliste (coût d’opportunité).
 
 > **IMPORTANT:**
 >
@@ -524,10 +520,10 @@ viewof tri_kpct = Inputs.range([0, 50], {
 
 > **NOTE:**
 >
-> - La **courbe bleue** montre $VAN(k)$ : décroissante (un taux plus élevé pénalise les flux futurs). C’est le **profil de VAN** du projet.
-> - Le **point rouge** marque le TRI : c’est l’**abscisse où la courbe coupe l’axe horizontal**, le taux auquel $VAN = 0$ (ici environ 21,68 %).
+> - La **courbe bleue** montre \\VAN(k)\\ : décroissante (un taux plus élevé pénalise les flux futurs). C’est le **profil de VAN** du projet.
+> - Le **point rouge** marque le TRI : c’est l’**abscisse où la courbe coupe l’axe horizontal**, le taux auquel \\VAN = 0\\ (ici environ 21,68 %).
 > - Le **point jaune** marque la VAN au taux choisi par le curseur.
-> - La zone ombrée au-dessus de la ligne grise ($VAN > 0$) correspond aux taux exigés pour lesquels le projet est acceptable : tous ceux inférieurs au TRI.
+> - La zone ombrée au-dessus de la ligne grise (\\VAN \> 0\\) correspond aux taux exigés pour lesquels le projet est acceptable : tous ceux inférieurs au TRI.
 > - Choix technique (T-IV) : OJS, car le TRI se calcule par bissection en JavaScript pur.
 
 ------------------------------------------------------------------------
@@ -557,9 +553,9 @@ viewof tri_kpct = Inputs.range([0, 50], {
 | 5     | —             | —              | 12 000 €       | 60 000 €        |
 | 6     | —             | —              | 12 000 €       | 72 000 €        |
 
-Rapide récupère sa mise en **2 ans** pile. Durable a récupéré 36 000 € après 3 ans ; il lui manque 4 000 €, soit $4\,000 / 12\,000 \approx 0{,}33$ année : **3,33 ans**. Le banquier aurait raison… en apparence.
+Rapide récupère sa mise en **2 ans** pile. Durable a récupéré 36 000 € après 3 ans ; il lui manque 4 000 €, soit \\4\\000 / 12\\000 \approx 0{,}33\\ année : **3,33 ans**. Le banquier aurait raison… en apparence.
 
-**Étape 2 — Cumul des flux actualisés à 8 %.** On refait le même cumul avec les flux exprimés en euros d’aujourd’hui (flux $/ 1{,}08^t$) :
+**Étape 2 — Cumul des flux actualisés à 8 %.** On refait le même cumul avec les flux exprimés en euros d’aujourd’hui (flux \\/ 1{,}08^t\\) :
 
 | Année | Rapide : VA cumulée | Durable : VA cumulée |
 |-------|---------------------|----------------------|
@@ -570,29 +566,29 @@ Rapide récupère sa mise en **2 ans** pile. Durable a récupéré 36 000 € ap
 | 5     | —                   | **47 913 €**         |
 | 6     | —                   | 55 475 €             |
 
-En euros d’aujourd’hui, Rapide **ne récupère jamais** ses 40 000 € : il s’arrête à 39 634 €, soit $VAN = -366$ €. Durable franchit 40 000 € au cours de la 5ᵉ année : il manque $40\,000 - 39\,746 = 254$ € sur les 8 167 € actualisés de l’année 5, soit **≈ 4,03 ans** ; au total, $VAN = +15\,475$ €.
+En euros d’aujourd’hui, Rapide **ne récupère jamais** ses 40 000 € : il s’arrête à 39 634 €, soit \\VAN = -366\\ €. Durable franchit 40 000 € au cours de la 5ᵉ année : il manque \\40\\000 - 39\\746 = 254\\ € sur les 8 167 € actualisés de l’année 5, soit **≈ 4,03 ans** ; au total, \\VAN = +15\\475\\ €.
 
 **Réponse :** non. Le projet qui rembourse le plus vite (Rapide) détruit de la valeur ; c’est Durable, plus lent à rembourser, qui enrichit l’entreprise.
 
 > **TIP:**
 >
-> Dans les deux tableaux, on cherche **la première date où le cumul atteint** $I_0$, en interpolant à l’intérieur de l’année de franchissement. Avec les flux bruts, on obtient un délai simple ; avec les flux actualisés, un délai actualisé, toujours plus long. Remarquez aussi ce que le délai **ne voit pas** : les flux qui arrivent après le remboursement (les années 5 et 6 de Durable).
+> Dans les deux tableaux, on cherche **la première date où le cumul atteint \\I_0\\**, en interpolant à l’intérieur de l’année de franchissement. Avec les flux bruts, on obtient un délai simple ; avec les flux actualisés, un délai actualisé, toujours plus long. Remarquez aussi ce que le délai **ne voit pas** : les flux qui arrivent après le remboursement (les années 5 et 6 de Durable).
 
 ### 4.2 A. Délai de récupération simple (DRS)
 
-Le DRS est le temps nécessaire pour récupérer $I_0$ grâce aux flux cumulés :
+Le DRS est le temps nécessaire pour récupérer \\I_0\\ grâce aux flux cumulés :
 
-$$DRS : \quad \sum_{t=1}^{DRS} CF_t \geq I_0$$
+\\DRS : \quad \sum\_{t=1}^{DRS} CF_t \geq I_0\\
 
 ### 4.3 B. Délai de récupération actualisé (DRA)
 
-Même logique, mais avec des flux préalablement actualisés au taux $k$ :
+Même logique, mais avec des flux préalablement actualisés au taux \\k\\ :
 
-$$DRA : \quad \sum_{t=1}^{DRA} \frac{CF_t}{(1+k)^t} \geq I_0$$
+\\DRA : \quad \sum\_{t=1}^{DRA} \frac{CF_t}{(1+k)^t} \geq I_0\\
 
 > **IMPORTANT:**
 >
-> Le **délai de récupération** est la durée au bout de laquelle le cumul des flux de trésorerie égale l’investissement initial $I_0$. Il est **simple** (DRS) si les flux sont cumulés tels quels, **actualisé** (DRA) s’ils sont d’abord actualisés au taux $k$. Si le cumul n’atteint jamais $I_0$, le délai n’existe pas.
+> Le **délai de récupération** est la durée au bout de laquelle le cumul des flux de trésorerie égale l’investissement initial \\I_0\\. Il est **simple** (DRS) si les flux sont cumulés tels quels, **actualisé** (DRA) s’ils sont d’abord actualisés au taux \\k\\. Si le cumul n’atteint jamais \\I_0\\, le délai n’existe pas.
 
 > **NOTE:**
 >
@@ -613,7 +609,7 @@ $$DRA : \quad \sum_{t=1}^{DRA} \frac{CF_t}{(1+k)^t} \geq I_0$$
 
 ### 4.4 Exemple résolu
 
-Un projet coûte **10 000 €** et rapporte **4 000 €**, **5 000 €** puis **6 000 €** ; $k = 10\,\%$.
+Un projet coûte **10 000 €** et rapporte **4 000 €**, **5 000 €** puis **6 000 €** ; \\k = 10\\\\\\.
 
 | Année | Flux    | Cumul    | VA du flux | VA cumulée  |
 |-------|---------|----------|------------|-------------|
@@ -621,8 +617,8 @@ Un projet coûte **10 000 €** et rapporte **4 000 €**, **5 000 €** puis **
 | 2     | 5 000 € | 9 000 €  | 4 132,23 € | 7 768,60 €  |
 | 3     | 6 000 € | 15 000 € | 4 507,89 € | 12 276,48 € |
 
-- $DRS = 2 + \dfrac{10\,000 - 9\,000}{6\,000} \approx 2{,}17$ ans ;
-- $DRA = 2 + \dfrac{10\,000 - 7\,768{,}60}{4\,507{,}89} \approx 2{,}50$ ans.
+- \\DRS = 2 + \dfrac{10\\000 - 9\\000}{6\\000} \approx 2{,}17\\ ans ;
+- \\DRA = 2 + \dfrac{10\\000 - 7\\768{,}60}{4\\507{,}89} \approx 2{,}50\\ ans.
 
 Le délai actualisé est plus long d’environ 4 mois : actualiser réduit le poids des flux, donc il faut attendre plus longtemps pour couvrir la mise.
 
@@ -640,7 +636,7 @@ Lorsque deux projets mutuellement exclusifs ont des durées différentes, la VAN
 
 > **TIP:**
 >
-> $$AE = VAN \times \frac{k}{1-(1+k)^{-n}}$$
+> \\AE = VAN \times \frac{k}{1-(1+k)^{-n}}\\
 >
 > **Lecture :** l’AE est la rente annuelle constante équivalente à la VAN du projet. Elle permet de comparer des projets de durées différentes sur une base annuelle homogène.
 
@@ -661,7 +657,7 @@ Lorsque deux projets mutuellement exclusifs ont des durées différentes, la VAN
 
 > **NOTE:**
 >
-> Le délai répond à la question « quand retrouve-t-on sa mise ? », la VAN à « combien s’enrichit-on ? ». Pour la PME, Rapide (DRS 2 ans) et Durable (DRS 3,33 ans) ne durent pas autant (3 ans contre 6 ans) : on les compare donc aussi par l’annuité équivalente à 8 %, soit environ **−142 € par an** pour Rapide contre **+3 347 € par an** pour Durable. **Si le taux** $k$ augmente, le DRA s’allonge et la VAN diminue ; **si les flux tardifs grossissent, la VAN augmente sans que le DRS ne bouge**. Le délai sert de garde-fou de liquidité (écarter un projet trop long pour une trésorerie serrée) ; le choix final se fait sur la VAN ou l’AE.
+> Le délai répond à la question « quand retrouve-t-on sa mise ? », la VAN à « combien s’enrichit-on ? ». Pour la PME, Rapide (DRS 2 ans) et Durable (DRS 3,33 ans) ne durent pas autant (3 ans contre 6 ans) : on les compare donc aussi par l’annuité équivalente à 8 %, soit environ **−142 € par an** pour Rapide contre **+3 347 € par an** pour Durable. **Si le taux \\k\\ augmente, le DRA s’allonge et la VAN diminue** ; **si les flux tardifs grossissent, la VAN augmente sans que le DRS ne bouge**. Le délai sert de garde-fou de liquidité (écarter un projet trop long pour une trésorerie serrée) ; le choix final se fait sur la VAN ou l’AE.
 
 > **WARNING:**
 >
@@ -691,13 +687,13 @@ Lorsque deux projets mutuellement exclusifs ont des durées différentes, la VAN
 
 **Hypothèse de décomposition.** Pour relier le flux aux ventes, il faut savoir d’où viennent les 15 000 €. Supposons que chaque pièce dégage une **marge unitaire de 12 €** et que la machine entraîne **9 000 € de charges fixes par an** (maintenance, assurance, opérateur) :
 
-$$2\,000 \times 12 - 9\,000 = 15\,000 \text{ € par an}$$
+\\2\\000 \times 12 - 9\\000 = 15\\000 \text{ € par an}\\
 
 **Étape 1 — Ventes −20 %.** On vend 1 600 pièces au lieu de 2 000. Les charges fixes, elles, ne baissent pas :
 
-$$1\,600 \times 12 - 9\,000 = 10\,200 \text{ € par an}$$
+\\1\\600 \times 12 - 9\\000 = 10\\200 \text{ € par an}\\
 
-La somme des 5 facteurs d’actualisation à 8 % vaut $3{,}9927$ (total de la colonne « Facteur » en Séquence 2), d’où :
+La somme des 5 facteurs d’actualisation à 8 % vaut \\3{,}9927\\ (total de la colonne « Facteur » en Séquence 2), d’où :
 
 | Volume annuel        | Flux annuel | VA des flux | VAN          |
 |----------------------|-------------|-------------|--------------|
@@ -708,9 +704,7 @@ Une baisse de 20 % des ventes fait chuter le flux de 32 % (effet de levier des c
 
 **Étape 2 — Volume seuil.** Quel flux annuel rend la VAN nulle ?
 
-$$\text{flux seuil} = \frac{50\,000}{3{,}9927} \approx 12\,523 \text{ €}
-\quad \Rightarrow \quad
-\text{volume seuil} = \frac{12\,523 + 9\,000}{12} \approx 1\,794 \text{ pièces}$$
+\\\text{flux seuil} = \frac{50\\000}{3{,}9927} \approx 12\\523 \text{ €} \quad \Rightarrow \quad \text{volume seuil} = \frac{12\\523 + 9\\000}{12} \approx 1\\794 \text{ pièces}\\
 
 **Réponse :** non, le projet ne tiendrait pas une baisse de 20 %. Il ne supporte qu’une baisse d’environ **10 %** des ventes (1 794 pièces au lieu de 2 000) avant de détruire de la valeur.
 
@@ -720,7 +714,7 @@ $$\text{flux seuil} = \frac{50\,000}{3{,}9927} \approx 12\,523 \text{ €}
 >
 > 1.  faire varier **une seule hypothèse** (le volume) et regarder la VAN : c’est l’**analyse de sensibilité** ;
 > 2.  chercher la valeur de cette hypothèse qui **annule la VAN** : c’est la **valeur seuil** ;
-> 3.  si l’on attache une probabilité à chaque volume possible, on peut résumer les VAN par leur **moyenne** et leur **dispersion** : c’est l’**analyse par scénarios**, avec $E(VAN)$ et $\sigma(VAN)$.
+> 3.  si l’on attache une probabilité à chaque volume possible, on peut résumer les VAN par leur **moyenne** et leur **dispersion** : c’est l’**analyse par scénarios**, avec \\E(VAN)\\ et \\\sigma(VAN)\\.
 
 ### 5.2 A. Analyse de sensibilité
 
@@ -731,10 +725,10 @@ Variables typiquement testées :
 - volume de ventes ;
 - prix de vente unitaire ;
 - coût variable unitaire ;
-- investissement initial $I_0$ ;
+- investissement initial \\I_0\\ ;
 - besoin en fonds de roulement ;
 - valeur résiduelle ;
-- taux d’actualisation $k$.
+- taux d’actualisation \\k\\.
 
 #### Démonstration interactive — Sensibilité de la VAN de la machine
 
@@ -881,21 +875,21 @@ sens_p = sens_ajuste(sens_BASE, {
 
 > **NOTE:**
 >
-> - Curseurs à 0 %, on retrouve le cas central de la machine : flux de 15 000 € par an, $VAN \approx 9\,891$ € et un **volume seuil d’environ 1 794 pièces**, soit une marge de sécurité d’environ 10 %.
+> - Curseurs à 0 %, on retrouve le cas central de la machine : flux de 15 000 € par an, \\VAN \approx 9\\891\\ € et un **volume seuil d’environ 1 794 pièces**, soit une marge de sécurité d’environ 10 %.
 > - Placez le curseur « Volume vendu » sur −20 % : la VAN tombe à environ −9 274 €, comme dans l’exploration numérique.
 > - Le **diagramme en tornade** fait varier un seul facteur à la fois de ±20 % : les barres les plus longues (en haut) désignent les hypothèses à sécuriser en priorité. Volume et marge unitaire pèsent autant, car la recette dépend de leur produit.
-> - Le **tableau des scénarios** applique au volume affiché les coefficients 0,80 / 1 / 1,15 avec les probabilités 0,25 / 0,50 / 0,25 de l’exemple résolu ci-dessous, et en déduit $E(VAN)$ et $\sigma(VAN)$.
+> - Le **tableau des scénarios** applique au volume affiché les coefficients 0,80 / 1 / 1,15 avec les probabilités 0,25 / 0,50 / 0,25 de l’exemple résolu ci-dessous, et en déduit \\E(VAN)\\ et \\\sigma(VAN)\\.
 > - Choix technique (T-IV) : OJS, car l’analyse balaie des boucles de scénarios, calculables en JavaScript pur.
 
 ### 5.3 B. Valeur seuil (break-even)
 
-Pour chaque hypothèse, on cherche la valeur critique qui rend $VAN = 0$ :
+Pour chaque hypothèse, on cherche la valeur critique qui rend \\VAN = 0\\ :
 
 | Valeur seuil | Question |
 |----|----|
 | Prix minimal | En dessous de quel prix le projet n’est-il plus rentable ? |
 | Volume minimal | Combien d’unités faut-il vendre au minimum ? |
-| $I_0$ maximal | Jusqu’à quel investissement initial le projet reste-t-il rentable ? |
+| \\I_0\\ maximal | Jusqu’à quel investissement initial le projet reste-t-il rentable ? |
 | Taux critique | Au-delà de quel taux la VAN devient-elle négative ? (= TRI) |
 
 > **IMPORTANT:**
@@ -908,25 +902,25 @@ On construit trois scénarios cohérents (plusieurs hypothèses varient ensemble
 
 | Scénario   | Description                        | Probabilité |
 |------------|------------------------------------|-------------|
-| Pessimiste | Toutes les hypothèses défavorables | $p_1$       |
-| Central    | Hypothèses de référence            | $p_2$       |
-| Optimiste  | Toutes les hypothèses favorables   | $p_3$       |
+| Pessimiste | Toutes les hypothèses défavorables | \\p_1\\     |
+| Central    | Hypothèses de référence            | \\p_2\\     |
+| Optimiste  | Toutes les hypothèses favorables   | \\p_3\\     |
 
 > **TIP:**
 >
 > **Espérance :**
 >
-> $$E(VAN) = \sum_{s=1}^{m} p_s \cdot VAN_s$$
+> \\E(VAN) = \sum\_{s=1}^{m} p_s \cdot VAN_s\\
 >
 > **Variance :**
 >
-> $$\sigma^2(VAN) = \sum_{s=1}^{m} p_s \cdot (VAN_s - E(VAN))^2$$
+> \\\sigma^2(VAN) = \sum\_{s=1}^{m} p_s \cdot (VAN_s - E(VAN))^2\\
 >
 > **Écart-type :**
 >
-> $$\sigma(VAN) = \sqrt{\sigma^2(VAN)}$$
+> \\\sigma(VAN) = \sqrt{\sigma^2(VAN)}\\
 >
-> **Lecture :** $E(VAN)$ mesure la rentabilité moyenne espérée ; $\sigma(VAN)$ mesure la dispersion — c’est une mesure du risque.
+> **Lecture :** \\E(VAN)\\ mesure la rentabilité moyenne espérée ; \\\sigma(VAN)\\ mesure la dispersion — c’est une mesure du risque.
 
 > **NOTE:**
 >
@@ -950,19 +944,17 @@ On construit trois scénarios cohérents (plusieurs hypothèses varient ensemble
 
 Pour la machine, on retient trois scénarios de volume (même marge de 12 € et mêmes charges fixes de 9 000 €) :
 
-| Scénario   | Volume | Flux annuel | $VAN_s$     | $p_s$ |
-|------------|--------|-------------|-------------|-------|
-| Pessimiste | 1 600  | 10 200 €    | −9 274,36 € | 0,25  |
-| Central    | 2 000  | 15 000 €    | 9 890,65 €  | 0,50  |
-| Optimiste  | 2 300  | 18 600 €    | 24 264,41 € | 0,25  |
+| Scénario   | Volume | Flux annuel | \\VAN_s\\   | \\p_s\\ |
+|------------|--------|-------------|-------------|---------|
+| Pessimiste | 1 600  | 10 200 €    | −9 274,36 € | 0,25    |
+| Central    | 2 000  | 15 000 €    | 9 890,65 €  | 0,50    |
+| Optimiste  | 2 300  | 18 600 €    | 24 264,41 € | 0,25    |
 
-$$E(VAN) = 0{,}25 \times (-9\,274{,}36) + 0{,}50 \times 9\,890{,}65
-+ 0{,}25 \times 24\,264{,}41 \approx 8\,692{,}84 \text{ €}$$
+\\E(VAN) = 0{,}25 \times (-9\\274{,}36) + 0{,}50 \times 9\\890{,}65 + 0{,}25 \times 24\\264{,}41 \approx 8\\692{,}84 \text{ €}\\
 
-$$\sigma^2(VAN) = 0{,}25 \times (-17\,967{,}20)^2 + 0{,}50 \times
-(1\,197{,}81)^2 + 0{,}25 \times (15\,571{,}57)^2 \approx 142\,040\,891$$
+\\\sigma^2(VAN) = 0{,}25 \times (-17\\967{,}20)^2 + 0{,}50 \times (1\\197{,}81)^2 + 0{,}25 \times (15\\571{,}57)^2 \approx 142\\040\\891\\
 
-$$\sigma(VAN) = \sqrt{142\,040\,891} \approx 11\,918 \text{ €}$$
+\\\sigma(VAN) = \sqrt{142\\040\\891} \approx 11\\918 \text{ €}\\
 
 La VAN espérée est positive, mais l’écart-type dépasse la moyenne et la probabilité de VAN négative est de **25 %** (scénario pessimiste).
 
@@ -973,16 +965,15 @@ La VAN espérée est positive, mais l’écart-type dépasse la moyenne et la pr
 > Examinez toujours :
 >
 > - le **scénario défavorable** (quelle est la perte maximale ?) ;
-> - l’**amplitude** des résultats ($VAN_{max} - VAN_{min}$) ;
-> - la **probabilité de VAN négative** ($\sum p_s$ pour les scénarios où $VAN_s < 0$) ;
+> - l’**amplitude** des résultats (\\VAN\_{max} - VAN\_{min}\\) ;
+> - la **probabilité de VAN négative** (\\\sum p_s\\ pour les scénarios où \\VAN_s \< 0\\) ;
 > - la **capacité financière** de l’entreprise à absorber un échec.
 >
-> Un projet avec $E(VAN) = 100\,000$ € et $\sigma = 80\,000$ € est très différent d’un projet avec $E(VAN) = 100\,000$ € et $\sigma = 10\,000$ €.
+> Un projet avec \\E(VAN) = 100\\000\\ € et \\\sigma = 80\\000\\ € est très différent d’un projet avec \\E(VAN) = 100\\000\\ € et \\\sigma = 10\\000\\ €.
 
 > **NOTE:**
 >
-> La machine crée de la valeur « en moyenne » (environ 8 700 €), mais sa marge de sécurité sur les ventes n’est que d’environ 10 %. **Si le volume baisse de 1 %, soit 20 pièces, la VAN perd environ 960 €** ($20 \times 12 \times
-> 3{,}9927$) ; **si les charges fixes augmentent, le volume seuil monte** et la marge de sécurité fond. Avant d’investir, les associés doivent donc se demander s’ils peuvent absorber le scénario pessimiste (−9 274 €), ou réduire le risque : contrat de volume avec un client, location plutôt qu’achat, test commercial préalable.
+> La machine crée de la valeur « en moyenne » (environ 8 700 €), mais sa marge de sécurité sur les ventes n’est que d’environ 10 %. **Si le volume baisse de 1 %, soit 20 pièces, la VAN perd environ 960 €** (\\20 \times 12 \times 3{,}9927\\) ; **si les charges fixes augmentent, le volume seuil monte** et la marge de sécurité fond. Avant d’investir, les associés doivent donc se demander s’ils peuvent absorber le scénario pessimiste (−9 274 €), ou réduire le risque : contrat de volume avec un client, location plutôt qu’achat, test commercial préalable.
 
 > **WARNING:**
 >
@@ -1022,65 +1013,61 @@ La VAN espérée est positive, mais l’écart-type dépasse la moyenne et la pr
 
 ### 6.1 Étape 1 — Modélisation des flux
 
-**Flux initial (**$t = 0$) :
+**Flux initial (\\t = 0\\) :**
 
-$$I_0 = 850\,000 + 50\,000 + 40\,000 = 940\,000 \text{ €}$$
+\\I_0 = 850\\000 + 50\\000 + 40\\000 = 940\\000 \text{ €}\\
 
-**Flux annuels d’exploitation (**$t = 1$ à $5$) :
+**Flux annuels d’exploitation (\\t = 1\\ à \\5\\) :**
 
-Économies nettes avant amortissement : $280\,000 - 30\,000 = 250\,000$ €
+Économies nettes avant amortissement : \\280\\000 - 30\\000 = 250\\000\\ €
 
-Dotation annuelle : $(850\,000 + 50\,000) / 5 = 180\,000$ €
+Dotation annuelle : \\(850\\000 + 50\\000) / 5 = 180\\000\\ €
 
-Résultat d’exploitation : $250\,000 - 180\,000 = 70\,000$ €
+Résultat d’exploitation : \\250\\000 - 180\\000 = 70\\000\\ €
 
-Impôt (25 %) : $17\,500$ €
+Impôt (25 %) : \\17\\500\\ €
 
-Résultat net : $52\,500$ €
+Résultat net : \\52\\500\\ €
 
-$$CF_t = 52\,500 + 180\,000 = 232\,500 \text{ €/an}$$
+\\CF_t = 52\\500 + 180\\000 = 232\\500 \text{ €/an}\\
 
-**Flux terminal (**$t = 5$) :
+**Flux terminal (\\t = 5\\) :**
 
-$$CF_5^{\text{total}} = 232\,500 + 60\,000 + 40\,000 = 332\,500 \text{ €}$$
+\\CF_5^{\text{total}} = 232\\500 + 60\\000 + 40\\000 = 332\\500 \text{ €}\\
 
 *(valeur résiduelle + récupération du BFR)*
 
 ### 6.2 Étape 2 — Évaluation
 
-$$VAN = -940\,000 + 232\,500 \times \frac{1-(1{,}08)^{-4}}{0{,}08}
-+ \frac{332\,500}{(1{,}08)^5}$$
+\\VAN = -940\\000 + 232\\500 \times \frac{1-(1{,}08)^{-4}}{0{,}08} + \frac{332\\500}{(1{,}08)^5}\\
 
-$$= -940\,000 + 232\,500 \times 3{,}3121 + 332\,500 \times 0{,}6806$$
+\\= -940\\000 + 232\\500 \times 3{,}3121 + 332\\500 \times 0{,}6806\\
 
-$$= -940\,000 + 770\,063 + 226\,300 \approx 56\,363 \text{ €}$$
+\\= -940\\000 + 770\\063 + 226\\300 \approx 56\\363 \text{ €}\\
 
-$VAN \approx 56\,363 > 0$ → le projet crée de la valeur.
+\\VAN \approx 56\\363 \> 0\\ → le projet crée de la valeur.
 
-$$IP = 1 + \frac{56\,363}{940\,000} \approx 1{,}060$$
+\\IP = 1 + \frac{56\\363}{940\\000} \approx 1{,}060\\
 
-**TRI :** résolution numérique → $TRI \approx 9{,}5\,\%$
+**TRI :** résolution numérique → \\TRI \approx 9{,}5\\\\\\
 
 **Délai de récupération simple :**
 
-$CF$ cumulés : $232\,500$ (an 1), $465\,000$ (an 2), $697\,500$ (an 3), $930\,000$ (an 4), $1\,262\,500$ (an 5)
+\\CF\\ cumulés : \\232\\500\\ (an 1), \\465\\000\\ (an 2), \\697\\500\\ (an 3), \\930\\000\\ (an 4), \\1\\262\\500\\ (an 5)
 
-$DRS \approx 4{,}04$ ans (légèrement supérieur à 4 ans)
+\\DRS \approx 4{,}04\\ ans (légèrement supérieur à 4 ans)
 
 ### 6.3 Étape 3 — Analyse du risque
 
-| Scénario   | Économies    | $VAN$      | Probabilité |
+| Scénario   | Économies    | \\VAN\\    | Probabilité |
 |------------|--------------|------------|-------------|
 | Pessimiste | 200 000 €/an | −138 000 € | 25 %        |
 | Central    | 280 000 €/an | +56 000 €  | 50 %        |
 | Optimiste  | 360 000 €/an | +250 000 € | 25 %        |
 
-$$E(VAN) = 0{,}25 \times (-138\,000) + 0{,}50 \times 56\,000
-+ 0{,}25 \times 250\,000 = 55\,000 \text{ €}$$
+\\E(VAN) = 0{,}25 \times (-138\\000) + 0{,}50 \times 56\\000 + 0{,}25 \times 250\\000 = 55\\000 \text{ €}\\
 
-$$\sigma(VAN) = \sqrt{0{,}25 \times (-138\,000 - 55\,000)^2
-+ 0{,}50 \times (56\,000 - 55\,000)^2
-+ 0{,}25 \times (250\,000 - 55\,000)^2} \approx 136\,000 \text{ €}$$
+\\\sigma(VAN) = \sqrt{0{,}25 \times (-138\\000 - 55\\000)^2 + 0{,}50 \times (56\\000 - 55\\000)^2 + 0{,}25 \times (250\\000 - 55\\000)^2} \approx 136\\000 \text{ €}\\
 
 Variable critique : les **économies réalisées**. Une baisse de 30 % (de 280 000 € à 196 000 €) fait basculer la VAN en négatif.
 
@@ -1146,12 +1133,11 @@ Le fichier [**modele-choix-investissement.xlsx**](./modele-choix-investissement.
 >
 > **VAN :**
 >
-> $$VAN = -80\,000 + \frac{30\,000}{1{,}1} + \frac{35\,000}{1{,}1^2}
-> + \frac{40\,000}{1{,}1^3}$$
+> \\VAN = -80\\000 + \frac{30\\000}{1{,}1} + \frac{35\\000}{1{,}1^2} + \frac{40\\000}{1{,}1^3}\\
 >
-> $$= -80\,000 + 27\,273 + 28\,926 + 30\,053 = +6\,252 \text{ €}$$
+> \\= -80\\000 + 27\\273 + 28\\926 + 30\\053 = +6\\252 \text{ €}\\
 >
-> $VAN > 0$ → projet acceptable.
+> \\VAN \> 0\\ → projet acceptable.
 >
 > **DRS :**
 >
@@ -1159,7 +1145,7 @@ Le fichier [**modele-choix-investissement.xlsx**](./modele-choix-investissement.
 >
 > Le seuil de 80 000 € est dépassé entre l’an 2 et l’an 3.
 >
-> $$DRS = 2 + \frac{80\,000 - 65\,000}{40\,000} = 2 + 0{,}375 = 2{,}375 \text{ ans}$$
+> \\DRS = 2 + \frac{80\\000 - 65\\000}{40\\000} = 2 + 0{,}375 = 2{,}375 \text{ ans}\\
 
 ------------------------------------------------------------------------
 
@@ -1181,26 +1167,23 @@ Le fichier [**modele-choix-investissement.xlsx**](./modele-choix-investissement.
 
 > **CAUTION:**
 >
-> **Projet A (**$n = 3$ ans) :
+> **Projet A (\\n = 3\\ ans) :**
 >
-> $$VAN_A = -100\,000 + 50\,000 \times \frac{1-(1{,}12)^{-3}}{0{,}12}
-> = -100\,000 + 50\,000 \times 2{,}4018 = +20\,090 \text{ €}$$
+> \\VAN_A = -100\\000 + 50\\000 \times \frac{1-(1{,}12)^{-3}}{0{,}12} = -100\\000 + 50\\000 \times 2{,}4018 = +20\\090 \text{ €}\\
 >
-> $$AE_A = 20\,090 \times \frac{0{,}12}{1-(1{,}12)^{-3}} = 20\,090 \times 0{,}4163 \approx 8\,360 \text{ €/an}$$
+> \\AE_A = 20\\090 \times \frac{0{,}12}{1-(1{,}12)^{-3}} = 20\\090 \times 0{,}4163 \approx 8\\360 \text{ €/an}\\
 >
-> **Projet B (**$n = 4$ ans) :
+> **Projet B (\\n = 4\\ ans) :**
 >
-> $$VAN_B = -150\,000 + \frac{40\,000}{1{,}12} + \frac{60\,000}{1{,}12^2}
-> + \frac{80\,000}{1{,}12^3} + \frac{60\,000}{1{,}12^4}$$
+> \\VAN_B = -150\\000 + \frac{40\\000}{1{,}12} + \frac{60\\000}{1{,}12^2} + \frac{80\\000}{1{,}12^3} + \frac{60\\000}{1{,}12^4}\\
 >
-> $$= -150\,000 + 35\,714 + 47\,832 + 56\,966 + 38\,131 = +28\,643 \text{ €}$$
+> \\= -150\\000 + 35\\714 + 47\\832 + 56\\966 + 38\\131 = +28\\643 \text{ €}\\
 >
-> $$AE_B = 28\,643 \times \frac{0{,}12}{1-(1{,}12)^{-4}}
-> = 28\,643 \times 0{,}3292 \approx 9\,431 \text{ €/an}$$
+> \\AE_B = 28\\643 \times \frac{0{,}12}{1-(1{,}12)^{-4}} = 28\\643 \times 0{,}3292 \approx 9\\431 \text{ €/an}\\
 >
 > **Recommandation :**
 >
-> La VAN absolue favorise B ($28\,643 > 20\,090$). L’annuité équivalente confirme ce classement ($9\,431 > 8\,360$). Choisir le **Projet B**.
+> La VAN absolue favorise B (\\28\\643 \> 20\\090\\). L’annuité équivalente confirme ce classement (\\9\\431 \> 8\\360\\). Choisir le **Projet B**.
 
 ------------------------------------------------------------------------
 
@@ -1238,32 +1221,31 @@ Une PME du secteur agroalimentaire envisage d’acquérir une nouvelle ligne d�
 
 > **CAUTION:**
 >
-> **1. Flux initial :** $I_0 = 500\,000 + 20\,000 + 30\,000 = 550\,000$ €
+> **1. Flux initial :** \\I_0 = 500\\000 + 20\\000 + 30\\000 = 550\\000\\ €
 >
-> **Dotation annuelle :** $(500\,000 + 20\,000) / 6 \approx 86\,667$ €
+> **Dotation annuelle :** \\(500\\000 + 20\\000) / 6 \approx 86\\667\\ €
 >
-> **Flux d’exploitation (scénario central) :** Revenus nets : $180\,000 - 60\,000 = 120\,000$ € Résultat d’exploitation : $120\,000 - 86\,667 = 33\,333$ € Impôt : $8\,333$ € Résultat net : $25\,000$ € $CF_t = 25\,000 + 86\,667 = 111\,667$ €/an
+> **Flux d’exploitation (scénario central) :** Revenus nets : \\180\\000 - 60\\000 = 120\\000\\ € Résultat d’exploitation : \\120\\000 - 86\\667 = 33\\333\\ € Impôt : \\8\\333\\ € Résultat net : \\25\\000\\ € \\CF_t = 25\\000 + 86\\667 = 111\\667\\ €/an
 >
-> **Flux terminal :** $CF_6^{\text{total}} = 111\,667 + 40\,000 + 30\,000 = 181\,667$ €
+> **Flux terminal :** \\CF_6^{\text{total}} = 111\\667 + 40\\000 + 30\\000 = 181\\667\\ €
 >
-> **2. VAN centrale :** $$VAN = -550\,000 + 111\,667 \times \frac{1-(1{,}09)^{-5}}{0{,}09}
-> + \frac{181\,667}{(1{,}09)^6}$$ $$\approx -550\,000 + 111\,667 \times 3{,}8897 + 181\,667 \times 0{,}5963$$ $$\approx -550\,000 + 434\,325 + 108\,286 \approx -7\,389 \text{ €}$$
+> **2. VAN centrale :** \\VAN = -550\\000 + 111\\667 \times \frac{1-(1{,}09)^{-5}}{0{,}09} + \frac{181\\667}{(1{,}09)^6}\\ \\\approx -550\\000 + 111\\667 \times 3{,}8897 + 181\\667 \times 0{,}5963\\ \\\approx -550\\000 + 434\\325 + 108\\286 \approx -7\\389 \text{ €}\\
 >
-> $VAN < 0$ dans le scénario central (légèrement) → projet à risque.
+> \\VAN \< 0\\ dans le scénario central (légèrement) → projet à risque.
 >
-> $TRI \approx 8{,}4\,\%$ (légèrement inférieur au taux exigé de 9 %)
+> \\TRI \approx 8{,}4\\\\\\ (légèrement inférieur au taux exigé de 9 %)
 >
 > **3–4. Scénarios :**
 >
-> | Scénario   | $VAN$      | $p$  | $p \times VAN$ |
-> |------------|------------|------|----------------|
-> | Pessimiste | −120 000 € | 30 % | −36 000 €      |
-> | Central    | −7 000 €   | 50 % | −3 500 €       |
-> | Optimiste  | +106 000 € | 20 % | +21 200 €      |
+> | Scénario   | \\VAN\\    | \\p\\ | \\p \times VAN\\ |
+> |------------|------------|-------|------------------|
+> | Pessimiste | −120 000 € | 30 %  | −36 000 €        |
+> | Central    | −7 000 €   | 50 %  | −3 500 €         |
+> | Optimiste  | +106 000 € | 20 %  | +21 200 €        |
 >
-> $E(VAN) \approx -18\,300$ € → en espérance, le projet détruit de la valeur.
+> \\E(VAN) \approx -18\\300\\ € → en espérance, le projet détruit de la valeur.
 >
-> **5. Valeur seuil :** revenus seuil ≈ 186 000 €/an pour atteindre $VAN = 0$.
+> **5. Valeur seuil :** revenus seuil ≈ 186 000 €/an pour atteindre \\VAN = 0\\.
 >
 > **6. Recommandation :** La VAN centrale et espérée sont légèrement négatives ; le projet présente un profil risqué (probabilité de VAN \< 0 = 80 %). Avant tout engagement, il est indispensable de renforcer les hypothèses de revenus par des contrats fermes ou des études de marché approfondies. En l’état, la recommandation est de **ne pas investir** ou de renégocier le prix d’acquisition sous le seuil de 543 000 € pour restaurer la rentabilité au taux exigé.
 

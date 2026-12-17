@@ -551,7 +551,7 @@ Durée : 30 min · Corrigé : aucun (cours) · Optionnel : —
 
 > **TIP:**
 >
-> $$\text{RNR} \approx \text{RCAI} \times (1 - 25\,\%) = \tfrac{3}{4} \times \text{RCAI}$$
+> \\\text{RNR} \approx \text{RCAI} \times (1 - 25\\\\) = \tfrac{3}{4} \times \text{RCAI}\\
 
 Ce que mesure le RNR : le résultat net que le groupe dégage chaque année de façon répétable, après impôt, hors éléments exceptionnels.
 

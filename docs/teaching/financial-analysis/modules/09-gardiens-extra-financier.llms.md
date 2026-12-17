@@ -122,17 +122,17 @@ Chaque équipe présente l’entreprise qu’elle a suivie lors des quêtes 4 à
 
 > **TIP:**
 >
-> $$Intensité\_carbone = \frac{Émissions\_GES\,(Scopes\,1+2)\,(tCO_2)}{Chiffre\,d'affaires\,(M€)}$$
+> \\Intensité\\carbone = \frac{Émissions\\GES\\(Scopes\\1+2)\\(tCO_2)}{Chiffre\\d'affaires\\(M€)}\\
 >
 > En clair : combien de tonnes de CO₂ l’entreprise émet pour produire un million d’euros de chiffre d’affaires. Plus le ratio est bas, plus l’activité est sobre en carbone.
 
 > **TIP:**
 >
-> $$WACC = \frac{E}{V} K_e + \frac{D}{V} K_d (1 - t)$$
+> \\WACC = \frac{E}{V} K_e + \frac{D}{V} K_d (1 - t)\\
 >
-> $$WACC_{ajusté} = WACC_{standard} + Prime\,ESG$$
+> \\WACC\_{ajusté} = WACC\_{standard} + Prime\\ESG\\
 >
-> En clair : le WACC est le taux de rémunération moyen exigé par les actionnaires ($E$, coût $K_e$) et les prêteurs ($D$, coût $K_d$ après économie d’impôt $t$). La prime ESG majore ce taux quand l’entreprise est jugée plus risquée sur le plan extra-financier.
+> En clair : le WACC est le taux de rémunération moyen exigé par les actionnaires (\\E\\, coût \\K_e\\) et les prêteurs (\\D\\, coût \\K_d\\ après économie d’impôt \\t\\). La prime ESG majore ce taux quand l’entreprise est jugée plus risquée sur le plan extra-financier.
 
 La prime ESG peut être estimée à :
 
@@ -146,7 +146,7 @@ La prime ESG peut être estimée à :
 
 Entreprise fictive (données illustratives) : émissions Scopes 1+2 de 120 000 tCO₂, chiffre d’affaires de 4 000 M€, moyenne sectorielle de 45 tCO₂/M€.
 
-$$Intensité\_carbone = \frac{120\,000}{4\,000} = 30\ tCO_2/M€$$
+\\Intensité\\carbone = \frac{120\\000}{4\\000} = 30\\ tCO_2/M€\\
 
 Avec 30 tCO₂/M€ contre 45 pour le secteur, l’entreprise émet un tiers de moins que la moyenne (30 / 45 − 1 = −33%) : elle est **meilleure que son secteur** sur ce critère.
 
@@ -156,33 +156,31 @@ Avec 30 tCO₂/M€ contre 45 pour le secteur, l’entreprise émet un tiers de 
 
 > **CAUTION:**
 >
-> **Point de départ.** $WACC = \frac{E}{V} K_e + \frac{D}{V} K_d (1 - t)$, avec $\frac{E}{V} + \frac{D}{V} = 1$.
+> **Point de départ.** \\WACC = \frac{E}{V} K_e + \frac{D}{V} K_d (1 - t)\\, avec \\\frac{E}{V} + \frac{D}{V} = 1\\.
 >
-> **Étape 1 — Ajouter les primes.** Soit $\Delta_e$ la prime ESG sur le coût des fonds propres et $\Delta_d$ celle sur le coût de la dette :
+> **Étape 1 — Ajouter les primes.** Soit \\\Delta_e\\ la prime ESG sur le coût des fonds propres et \\\Delta_d\\ celle sur le coût de la dette :
 >
-> $$WACC' = \frac{E}{V}(K_e + \Delta_e) + \frac{D}{V}(K_d + \Delta_d)(1 - t)$$
+> \\WACC' = \frac{E}{V}(K_e + \Delta_e) + \frac{D}{V}(K_d + \Delta_d)(1 - t)\\
 >
 > **Étape 2 — Développer.**
 >
-> $$WACC' = \underbrace{\frac{E}{V} K_e + \frac{D}{V} K_d (1 - t)}_{WACC} + \frac{E}{V}\Delta_e + \frac{D}{V}\Delta_d (1 - t)$$
+> \\WACC' = \underbrace{\frac{E}{V} K_e + \frac{D}{V} K_d (1 - t)}\_{WACC} + \frac{E}{V}\Delta_e + \frac{D}{V}\Delta_d (1 - t)\\
 >
 > **Étape 3 — Isoler l’écart.**
 >
-> $$\Delta WACC = \frac{E}{V}\Delta_e + \frac{D}{V}\Delta_d (1 - t)$$
+> \\\Delta WACC = \frac{E}{V}\Delta_e + \frac{D}{V}\Delta_d (1 - t)\\
 >
-> La prime sur les fonds propres est pondérée par leur poids dans le financement ; celle sur la dette l’est aussi, mais réduite par l’économie d’impôt $(1 - t)$.
+> La prime sur les fonds propres est pondérée par leur poids dans le financement ; celle sur la dette l’est aussi, mais réduite par l’économie d’impôt \\(1 - t)\\.
 >
-> **Étape 4 — Application numérique** (GREENTECH SOLUTIONS SAS). Hypothèses illustratives de structure financière, choisies pour retrouver le WACC de la page : $E/V = 50\%$, $D/V = 50\%$, $t = 25\%$, $K_e = 14\%$, $K_d = 4\%$.
+> **Étape 4 — Application numérique** (GREENTECH SOLUTIONS SAS). Hypothèses illustratives de structure financière, choisies pour retrouver le WACC de la page : \\E/V = 50\\\\, \\D/V = 50\\\\, \\t = 25\\\\, \\K_e = 14\\\\, \\K_d = 4\\\\.
 >
-> $$WACC = 0{,}5 \times 14\% + 0{,}5 \times 4\% \times 0{,}75 = 7\% + 1{,}5\% = 8{,}5\%$$
+> \\WACC = 0{,}5 \times 14\\ + 0{,}5 \times 4\\ \times 0{,}75 = 7\\ + 1{,}5\\ = 8{,}5\\\\
 >
-> Une prime ESG de $\Delta_e = 1{,}6\%$ sur les fonds propres seuls ($\Delta_d = 0$) :
+> Une prime ESG de \\\Delta_e = 1{,}6\\\\ sur les fonds propres seuls (\\\Delta_d = 0\\) :
 >
-> $$\Delta WACC = 0{,}5 \times 1{,}6\% = 0{,}8\%
-> \quad\Rightarrow\quad WACC' = 8{,}5\% + 0{,}8\% = 9{,}3\%$$
+> \\\Delta WACC = 0{,}5 \times 1{,}6\\ = 0{,}8\\ \quad\Rightarrow\quad WACC' = 8{,}5\\ + 0{,}8\\ = 9{,}3\\\\
 >
-> On retrouve la prime de +0,8% de l’exemple GREENTECH (voir l’extension à la maison). Si la prime portait sur les deux coûts avec la même valeur $\Delta$, on aurait $\Delta WACC = \Delta\,(0{,}5 + 0{,}5 \times 0{,}75) =
-> 0{,}875\,\Delta$, soit $\Delta \approx 0{,}91\%$ pour obtenir +0,8%.
+> On retrouve la prime de +0,8% de l’exemple GREENTECH (voir l’extension à la maison). Si la prime portait sur les deux coûts avec la même valeur \\\Delta\\, on aurait \\\Delta WACC = \Delta\\(0{,}5 + 0{,}5 \times 0{,}75) = 0{,}875\\\Delta\\, soit \\\Delta \approx 0{,}91\\\\ pour obtenir +0,8%.
 
 ------------------------------------------------------------------------
 
@@ -219,9 +217,9 @@ Les réponses dépendent de l’entreprise choisie. Points de contrôle :
 
 Solution
 
-$$Intensité\_carbone = \frac{90\,000}{2\,000} = 45\ tCO_2/M€$$
+\\Intensité\\carbone = \frac{90\\000}{2\\000} = 45\\ tCO_2/M€\\
 
-Soit $45 / 40 - 1 = +12{,}5\%$ au-dessus de la moyenne sectorielle : l’entreprise est **en retard** sur ce critère (« rouge » dans la grille).
+Soit \\45 / 40 - 1 = +12{,}5\\\\ au-dessus de la moyenne sectorielle : l’entreprise est **en retard** sur ce critère (« rouge » dans la grille).
 
 ### 1.8.1 Template — Grille d’évaluation ESG
 
@@ -316,9 +314,9 @@ Hypothèses pour GREENTECH SOLUTIONS SAS :
 
 Impact sur la valorisation DCF (horizon 5 ans, flux annuel de 500 K€) :
 
-$$VE_{standard} = \sum_{t=1}^{5} \frac{500}{(1+0{,}085)^t} + \frac{500 / 0{,}085}{(1+0{,}085)^5} = 1\,970 + 3\,912 = 5\,882\,\text{K€}$$
+\\VE\_{standard} = \sum\_{t=1}^{5} \frac{500}{(1+0{,}085)^t} + \frac{500 / 0{,}085}{(1+0{,}085)^5} = 1\\970 + 3\\912 = 5\\882\\\text{K€}\\
 
-$$VE_{ajusté} = \sum_{t=1}^{5} \frac{500}{(1+0{,}093)^t} + \frac{500 / 0{,}093}{(1+0{,}093)^5} = 1\,930 + 3\,446 = 5\,376\,\text{K€}$$
+\\VE\_{ajusté} = \sum\_{t=1}^{5} \frac{500}{(1+0{,}093)^t} + \frac{500 / 0{,}093}{(1+0{,}093)^5} = 1\\930 + 3\\446 = 5\\376\\\text{K€}\\
 
 **Perte de valeur :** 506 K€ soit **-8,6%** de la valeur d’entreprise. Une notation ESG médiocre détruit significativement la valeur pour les actionnaires.
 
@@ -326,9 +324,9 @@ $$VE_{ajusté} = \sum_{t=1}^{5} \frac{500}{(1+0{,}093)^t} + \frac{500 / 0{,}093}
 
 Solution
 
-Méthode : (1) choisir la prime dans la fourchette correspondant à la notation ESG ; (2) $WACC_{ajusté} = WACC_{standard} + Prime$ ; (3) actualiser les mêmes flux et la même valeur terminale au nouveau taux ; (4) comparer.
+Méthode : (1) choisir la prime dans la fourchette correspondant à la notation ESG ; (2) \\WACC\_{ajusté} = WACC\_{standard} + Prime\\ ; (3) actualiser les mêmes flux et la même valeur terminale au nouveau taux ; (4) comparer.
 
-Contrôle sur GREENTECH : valeur terminale incluse, la valeur d’entreprise est celle d’une perpétuité de 500 K€ (le flux est constant), soit $500 / 0{,}085 = 5\,882$ K€ puis $500 / 0{,}093 = 5\,376$ K€ ; écart $-506$ K€, soit $-8{,}6\%$.
+Contrôle sur GREENTECH : valeur terminale incluse, la valeur d’entreprise est celle d’une perpétuité de 500 K€ (le flux est constant), soit \\500 / 0{,}085 = 5\\882\\ K€ puis \\500 / 0{,}093 = 5\\376\\ K€ ; écart \\-506\\ K€, soit \\-8{,}6\\\\.
 
 ### 1.11.2 Étape 5 — Rapport intégré (1,5 page)
 
@@ -347,7 +345,7 @@ Attendus : les ratios de la partie 1 sont repris des quêtes 4 à 6 sans recalcu
 
 > **IMPORTANT:**
 >
-> Widget Shinylive à ajouter : curseurs pour la prime ESG, la structure financière ($E/V$, $t$) et l’affichage du WACC ajusté et de la perte de valeur d’entreprise.
+> Widget Shinylive à ajouter : curseurs pour la prime ESG, la structure financière (\\E/V\\, \\t\\) et l’affichage du WACC ajusté et de la perte de valeur d’entreprise.
 
 ------------------------------------------------------------------------
 

@@ -4,9 +4,9 @@ Ce glossaire recense l’ensemble des notations et des termes du cours. Chaque e
 
 ## 1 Symboles mathématiques
 
-### 1.1 $C_0$ — Capital initial
+### 1.1 \\C_0\\ — Capital initial
 
-Définition : Somme placée ou empruntée à la date $t = 0$ · Prononciation : — · Module(s) : 01, 02
+Définition : Somme placée ou empruntée à la date \\t = 0\\ · Prononciation : — · Module(s) : 01, 02
 
 **Ce que ça représente** : La somme de départ, celle que l’on place ou que l’on emprunte aujourd’hui.
 
@@ -14,9 +14,9 @@ Définition : Somme placée ou empruntée à la date $t = 0$ · Prononciation : 
 
 **Intuition clé** : C’est la graine que le temps et le taux vont faire grandir.
 
-### 1.2 $C_n$ — Capital acquis
+### 1.2 \\C_n\\ — Capital acquis
 
-Définition : Valeur du capital $C_0$ après $n$ périodes de capitalisation · Prononciation : — · Module(s) : 01
+Définition : Valeur du capital \\C_0\\ après \\n\\ périodes de capitalisation · Prononciation : — · Module(s) : 01
 
 **Ce que ça représente** : Le montant dont on disposera à la fin du placement, intérêts compris.
 
@@ -24,7 +24,7 @@ Définition : Valeur du capital $C_0$ après $n$ périodes de capitalisation · 
 
 **Intuition clé** : Plus la durée est longue ou le taux élevé, plus le capital acquis s’éloigne du capital initial.
 
-### 1.3 $i$ — Taux d’intérêt périodique
+### 1.3 \\i\\ — Taux d’intérêt périodique
 
 Définition : Rendement ou coût par période (exprimé en décimal : 0,05 pour 5 %) · Prononciation : — · Module(s) : 01, 02, 03
 
@@ -34,7 +34,7 @@ Définition : Rendement ou coût par période (exprimé en décimal : 0,05 pour 
 
 **Intuition clé** : Le taux doit toujours être exprimé sur la même période que la durée utilisée dans le calcul.
 
-### 1.4 $n$ — Nombre de périodes
+### 1.4 \\n\\ — Nombre de périodes
 
 Définition : Nombre de périodes de calcul (peut être en mois, trimestres, années) · Prononciation : — · Module(s) : 01, 02, 03
 
@@ -44,7 +44,7 @@ Définition : Nombre de périodes de calcul (peut être en mois, trimestres, ann
 
 **Intuition clé** : Avec les intérêts composés, allonger la durée a un effet qui s’accélère au fil des périodes.
 
-### 1.5 $V_0$ — Valeur actuelle
+### 1.5 \\V_0\\ — Valeur actuelle
 
 Définition : Valeur aujourd’hui d’un flux futur, obtenue par actualisation · Prononciation : — · Module(s) : 01, 02, 03
 
@@ -54,9 +54,9 @@ Définition : Valeur aujourd’hui d’un flux futur, obtenue par actualisation 
 
 **Intuition clé** : Un euro demain vaut moins qu’un euro aujourd’hui, d’autant moins que l’attente est longue.
 
-### 1.6 $V_n$ — Valeur acquise / valeur future
+### 1.6 \\V_n\\ — Valeur acquise / valeur future
 
-Définition : Valeur d’un capital ou d’une suite de flux à la date $n$ · Prononciation : — · Module(s) : 01
+Définition : Valeur d’un capital ou d’une suite de flux à la date \\n\\ · Prononciation : — · Module(s) : 01
 
 **Ce que ça représente** : Le montant total obtenu à une date future en laissant fructifier un capital ou une série de versements.
 
@@ -64,9 +64,9 @@ Définition : Valeur d’un capital ou d’une suite de flux à la date $n$ · P
 
 **Intuition clé** : La valeur acquise est le miroir de la valeur actuelle : on avance dans le temps au lieu de reculer.
 
-### 1.7 $a_n$ — Facteur d’actualisation
+### 1.7 \\a_n\\ — Facteur d’actualisation
 
-Définition : $(1+i)^{-n}$ : coefficient qui transforme un flux futur en valeur présente · Prononciation : — · Module(s) : 01
+Définition : \\(1+i)^{-n}\\ : coefficient qui transforme un flux futur en valeur présente · Prononciation : — · Module(s) : 01
 
 **Ce que ça représente** : Le coefficient, inférieur à 1, par lequel on multiplie un flux futur pour obtenir sa valeur d’aujourd’hui.
 
@@ -74,7 +74,7 @@ Définition : $(1+i)^{-n}$ : coefficient qui transforme un flux futur en valeur 
 
 **Intuition clé** : Plus le flux est lointain ou le taux élevé, plus ce facteur se rapproche de zéro.
 
-### 1.8 $i_a$ — Taux annuel
+### 1.8 \\i_a\\ — Taux annuel
 
 Définition : Taux exprimé sur une base annuelle · Prononciation : — · Module(s) : 01
 
@@ -84,7 +84,7 @@ Définition : Taux exprimé sur une base annuelle · Prononciation : — · Modu
 
 **Intuition clé** : Un taux annuel n’est comparable à un autre que si l’on sait comment il a été calculé (proportionnel ou équivalent).
 
-### 1.9 $i_m$ — Taux mensuel
+### 1.9 \\i_m\\ — Taux mensuel
 
 Définition : Taux exprimé sur une base mensuelle (proportionnel ou équivalent) · Prononciation : — · Module(s) : 01
 
@@ -94,9 +94,9 @@ Définition : Taux exprimé sur une base mensuelle (proportionnel ou équivalent
 
 **Intuition clé** : Douze fois le taux mensuel ne redonne pas exactement le taux annuel équivalent, car les intérêts se capitalisent chaque mois.
 
-### 1.10 $i_p$ — Taux périodique
+### 1.10 \\i_p\\ — Taux périodique
 
-Définition : Taux correspondant à une sous-période quelconque de durée $1/m$ an · Prononciation : — · Module(s) : 01
+Définition : Taux correspondant à une sous-période quelconque de durée \\1/m\\ an · Prononciation : — · Module(s) : 01
 
 **Ce que ça représente** : Le taux adapté à la périodicité réelle des versements (mois, trimestre, semestre).
 
@@ -104,7 +104,7 @@ Définition : Taux correspondant à une sous-période quelconque de durée $1/m$
 
 **Intuition clé** : Plus la sous-période est courte, plus le taux périodique est petit, mais il s’applique plus souvent.
 
-### 1.11 $m$ — Nombre de sous-périodes
+### 1.11 \\m\\ — Nombre de sous-périodes
 
 Définition : Nombre de capitalisation par an (ex. : 12 pour mensuel) · Prononciation : — · Module(s) : 01
 
@@ -114,7 +114,7 @@ Définition : Nombre de capitalisation par an (ex. : 12 pour mensuel) · Prononc
 
 **Intuition clé** : À taux annuel nominal identique, une capitalisation plus fréquente rapporte un peu plus.
 
-### 1.12 $A$ — Annuité
+### 1.12 \\A\\ — Annuité
 
 Définition : Montant d’un versement ou remboursement constant et périodique · Prononciation : — · Module(s) : 01, 02
 
@@ -124,9 +124,9 @@ Définition : Montant d’un versement ou remboursement constant et périodique 
 
 **Intuition clé** : Une annuité constante cache une répartition qui évolue entre intérêts et capital remboursé.
 
-### 1.13 $Am_t$ — Amortissement à la période $t$
+### 1.13 \\Am_t\\ — Amortissement à la période \\t\\
 
-Définition : Part du capital remboursée lors de l’échéance $t$ : $Am_t = A - I_t$ · Prononciation : — · Module(s) : 02
+Définition : Part du capital remboursée lors de l’échéance \\t\\ : \\Am_t = A - I_t\\ · Prononciation : — · Module(s) : 02
 
 **Ce que ça représente** : La part de l’échéance qui réduit réellement la dette.
 
@@ -134,9 +134,9 @@ Définition : Part du capital remboursée lors de l’échéance $t$ : $Am_t = A
 
 **Intuition clé** : Avec des annuités constantes, l’amortissement grossit à chaque échéance pendant que les intérêts diminuent.
 
-### 1.14 $I_t$ — Intérêts à la période $t$
+### 1.14 \\I_t\\ — Intérêts à la période \\t\\
 
-Définition : Intérêts calculés sur le capital restant dû : $I_t = CRD_{t-1} \times i$ · Prononciation : — · Module(s) : 02
+Définition : Intérêts calculés sur le capital restant dû : \\I_t = CRD\_{t-1} \times i\\ · Prononciation : — · Module(s) : 02
 
 **Ce que ça représente** : Le coût du crédit payé au titre d’une échéance donnée.
 
@@ -144,9 +144,9 @@ Définition : Intérêts calculés sur le capital restant dû : $I_t = CRD_{t-1}
 
 **Intuition clé** : Les intérêts portent sur ce qui reste dû, donc ils baissent à mesure que la dette se rembourse.
 
-### 1.15 $CRD_t$ — Capital restant dû à la période $t$
+### 1.15 \\CRD_t\\ — Capital restant dû à la période \\t\\
 
-Définition : Capital non encore remboursé après l’échéance $t$ : $CRD_t = CRD_{t-1} - Am_t$ · Prononciation : — · Module(s) : 02
+Définition : Capital non encore remboursé après l’échéance \\t\\ : \\CRD_t = CRD\_{t-1} - Am_t\\ · Prononciation : — · Module(s) : 02
 
 **Ce que ça représente** : Le montant de la dette qu’il reste à rembourser après une échéance donnée.
 
@@ -154,9 +154,9 @@ Définition : Capital non encore remboursé après l’échéance $t$ : $CRD_t =
 
 **Intuition clé** : En début de prêt à annuités constantes, le capital restant dû baisse lentement car l’échéance sert surtout à payer les intérêts.
 
-### 1.16 $P_0$ — Prix d’une obligation
+### 1.16 \\P_0\\ — Prix d’une obligation
 
-Définition : Valeur actuelle des flux d’une obligation au taux de marché $r$ · Prononciation : — · Module(s) : 02
+Définition : Valeur actuelle des flux d’une obligation au taux de marché \\r\\ · Prononciation : — · Module(s) : 02
 
 **Ce que ça représente** : Ce que l’on paie aujourd’hui pour acheter une obligation sur le marché.
 
@@ -164,7 +164,7 @@ Définition : Valeur actuelle des flux d’une obligation au taux de marché $r$
 
 **Intuition clé** : Quand les taux de marché montent, le prix des obligations existantes baisse, et inversement.
 
-### 1.17 $C$ — Coupon
+### 1.17 \\C\\ — Coupon
 
 Définition : Flux d’intérêt versé chaque période par l’émetteur d’une obligation · Prononciation : — · Module(s) : 02
 
@@ -174,7 +174,7 @@ Définition : Flux d’intérêt versé chaque période par l’émetteur d’un
 
 **Intuition clé** : Le coupon est fixé à l’émission et ne bouge pas, c’est le prix de l’obligation qui s’ajuste aux taux.
 
-### 1.18 $N$ — Nominal / valeur faciale
+### 1.18 \\N\\ — Nominal / valeur faciale
 
 Définition : Capital de référence d’une obligation, remboursé à maturité · Prononciation : — · Module(s) : 02
 
@@ -184,7 +184,7 @@ Définition : Capital de référence d’une obligation, remboursé à maturité
 
 **Intuition clé** : Le nominal est la promesse finale, le prix est ce que le marché accepte de payer aujourd’hui pour cette promesse.
 
-### 1.19 $r$ — Taux de marché / rendement actuariel
+### 1.19 \\r\\ — Taux de marché / rendement actuariel
 
 Définition : Taux utilisé pour valoriser une obligation ; taux exigé par le marché · Prononciation : — · Module(s) : 02
 
@@ -194,7 +194,7 @@ Définition : Taux utilisé pour valoriser une obligation ; taux exigé par le m
 
 **Intuition clé** : Un rendement exigé plus élevé signifie que l’on accepte de payer moins cher les mêmes flux futurs.
 
-### 1.20 $D_M$ — Duration de Macaulay
+### 1.20 \\D_M\\ — Duration de Macaulay
 
 Définition : Durée de vie moyenne pondérée des flux d’une obligation · Prononciation : D comme « durée » · Module(s) : 02
 
@@ -204,9 +204,9 @@ Définition : Durée de vie moyenne pondérée des flux d’une obligation · Pr
 
 **Intuition clé** : Une obligation sans coupon a une duration égale à sa maturité, et des coupons élevés raccourcissent la duration.
 
-### 1.21 $D^*$ — Duration modifiée
+### 1.21 \\D^\*\\ — Duration modifiée
 
-Définition : $D_M / (1+r)$ : mesure la sensibilité du prix au taux · Prononciation : D étoile · Module(s) : 02
+Définition : \\D_M / (1+r)\\ : mesure la sensibilité du prix au taux · Prononciation : D étoile · Module(s) : 02
 
 **Ce que ça représente** : Le pourcentage approximatif de variation du prix pour une variation d’un point du taux de marché.
 
@@ -214,7 +214,7 @@ Définition : $D_M / (1+r)$ : mesure la sensibilité du prix au taux · Prononci
 
 **Intuition clé** : Une duration modifiée de 5 signifie qu’une hausse des taux d’un point fait perdre environ 5 % de prix.
 
-### 1.22 $\Delta r$ — Variation du taux
+### 1.22 \\\Delta r\\ — Variation du taux
 
 Définition : Variation (en points) du taux de marché · Prononciation : Delta r · Module(s) : 02
 
@@ -224,9 +224,9 @@ Définition : Variation (en points) du taux de marché · Prononciation : Delta 
 
 **Intuition clé** : Une variation positive des taux se traduit par une baisse de prix, d’où le signe moins dans l’approximation par la duration.
 
-### 1.23 $I_0$ — Investissement initial
+### 1.23 \\I_0\\ — Investissement initial
 
-Définition : Flux négatif au démarrage d’un projet (décaissement total à $t=0$) · Prononciation : — · Module(s) : 03
+Définition : Flux négatif au démarrage d’un projet (décaissement total à \\t=0\\) · Prononciation : — · Module(s) : 03
 
 **Ce que ça représente** : La mise de départ d’un projet : machines, travaux, frais de lancement et besoin en fonds de roulement initial.
 
@@ -234,9 +234,9 @@ Définition : Flux négatif au démarrage d’un projet (décaissement total à 
 
 **Intuition clé** : L’investissement initial est certain et immédiat, alors que les gains qui doivent le justifier sont futurs et incertains.
 
-### 1.24 $CF_t$ — Flux de trésorerie à la période $t$
+### 1.24 \\CF_t\\ — Flux de trésorerie à la période \\t\\
 
-Définition : Encaissement ou décaissement net généré par le projet à la date $t$ · Prononciation : — · Module(s) : 03
+Définition : Encaissement ou décaissement net généré par le projet à la date \\t\\ · Prononciation : — · Module(s) : 03
 
 **Ce que ça représente** : L’argent réellement encaissé ou décaissé par le projet au cours d’une période.
 
@@ -244,7 +244,7 @@ Définition : Encaissement ou décaissement net généré par le projet à la da
 
 **Intuition clé** : Seuls comptent les flux supplémentaires provoqués par la décision d’investir.
 
-### 1.25 $k$ — Taux d’actualisation
+### 1.25 \\k\\ — Taux d’actualisation
 
 Définition : Coût moyen pondéré du capital ou rendement minimum exigé · Prononciation : — · Module(s) : 03
 
@@ -254,9 +254,9 @@ Définition : Coût moyen pondéré du capital ou rendement minimum exigé · Pr
 
 **Intuition clé** : Plus le projet est risqué, plus le taux exigé est élevé et plus ses flux futurs pèsent peu aujourd’hui.
 
-### 1.26 $VAN$ — Valeur actuelle nette
+### 1.26 \\VAN\\ — Valeur actuelle nette
 
-Définition : $-I_0 + \sum CF_t/(1+k)^t$ : surplus de valeur créé par le projet · Prononciation : V-A-N · Module(s) : 03
+Définition : \\-I_0 + \sum CF_t/(1+k)^t\\ : surplus de valeur créé par le projet · Prononciation : V-A-N · Module(s) : 03
 
 **Ce que ça représente** : L’enrichissement net qu’apporte un projet, mesuré en euros d’aujourd’hui.
 
@@ -264,9 +264,9 @@ Définition : $-I_0 + \sum CF_t/(1+k)^t$ : surplus de valeur créé par le proje
 
 **Intuition clé** : La VAN répond à la question « combien je gagne en plus de la rémunération minimale exigée » plutôt que « combien je gagne au total ».
 
-### 1.27 $TRI$ — Taux de rentabilité interne
+### 1.27 \\TRI\\ — Taux de rentabilité interne
 
-Définition : Taux $r$ qui annule la VAN ; rendement propre au projet · Prononciation : T-R-I · Module(s) : 03
+Définition : Taux \\r\\ qui annule la VAN ; rendement propre au projet · Prononciation : T-R-I · Module(s) : 03
 
 **Ce que ça représente** : Le rendement annuel intrinsèque du projet, calculé à partir de ses seuls flux.
 
@@ -274,9 +274,9 @@ Définition : Taux $r$ qui annule la VAN ; rendement propre au projet · Prononc
 
 **Intuition clé** : Si le TRI dépasse le taux exigé, la VAN est positive et le projet rapporte plus qu’il ne coûte.
 
-### 1.28 $IP$ — Indice de profitabilité
+### 1.28 \\IP\\ — Indice de profitabilité
 
-Définition : $1 + VAN/I_0$ : valeur créée par euro investi · Prononciation : — · Module(s) : 03
+Définition : \\1 + VAN/I_0\\ : valeur créée par euro investi · Prononciation : — · Module(s) : 03
 
 **Ce que ça représente** : La valeur actuelle récupérée pour chaque euro investi dans le projet.
 
@@ -284,9 +284,9 @@ Définition : $1 + VAN/I_0$ : valeur créée par euro investi · Prononciation :
 
 **Intuition clé** : Un indice supérieur à 1 signifie que chaque euro investi rapporte plus d’un euro en valeur actuelle.
 
-### 1.29 $AE$ — Annuité équivalente
+### 1.29 \\AE\\ — Annuité équivalente
 
-Définition : $VAN \times k / (1-(1+k)^{-n})$ : rente annuelle équivalente à la VAN · Prononciation : — · Module(s) : 03
+Définition : \\VAN \times k / (1-(1+k)^{-n})\\ : rente annuelle équivalente à la VAN · Prononciation : — · Module(s) : 03
 
 **Ce que ça représente** : La VAN d’un projet transformée en un gain annuel constant sur sa durée de vie.
 
@@ -294,9 +294,9 @@ Définition : $VAN \times k / (1-(1+k)^{-n})$ : rente annuelle équivalente à l
 
 **Intuition clé** : Un projet court à VAN plus faible peut être préférable s’il crée davantage de valeur par année.
 
-### 1.30 $E(VAN)$ — Espérance de la VAN
+### 1.30 \\E(VAN)\\ — Espérance de la VAN
 
-Définition : $\sum p_s \cdot VAN_s$ : VAN moyenne pondérée par les probabilités · Prononciation : E de VAN · Module(s) : 03
+Définition : \\\sum p_s \cdot VAN_s\\ : VAN moyenne pondérée par les probabilités · Prononciation : E de VAN · Module(s) : 03
 
 **Ce que ça représente** : La VAN moyenne à laquelle on peut s’attendre en tenant compte de tous les scénarios possibles.
 
@@ -304,9 +304,9 @@ Définition : $\sum p_s \cdot VAN_s$ : VAN moyenne pondérée par les probabilit
 
 **Intuition clé** : Une espérance positive ne garantit pas le succès, elle indique seulement que le projet est gagnant en moyenne.
 
-### 1.31 $\sigma(VAN)$ — Écart-type de la VAN
+### 1.31 \\\sigma(VAN)\\ — Écart-type de la VAN
 
-Définition : $\sqrt{\sum p_s (VAN_s - E(VAN))^2}$ : mesure de la dispersion du risque · Prononciation : Sigma de VAN · Module(s) : 03
+Définition : \\\sqrt{\sum p_s (VAN_s - E(VAN))^2}\\ : mesure de la dispersion du risque · Prononciation : Sigma de VAN · Module(s) : 03
 
 **Ce que ça représente** : L’écart typique entre la VAN réellement obtenue et la VAN moyenne attendue.
 
@@ -314,9 +314,9 @@ Définition : $\sqrt{\sum p_s (VAN_s - E(VAN))^2}$ : mesure de la dispersion du 
 
 **Intuition clé** : Plus l’écart-type est grand, plus le résultat final est imprévisible, en bien comme en mal.
 
-### 1.32 $p_s$ — Probabilité du scénario $s$
+### 1.32 \\p_s\\ — Probabilité du scénario \\s\\
 
-Définition : Probabilité attachée au scénario $s$ dans une analyse par scénarios · Prononciation : — · Module(s) : 03
+Définition : Probabilité attachée au scénario \\s\\ dans une analyse par scénarios · Prononciation : — · Module(s) : 03
 
 **Ce que ça représente** : Le poids accordé à chaque scénario (pessimiste, central, optimiste) dans l’analyse.
 
@@ -324,7 +324,7 @@ Définition : Probabilité attachée au scénario $s$ dans une analyse par scén
 
 **Intuition clé** : Les probabilités de tous les scénarios doivent totaliser 100 %, sinon l’analyse est faussée.
 
-### 1.33 $g$ — Taux de croissance
+### 1.33 \\g\\ — Taux de croissance
 
 Définition : Taux de croissance d’une perpétuité croissante (formule de Gordon) · Prononciation : — · Module(s) : 01
 
@@ -340,7 +340,7 @@ Définition : Taux de croissance d’une perpétuité croissante (formule de Gor
 
 ### 2.1 Actualisation
 
-Définition : Opération qui ramène un flux futur à sa valeur présente en divisant par $(1+i)^n$ · Module(s) : 01
+Définition : Opération qui ramène un flux futur à sa valeur présente en divisant par \\(1+i)^n\\ · Module(s) : 01
 
 **Ce que ça représente** : Le fait de remonter le temps pour exprimer une somme future en euros d’aujourd’hui.
 
@@ -400,7 +400,7 @@ Définition : Besoin de financement généré par le décalage entre encaissemen
 
 ### 2.7 Capitalisation
 
-Définition : Opération qui projette un capital présent vers le futur en le multipliant par $(1+i)^n$ · Module(s) : 01
+Définition : Opération qui projette un capital présent vers le futur en le multipliant par \\(1+i)^n\\ · Module(s) : 01
 
 **Ce que ça représente** : Le fait d’avancer dans le temps en laissant les intérêts s’ajouter au capital.
 
@@ -460,7 +460,7 @@ Définition : Durée de vie économique moyenne d’une obligation, pondérée p
 
 ### 2.13 Duration modifiée
 
-Définition : Mesure de la sensibilité du prix d’une obligation à une variation de taux : $D^* = D_M / (1+r)$ · Module(s) : 02
+Définition : Mesure de la sensibilité du prix d’une obligation à une variation de taux : \\D^\* = D_M / (1+r)\\ · Module(s) : 02
 
 **Ce que ça représente** : La baisse approximative du prix, en pourcentage, pour une hausse d’un point du taux de marché.
 
@@ -500,7 +500,7 @@ Définition : Flux *supplémentaire* généré par un projet par rapport à la s
 
 ### 2.17 Indice de profitabilité (IP)
 
-Définition : $1 + VAN / I_0$ : mesure la création de valeur par euro investi · Module(s) : 03
+Définition : \\1 + VAN / I_0\\ : mesure la création de valeur par euro investi · Module(s) : 03
 
 **Ce que ça représente** : Le rapport entre la valeur actuelle des gains d’un projet et le montant investi.
 
@@ -540,7 +540,7 @@ Définition : Titre de dette émis par une entreprise ou un État, donnant droit
 
 ### 2.21 Perpétuité
 
-Définition : Rente infinie dont la valeur actuelle est $A/i$ (si constante) ou $A_1/(i-g)$ (si croissante) · Module(s) : 01
+Définition : Rente infinie dont la valeur actuelle est \\A/i\\ (si constante) ou \\A_1/(i-g)\\ (si croissante) · Module(s) : 01
 
 **Ce que ça représente** : Une série de versements qui ne s’arrête jamais.
 
@@ -660,7 +660,7 @@ Définition : Valeur nette d’un actif en fin de projet (prix de cession diminu
 
 ### 2.33 VAN (Valeur Actuelle Nette)
 
-Définition : $-I_0 + \sum CF_t/(1+k)^t$ : enrichissement net généré par un projet en valeur d’aujourd’hui · Module(s) : 03
+Définition : \\-I_0 + \sum CF_t/(1+k)^t\\ : enrichissement net généré par un projet en valeur d’aujourd’hui · Module(s) : 03
 
 **Ce que ça représente** : La richesse nette créée par un projet, une fois l’investissement déduit et tous les flux ramenés à aujourd’hui.
 
